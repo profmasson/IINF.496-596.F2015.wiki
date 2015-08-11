@@ -109,46 +109,46 @@ All require consultation with the instructor before they are commenced. All extr
 
 ## Course Policies
 
-*Cell phones & laptops:*  
+**Cell phones & laptops:**  
 Laptops and other personal devices will be helpful for accessing reading assignments or other in-class activities and **are recommended** for use during class meetings. Out of respect for your classmates and the in-class activities, please refrain from undertaking activities that could be distracting to your classmates or the course.
 
-*Time Management:*  
+**Time Management:**  
 For every credit hour that a course meets, students should expect to work 3 additional hours outside of class every week. For this three-credit course, you should **expect to work 9 hours (3 x 3 = 9) outside of class every week**. Manage your time effectively to complete readings, assignments, and projects.
 In preparation for every class you will be *required to do a reading and/or homework assignment*. Typically this will involve one or two assigned readings and a small project. While many of the readings and assignments will prepare you for the following in-class activities, as the content covered is foundational, you will be expected to draw on this work throughout the course and for future assignments.
 
-*Attendance:*
+**Attendance:**
 In-class activities constitute an important part of the course grade. It is not possible to maintain a passing average without consistent attendance. **Missing class means you earn an automatic zero for the activities or assignments missed.**
 
-*Tardiness:*  
+**Tardiness:**  
 **Missing an assignment or activity that happened before you arrive or after you leave also earns a zero.** If you know that it will be difficult for you to consistently get to class on time and stay for the entire period, you should take this course at a time that better fits your schedule. Being late/leaving early frequently will guarantee a low grade for the course.
 
-*Withdrawal from the course:*  
+**Withdrawal from the course:**  
 The drop date for the semester is posted on the Drop Dates Calendar. This lists the last date you can drop a course and receive a 'W'. It is your responsibility to take action by this date if you wish to drop the course. In particular, grades of "incomplete" will not be awarded to students because they missed the drop deadline.
 
-*Incompletes:*
+**Incompletes:**  
 As per the Undergraduate Bulletin, the grade of Incomplete (I) will be given "only when the student has nearly completed the course requirements but because of circumstances beyond the student's control the work is not completed." A student granted an incomplete will make an agreement specifying what material must be made up, and a date for its completion. The incomplete will be converted to a normal grade on the agreed upon completion date based upon whatever material is submitted by that time.
 Important: Incompletes will not be given to students who have not fulfilled their class work obligations, and who, at the end of the semester, are looking to avoid failing the course. This is asking for special treatment.
 
-*Academic Integrity:*
+**Academic Integrity:**  
 It is every student’s responsibility to become familiar with the standards of academic integrity at the University. Claims of ignorance, of unintentional error, or of academic or personal pressures are not sufficient reasons for violations of academic integrity. See
 http://www.albany.edu/undergraduate_bulletin/regulations.html
 
-*Responsible Use of Information Technology:*  
+**Responsible Use of Information Technology:**  
 Students are required to read the University at Albany Policy for the Responsible Use of Information Technology available at the ITS Web Site: http://www.albany.edu/its/policies_responsible_use_of_IT.htm
 
-*Available Support Services:*  
+**Available Support Services:**    
 Reasonable accommodation will be provided for students with documented physical, sensory, cognitive, learning and psychiatric disorders. If you believe you have a disability requiring accommodation in this class, please notify the Director of Disability Resource Center (Campus Center 137, 442-5490). That office will provide the course instructor with verification of your disability, and will recommend appropriate accommodations. In general, it is the student's responsibility to contact the instructor at least one week before the relevant assignment to make arrangements.
 
-*College of Computing and Information:*
+**College of Computing and Information:**  
 Visit the CCI Facebook page for more details about the College and upcoming events: http://www.facebook.com/CollegeofComputingandInformation
 
-*Curriculum Advisement:*  
+**Curriculum Advisement:**  
 If you have questions about your INF major or minor, contact IS advisor Caroline Buinicky at isug@albany.edu, or Informatics/Information Science Undergraduate Program Director Jennifer Goodall at jgoodall@albany.edu. 
 
-*CCI Student Center:*  
+**CCI Student Center:**  
 The College of Computing and Information Student Center (LI-84) offers tutoring, career development, social events and academic advising. Please stop by or email at ccistudentcenter@gmail.com.
 
-*CCI Women In Technology (CCIWIT):*  
+**CCI Women In Technology (CCIWIT):**  
 The College of Computing and Information Women In Technology is dedicated to supporting, empowering, and building community among female faculty, graduate, and undergraduate students. The program also encourages girls in middle school and high school to pursue undergraduate and graduate studies in the fields related to computer science, informatics, and information science. CCIWIT initiatives are designed to address the critical need to bridge the achievement gap and increase access for women to enter the male-dominated computing and information technology fields. CCIWIT events are open to both women and men. More information can be found at CCI Women in Technology: http://cciwit.posterous.com/ and CCI Women in Technology on Facebook: http://www.facebook.com/groups/cciwit/.
 
 ## Course Schedule/Timeline
