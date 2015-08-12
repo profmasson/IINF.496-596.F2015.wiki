@@ -89,7 +89,7 @@ How Grades Will Be Earned (A=90-100; B=80-89; C=70-79; D=60-69; E/F=<60)
 10 points (10%): Individual Readiness Assessment Tests  
 20 points (20%): Team Readiness Assessment Tests  
 20 points (20%): Homework, In-class Work on Team Projects  
-30 points (30%): Collaborative Writing Assignment 
+30 points (30%): Collaborative Writing Assignment  
 20 points (20%): Peer-Graded Assessment of Team Member Performance  
 100 points (100%) Total 
 
@@ -285,8 +285,8 @@ Chapters:
 **Topics:**
 * Agile development and project management 
 * Infrastructure (technologies & techniques) 
-* Collaboration 
 * Governance & decision making 
+* Collaboration 
 
 #### October 1
 
@@ -307,7 +307,7 @@ https://dreamsongs.com/IHE/IHE-28.html
 
 #### October 8
 
-**Homework Due for October 1, 2015 Class**
+**Homework Due for October 8, 2015 Class**
 
 * **Read:** The Agile Manifesto
 By Martin Fowler and Jim Highsmith
@@ -326,19 +326,44 @@ https://www.youtube.com/watch?v=BdSiBlLafNY
 
 #### October 15
 
+**Homework Due for October 15, 2015 Class**
+
+* **Read:** Producing Open Source Software: How to Run a Successful Free Software Project  
+Chapter 2. Getting Started, &  
+Chapter 3. Technical Infrastructure  
+Karl Fogel
+
+**Classwork** 
+* Watch Halt and Catch Fire, Episode 106 (AMC, TWC)
+* Team based discussions & projects
+* Comparison of active open source projects to Fogel's recommendations.
+
 #### October 22
+
+**Homework Due for October 22, 2015 Class**
+
+* **Read:** Producing Open Source Software: How to Run a Successful Free Software Project  
+Chapter 4. Social and Political Infrastructure, &  
+Chapter 5. Money and Business    
+Karl Fogel
+
+**Classwork** 
+* Watch Halt and Catch Fire, Episode 107 (AMC, TWC)
+* Team based discussions & projects
+* Comparison of active open source projects to Fogel's recommendations.
 
 #### October 29
 
 ***NO CLASS!***
 
-### Unit Four: Open Source Communities (November 5 - 26))
-
-Objectives and goals 
-Operations 
-Promotion and Participation 
-
 #### November 5
+
+* **Read:** Producing Open Source Software: How to Run a Successful Free Software Project  
+Chapter 6. Communications, &  
+Chapter 8. Managing Participants
+
+### Unit Four: Open Source Communities (November 12 - 26))
+
 
 #### November 12
 
