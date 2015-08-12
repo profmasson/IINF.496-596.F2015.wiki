@@ -153,82 +153,203 @@ The College of Computing and Information Women In Technology is dedicated to sup
 
 ## Course Schedule/Timeline
 
-### Unit One: Introduction to IINF 496/596
+### Unit One: Introduction to IINF 496/596 (Aug. 27)
 
-August 27
+**Topics:**
+* Understanding the value of this course  
+* Understanding how the course will be run 
+
+#### August 27
+
+**Classwork**
+* Why this course is awesome!  
+* Review of Syllabus  
+* [Revolution OS](https://www.youtube.com/watch?v=jw8K460vx1c) 
  
-### Unit One: Principles
+### Unit Two: Principles (Sept. 3 - 24)
 
-September 3, 10, 17 & 24
-
-Topics:
+**Topics:**
 * The Emergence of free and open source software 
 * The Open Source Definition 
 * Lessons in, and for, open source design, development a deployment 
 
-**Activities Due for September 3, 2015 Class**
+#### September 3
+ 
+**Homework Due for September 3, 2015 Class**
 
-**Read:** A Brief History of Hackerdom  
+* **Read:** A Brief History of Hackerdom  
 E. Raymond  
 http://www.catb.org/%7Eesr/writings/cathedral-bazaar/hacker-history
-
-**Read:** What is free software? The Free Software Definition  
+* **Read:** What is free software? The Free Software Definition  
 The Free Software Foundation  
 http://www.gnu.org/philosophy/free-sw.html
-
-**Read:** Open Sources: Voices from the Open Source Revolution, The GNU Operating System and the Free Software Movement  
+* **Read:** Open Sources: Voices from the Open Source Revolution, The GNU Operating System and the Free Software Movement  
 Richard Stallman; O’Reilly (July, 2008).  
 http://oreilly.com/openbook/opensources/book/stallman.html
-
-**Read:** Open Source Definition  
+* **Read:** Open Source Definition  
 The Open Source Initiative  
 http://opensource.org/osd
-
-**Read:** Open Sources: Voices from the Open Source Revolution, The Open Source Definition  
+* **Read:** Open Sources: Voices from the Open Source Revolution, The Open Source Definition  
 Bruce Perens; O’Reilly (July, 2008).  
 http://oreilly.com/openbook/opensources/book/perens.html
 
-**Activities Due for September 10, 2015 Class**
+*Other readings will be added as the semester progresses.*
 
-**Read:** Goodbye, "free software"; hello, "open source"  
+**Classwork**
+* Readiness Assessment Test (RAT)  
+* Watch Halt and Catch Fire, Episode 101 (AMC, TWC)
+* Team based discussions & projects
+
+#### September 10
+
+**Homework Due for September 10, 2015 Class**
+
+* **Read:** Goodbye, "free software"; hello, "open source"  
 Eric Raymond  
 http://www.catb.org/esr/open-source.html
-
-**Read,** Why Open Source misses the point of Free Software,  
+* **Read,** Why Open Source misses the point of Free Software,  
 The Free Software Foundation  
 https://www.gnu.org/philosophy/open-source-misses-the-point.html
-
-**Read:** Why “Free Software” is better than “Open Source”
+* **Read:** Why “Free Software” is better than “Open Source”
 The Free Software Foundation
 https://www.gnu.org/philosophy/free-software-for-freedom.html
-
-**Read** Response to: Is there a difference between free software and open source software?  
+* **Read** Response to: Is there a difference between free software and open source software?  
 Eliah Kagan  
 http://askubuntu.com/questions/78958/is-there-a-difference-between-free-software-and-open-source-software
+* **Visit:** Github repository: "IINF.496-596.F2015".
+https://github.com/profmasson/IINF.496-596.F2015  
 
-**Watch:** Halt and Catch Fire, Episode 101 (AMC, TWC)
-http://www.amctv.com/full-episodes/halt-and-catch-fire  
+*Other readings will be added as the semester progresses.*
 
-**Report (via email to, pmasson@albany.edu):** References to open source specifically or openness—may be technical, cultural (community-oriented) or business related—and how you as an open source advocate would raise awareness and adoption at each opportunity; 
+**Classwork**
+* Watch Halt and Catch Fire, Episode 102 (AMC, TWC)
+* Team based discussions & projects
 
-**Visit:** Github repository: "IINF.496-596.F2015".
+#### September 17
+
+**Homeowrk Due for September 17, 2015 Class**
+
+* **Read:** Why You Should Care  
+Eric Raymond  
+http://www.catb.org/esr/writings/cathedral-bazaar/introduction/  
+* **Read:** Open vs. Fauxpen  
+Doc Searls  
+http://www.linuxjournal.com/content/open-vs-fauxpen  
+* **Read:** Openwashing  
+Michelle Thorne  
+http://michellethorne.cc/2009/03/openwashing/  
+* **Read:** How to Spot Openwashing  
+Klint Finley  
+http://readwrite.com/2011/02/03/how_to_spot_openwashing  
+* **Explore:** The Open Source Way  
+http://www.theopensourceway.org/  
+* **Visit:** Github repository "IINF.496-596.F2015,”  
+Create an account and introduce yourself to the class by creating a wiki page.  
 https://github.com/profmasson/IINF.496-596.F2015
 
-## Unit Two: Open Source Practices
-Agile development and project management 
-Infrastructure (technologies & techniques) 
-Collaboration 
-Governance & decision making 
-Important Dates:
-October 1, 8, 15, 22, 
-No class 29
-Unit three: Open Source Communities
+***Other readings will be added as the semester progresses.***
+
+**Classwork**
+* Watch Halt and Catch Fire, Episode 103 (AMC, TWC)
+* Team based discussions & projects
+
+#### September 24
+
+**Homework Due for September 24, 2015 Class**
+
+* **Read:** The Cathedral and the Bazaar  
+By Eric S. Raymond.  
+http://www.catb.org/~esr/writings/cathedral-bazaar/cathedral-bazaar/  
+Chapters:  
+ * The Cathedral and the Bazaar;  
+ * The Mail Must Get through;
+ * The Importance of Having Users;
+ * Release Early, Release Often;
+ * How Many Eyeballs Tame Complexity;
+ * When Is a Rose Not a Rose?;
+ * Popclient becomes Fetchmail;
+ * Fetchmail Grows Up;
+ * A Few More Lessons from Fetchmail;
+ * Necessary Preconditions for the Bazaar Style, and;
+ * The Social Context of Open-Source Software.
+
+**Classwork**
+* Readiness Assessment Test (RAT)  
+* Watch Halt and Catch Fire, Episode 104 (AMC, TWC)
+* Team based discussions & projects
+
+***Other readings will be added as the semester progresses.***
+
+### Unit Three: Open Source Practices (October 1 - 22)
+
+**Topics:**
+* Agile development and project management 
+* Infrastructure (technologies & techniques) 
+* Collaboration 
+* Governance & decision making 
+
+#### October 1
+
+**Homework Due for October 1, 2015 Class**
+
+* **Read:** Manifesto for Agile Software Development
+http://agilemanifesto.org/
+* **Read:** Principles behind the Agile Manifesto
+http://agilemanifesto.org/principles.html
+* **Read:** Hacking and Refactoring, by E. Raymond
+http://www.catb.org/~esr/writings/hacking-and-refactoring.html
+* **Read:** Open Source and Agile Methodologies, by Richard P. Gabriel
+https://dreamsongs.com/IHE/IHE-28.html
+
+**Classwork** 
+* Watch Halt and Catch Fire, Episode 105 (AMC, TWC)
+* Team based discussions & projects
+
+#### October 8
+
+**Homework Due for October 1, 2015 Class**
+
+* **Read:** The Agile Manifesto
+By Martin Fowler and Jim Highsmith
+http://www.drdobbs.com/open-source/the-agile-manifesto/184414755
+* **Read:** Agile Principles and Values
+by Jeff Sutherland
+http://msdn.microsoft.com/en-us/library/dd997578.aspx
+* **Watch:** "Why Agile Works"
+By Alistair Cockburn
+https://www.youtube.com/watch?v=BdSiBlLafNY
+
+**Classwork** 
+* Readiness Assessment Test (RAT)
+* Watch Halt and Catch Fire, Episode 105 (AMC, TWC)
+* Team based discussions & projects
+
+#### October 15
+
+#### October 22
+
+#### October 29
+
+***NO CLASS!***
+
+### Unit Four: Open Source Communities (November 5 - 26))
+
 Objectives and goals 
 Operations 
 Promotion and Participation 
-Important dates:
-November 5, 12, 
-No class: 19, 26
+
+#### November 5
+
+#### November 12
+
+#### November 19
+
+***NO CLASS!***
+
+#### November 26
+
+***NO CLASS!***
+
 Unit Four: Openness
 Beyond software development projects. 
 Important dates:
