@@ -157,8 +157,8 @@ The College of Computing and Information Women In Technology is dedicated to sup
 ### Unit One: Introduction to IINF 496/596 (Aug. 27)
 
 **Unit Topics / Objectives:**
-* The value of this course  
-* How the course will be run 
+* The value of this course / Discover the importance of open source software development methods and communities in technology and business. 
+* How the course will be run /  Understand the requirements for participation and the course's organization.
 
 #### August 27
 
