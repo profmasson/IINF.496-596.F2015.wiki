@@ -474,4 +474,4 @@ Chapter 2. The Open Organization Defined
 Develop a business plan and project community for "Mutiny."  
 ***DUE DAY OF FINAL***
 
-*All original content is distribute with a [Creative Commons BY 4.0 License / CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)*
+*All original content is distributed with a [Creative Commons BY 4.0 License / CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)*
