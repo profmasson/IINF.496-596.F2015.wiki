@@ -1,0 +1,1 @@
+*Copyright P. Masson 2015. All original content within the IINF.496-596.F2015 repository is distributed with a [Creative Commons BY 4.0 License / CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)*
