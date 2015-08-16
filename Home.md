@@ -409,10 +409,30 @@ Chapter 5. Supporting Workflows with Tools
 * Openness / Recognize the use of open source principles and practices beyond software development projects.
 
 #### November 19
-
-* **Read:** Iterating Towards Open: Defining “Open”  
-David Wiley  
-http://opencontent.org/blog/archives/1123
+* **Read:** Wikipedia: Open Content  
+https://en.wikipedia.org/wiki/Open_content  
+* **Read:** Wikipedia: Open Educational Resources  
+https://en.wikipedia.org/wiki/Open_educational_resources  
+* **Read:** Wikipedia: Open Source Cola  
+https://en.wikipedia.org/wiki/Open-source_cola  
+* **Read:** Wikipedia: Open Source Beer  
+https://en.wikipedia.org/wiki/Open_Source_Beer_Project
+* **Read:** Wikipedia: Open Source Governance  
+https://en.wikipedia.org/wiki/Open-source_governance  
+* **Read:** Wikipedia: Open Source Hardware  
+https://en.wikipedia.org/wiki/Open-source_hardware  
+* **Read:** Wikipedia: Open Source Music  
+https://en.wikipedia.org/wiki/Open_music  
+* **Explore:** Drupal Community  
+https://www.drupal.org/documentation/develop
+* **Explore:** MoodleDev  
+https://docs.moodle.org/dev/Main_Page  
+* **Explore:** Mozilla Developer Network  
+https://developer.mozilla.org/en-US/  
+* **Explore:** ReditDev  
+https://www.reddit.com/r/redditdev  
+* **Explore:** Twitter Developers  
+https://dev.twitter.com/  
 
 ***Other readings will be added as the semester progresses.***
 
@@ -425,7 +445,15 @@ http://opencontent.org/blog/archives/1123
 
 ***NO CLASS!***
 
-December 3
+#### December 3
+
+* **Read:** The Open Organization: Igniting Passion and Performance  
+https://www.redhat.com/en/about/blog/excerpt-red-hat-ceo-jim-whitehursts-new-book-open-organization-igniting-passion-and-performance  
+Forward & Chapter 1. Why Opening Up Your Organization Matters  
+* **Read:** The Open Organization: A New Era of Leadership and Organizational Development  
+Philip A. Foster  
+https://www.ashgate.com/pdf/SamplePages/The-Open-Organization-CH2.pdf  
+Chapter 2. The Open Organization Defined 
 
 ***Other readings will be added as the semester progresses.***
 
