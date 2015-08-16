@@ -9,10 +9,10 @@ Office hours: by appointment (please email me with at least 1 day notice)
 Contact information: pmasson@albany.edu  
 
 ## Course Description
-This course is an introduction to the principles and practices of open source software communities. It is organized in four major topics: Economics, Community, Intellectual Rights, and Software Practices. The course begins with the study of economics and the business models of open source, in particular, clarifying the apparent contradiction between free flow of information and the funding and compensation of participants. Building on the basis of economics, the course then covers copyright, patents, trademarks, licensing and basic concepts of contracts. The social and behavioral aspects of open source communities are covered to help understand the motivations that drive participants, and to become familiar with the mechanisms that can be used to encourage and foster active participation. Along the course, hands­-on activities on the use of software tools are performed in order to develop skills on the practices of participation.
+This course is an introduction to the principles and practices of open source software communities. It is organized into three major areas of study: historical context and impact; community models and infrastructure, and; contemporary adoption and landscape. The course begins with a historical survey for the emergence of open source software as a development and economic model, clarifying the apparent contradictions between the free flow of information and funding / compensation of participants. The social and behavioural aspects of open source communities are covered to help understand the motivations that drive participants, and to become familiar with the mechanisms that can be used to encourage and foster active participation. Finally, the course will expose students to the use of open source software development across industries and even how the open source ethos is impacting fields of endeavour outside software and technology. Throughout the course, hands­-on activities in the use of software tools as well as collaboration activities are performed in order to develop skills on the principles and practices of participation.
 
 ## Course Goals
-Students will come to understand Open source as a development method for software that harnesses the power of distributed peer review and transparency of process. Students will assess and understand the promise of open source as an approach for development and distribution, leading to higher quality, better reliability, more flexibility, lower cost, and an end to predatory vendor lock-in. Students will be able to abstract the open source ideals in order to apply those principles and practices to other artifacts.
+Students will come to understand Open source as a development method for software that harnesses the power of distributed peer review and transparency of process. Students will assess and understand the promise of open source as an approach for development and distribution, leading to higher quality, better reliability, more flexibility, lower cost, and an end to predatory vendor lock-in. Students will be able to abstract the open source ideals in order to apply those principles and practices to other artefacts.
 
 What will you now do that you could not do before?
 
@@ -151,13 +151,14 @@ The College of Computing and Information Student Center (LI-84) offers tutoring,
 **CCI Women In Technology (CCIWIT):**  
 The College of Computing and Information Women In Technology is dedicated to supporting, empowering, and building community among female faculty, graduate, and undergraduate students. The program also encourages girls in middle school and high school to pursue undergraduate and graduate studies in the fields related to computer science, informatics, and information science. CCIWIT initiatives are designed to address the critical need to bridge the achievement gap and increase access for women to enter the male-dominated computing and information technology fields. CCIWIT events are open to both women and men. More information can be found at CCI Women in Technology: http://cciwit.posterous.com/ and CCI Women in Technology on Facebook: http://www.facebook.com/groups/cciwit/.
 
-## Course Schedule/Timeline
+## Course Schedule / Activities
+***NOTE: This schedule is subject to change.*** 
 
 ### Unit One: Introduction to IINF 496/596 (Aug. 27)
 
-**Topics:**
-* Understanding the value of this course  
-* Understanding how the course will be run 
+**Unit Topics / Objectives:**
+* The value of this course  
+* How the course will be run 
 
 #### August 27
 
@@ -168,10 +169,10 @@ The College of Computing and Information Women In Technology is dedicated to sup
  
 ### Unit Two: Principles (Sept. 3 - 24)
 
-**Topics:**
-* The Emergence of free and open source software 
-* The Open Source Definition 
-* Lessons in, and for, open source design, development a deployment 
+**Unit Topics / Objectives:**
+* The Emergence of free and open source software / Understand the motivations and events that led to the rise of open source software. 
+* The Open Source Definition / Articulate what open source software is--and what it is not.
+* Lessons in, and for, open source design, development a deployment / Identify common principles and practices in open source development and communities.
 
 #### September 3
  
@@ -196,7 +197,7 @@ http://oreilly.com/openbook/opensources/book/perens.html
 *Other readings will be added as the semester progresses.*
 
 **Classwork**
-* Readiness Assessment Test (RAT)  
+* Readiness Assessment Test I (iRAT/tRAT)  
 * Watch Halt and Catch Fire, Episode 101 (AMC, TWC)
 * Team based discussions & projects
 
@@ -227,7 +228,7 @@ https://github.com/profmasson/IINF.496-596.F2015
 
 #### September 17
 
-**Homeowrk Due for September 17, 2015 Class**
+**Homework Due for September 17, 2015 Class**
 
 * **Read:** Why You Should Care  
 Eric Raymond  
@@ -241,8 +242,6 @@ http://michellethorne.cc/2009/03/openwashing/
 * **Read:** How to Spot Openwashing  
 Klint Finley  
 http://readwrite.com/2011/02/03/how_to_spot_openwashing  
-* **Explore:** The Open Source Way  
-http://www.theopensourceway.org/  
 * **Visit:** Github repository "IINF.496-596.F2015,”  
 Create an account and introduce yourself to the class by creating a wiki page.  
 https://github.com/profmasson/IINF.496-596.F2015
@@ -274,7 +273,7 @@ Chapters:
  * The Social Context of Open-Source Software.
 
 **Classwork**
-* Readiness Assessment Test (RAT)  
+* Readiness Assessment Test II (iRAT/tRAT) 
 * Watch Halt and Catch Fire, Episode 104 (AMC, TWC)
 * Team based discussions & projects
 
@@ -282,11 +281,11 @@ Chapters:
 
 ### Unit Three: Open Source Practices (October 1 - 22)
 
-**Topics:**
-* Agile development and project management 
-* Infrastructure (technologies & techniques) 
-* Governance & decision making 
-* Collaboration 
+**Unit Topics / Objectives:**
+* Agile project management and open source development / Understand how incremental and iterative approaches support the development open source software and cultivate community.
+* Open Source Infrastructure technologies & techniques / Discover and evaluate the tools used to develop, distribute and manage open source software.
+* Governance / Identify and assess various decision making making models within open source communities of practice.
+* The open source ethos / Explore the value proposition of open source principles and practice.
 
 #### October 1
 
@@ -301,7 +300,10 @@ http://www.catb.org/~esr/writings/hacking-and-refactoring.html
 * **Read:** Open Source and Agile Methodologies, by Richard P. Gabriel
 https://dreamsongs.com/IHE/IHE-28.html
 
+***Other readings will be added as the semester progresses.***
+
 **Classwork** 
+* Readiness Assessment Test III (iRAT/tRAT) 
 * Watch Halt and Catch Fire, Episode 105 (AMC, TWC)
 * Team based discussions & projects
 
@@ -319,8 +321,9 @@ http://msdn.microsoft.com/en-us/library/dd997578.aspx
 By Alistair Cockburn
 https://www.youtube.com/watch?v=BdSiBlLafNY
 
+***Other readings will be added as the semester progresses.***
+
 **Classwork** 
-* Readiness Assessment Test (RAT)
 * Watch Halt and Catch Fire, Episode 105 (AMC, TWC)
 * Team based discussions & projects
 
@@ -333,7 +336,10 @@ Chapter 2. Getting Started, &
 Chapter 3. Technical Infrastructure  
 Karl Fogel
 
+***Other readings will be added as the semester progresses.***
+
 **Classwork** 
+* Readiness Assessment Test IV (iRAT/tRAT) 
 * Watch Halt and Catch Fire, Episode 106 (AMC, TWC)
 * Team based discussions & projects
 * Comparison of active open source projects to Fogel's recommendations.
@@ -346,6 +352,8 @@ Karl Fogel
 Chapter 4. Social and Political Infrastructure, &  
 Chapter 5. Money and Business    
 Karl Fogel
+
+***Other readings will be added as the semester progresses.***
 
 **Classwork** 
 * Watch Halt and Catch Fire, Episode 107 (AMC, TWC)
@@ -362,10 +370,22 @@ Karl Fogel
 Chapter 6. Communications, &  
 Chapter 8. Managing Participants
 
-### Unit Four: Open Source Communities (November 12 - 26))
+***Other readings will be added as the semester progresses.***
 
+**Classwork** 
+
+### Unit Four: Contemporary Theory & Industry Impact (November 12 - December 3)
+
+**Unit Topics / Objectives:**
+* Organizational adoption and participation / Understand how public and private sector is using and contributing to open source software and communities.
+* Openness / Recognize the use of open source principles and practices beyond software development projects.
 
 #### November 12
+
+***Other readings will be added as the semester progresses.***
+
+**Classwork** 
+* Readiness Assessment Test IV (iRAT/tRAT) 
 
 #### November 19
 
@@ -375,7 +395,8 @@ Chapter 8. Managing Participants
 
 ***NO CLASS!***
 
-Unit Four: Openness
-Beyond software development projects. 
-Important dates:
 December 3
+
+***Other readings will be added as the semester progresses.***
+
+**Classwork** 
