@@ -324,7 +324,7 @@ https://www.youtube.com/watch?v=BdSiBlLafNY
 ***Other readings will be added as the semester progresses.***
 
 **Classwork** 
-* Watch Halt and Catch Fire, Episode 105 (AMC, TWC)
+* Watch Halt and Catch Fire, Episode 106 (AMC, TWC)
 * Team based discussions & projects
 
 #### October 15
@@ -345,7 +345,7 @@ Chapter 2. Planning your Community
 
 **Classwork** 
 * Readiness Assessment Test IV (iRAT/tRAT) 
-* Watch Halt and Catch Fire, Episode 106 (AMC, TWC)
+* Watch Halt and Catch Fire, Episode 107 (AMC, TWC)
 * Team based discussions & projects
 
 #### October 22
@@ -364,7 +364,7 @@ Chapter 8. Governance
 ***Other readings will be added as the semester progresses.***
 
 **Classwork** 
-* Watch Halt and Catch Fire, Episode 107 (AMC, TWC)
+* Watch Halt and Catch Fire, Episode 108 (AMC, TWC)
 * Team based discussions & projects
 
 #### October 29
@@ -385,7 +385,7 @@ Chapter 3. Communicating Clearly
 ***Other readings will be added as the semester progresses.***
 
 **Classwork** 
-* Watch Halt and Catch Fire, Episode 108 (AMC, TWC)
+* Watch Halt and Catch Fire, Episode 109 (AMC, TWC)
 * Team based discussions & projects
 
 #### November 12
@@ -399,7 +399,7 @@ Jono Bacon
 Chapter 5. Supporting Workflows with Tools
 
 **Classwork** 
-* Watch Halt and Catch Fire, Episode 109 (AMC, TWC)
+* Watch Halt and Catch Fire, Episode 110 (AMC, TWC)
 * Team based discussions & projects
 
 ### Unit Four: Contemporary Theory & Industry Impact (November 19 - December 3)
@@ -410,11 +410,14 @@ Chapter 5. Supporting Workflows with Tools
 
 #### November 19
 
+* **Read:** Iterating Towards Open: Defining “Open”  
+David Wiley  
+http://opencontent.org/blog/archives/1123
+
 ***Other readings will be added as the semester progresses.***
 
 **Classwork** 
 * Readiness Assessment Test V (iRAT/tRAT) 
-* Watch Halt and Catch Fire, Episode 110 (AMC, TWC)
 * Team based discussions & projects
 
 
@@ -427,4 +430,5 @@ December 3
 ***Other readings will be added as the semester progresses.***
 
 **Classwork** 
-* Team based discussions & projects
+* Introduce and begin course final / class term paper: Develop a business plan and project community for "Mutiny."   
+***DUE DAY OF FINAL***
