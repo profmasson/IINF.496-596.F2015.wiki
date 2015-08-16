@@ -332,9 +332,14 @@ https://www.youtube.com/watch?v=BdSiBlLafNY
 **Homework Due for October 15, 2015 Class**
 
 * **Read:** Producing Open Source Software: How to Run a Successful Free Software Project  
-Chapter 2. Getting Started, &  
-Chapter 3. Technical Infrastructure  
-Karl Fogel
+http://producingoss.com/en/index.html
+Chapter 2. Getting Started 
+Karl Fogel  
+* **Read:** The Art of Community, Building the New Age of Participation  
+http://www.artofcommunityonline.org/downloads/jonobacon-theartofcommunity-1ed.pdf  
+Jono Bacon  
+Chapter 1. The Art of Community, &
+Chapter 2. Planning your Community
 
 ***Other readings will be added as the semester progresses.***
 
@@ -342,23 +347,24 @@ Karl Fogel
 * Readiness Assessment Test IV (iRAT/tRAT) 
 * Watch Halt and Catch Fire, Episode 106 (AMC, TWC)
 * Team based discussions & projects
-* Comparison of active open source projects to Fogel's recommendations.
 
 #### October 22
 
 **Homework Due for October 22, 2015 Class**
 
 * **Read:** Producing Open Source Software: How to Run a Successful Free Software Project  
-Chapter 4. Social and Political Infrastructure, &  
-Chapter 5. Money and Business    
+Chapter 4. Social and Political Infrastructure
 Karl Fogel
+* **Read:** The Art of Community, Building the New Age of Participation  
+http://www.artofcommunityonline.org/downloads/jonobacon-theartofcommunity-1ed.pdf  
+Jono Bacon  
+Chapter 8. Governance
 
 ***Other readings will be added as the semester progresses.***
 
 **Classwork** 
 * Watch Halt and Catch Fire, Episode 107 (AMC, TWC)
 * Team based discussions & projects
-* Comparison of active open source projects to Fogel's recommendations.
 
 #### October 29
 
@@ -369,27 +375,45 @@ Karl Fogel
 * **Read:** Producing Open Source Software: How to Run a Successful Free Software Project  
 Chapter 6. Communications, &  
 Chapter 8. Managing Participants
+* **Read:** The Art of Community, Building the New Age of Participation  
+http://www.artofcommunityonline.org/downloads/jonobacon-theartofcommunity-1ed.pdf  
+Jono Bacon  
+Chapter 3. Communicating Clearly
 
 ***Other readings will be added as the semester progresses.***
 
 **Classwork** 
+* Watch Halt and Catch Fire, Episode 108 (AMC, TWC)
+* Team based discussions & projects
 
-### Unit Four: Contemporary Theory & Industry Impact (November 12 - December 3)
+#### November 12
+
+* **Read:** Producing Open Source Software: How to Run a Successful Free Software Project  
+Chapter 3. Technical Infrastructure
+* **Read:** The Art of Community, Building the New Age of Participation  
+http://www.artofcommunityonline.org/downloads/jonobacon-theartofcommunity-1ed.pdf  
+Jono Bacon  
+Chapter 5. Supporting Workflows with Tools
+
+**Classwork** 
+* Watch Halt and Catch Fire, Episode 109 (AMC, TWC)
+* Team based discussions & projects
+
+### Unit Four: Contemporary Theory & Industry Impact (November 19 - December 3)
 
 **Unit Topics / Objectives:**
 * Organizational adoption and participation / Understand how public and private sector is using and contributing to open source software and communities.
 * Openness / Recognize the use of open source principles and practices beyond software development projects.
 
-#### November 12
+#### November 19
 
 ***Other readings will be added as the semester progresses.***
 
 **Classwork** 
-* Readiness Assessment Test IV (iRAT/tRAT) 
+* Readiness Assessment Test V (iRAT/tRAT) 
+* Watch Halt and Catch Fire, Episode 110 (AMC, TWC)
+* Team based discussions & projects
 
-#### November 19
-
-***NO CLASS!***
 
 #### November 26
 
@@ -400,3 +424,4 @@ December 3
 ***Other readings will be added as the semester progresses.***
 
 **Classwork** 
+* Team based discussions & projects
