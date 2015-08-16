@@ -373,6 +373,8 @@ Chapter 8. Governance
 
 #### November 5
 
+**Homework Due for November 5, 2015 Class**
+
 * **Read:** Producing Open Source Software: How to Run a Successful Free Software Project  
 http://producingoss.com/en/index.html  
 Chapter 6. Communications, &  
@@ -389,6 +391,8 @@ Chapter 3. Communicating Clearly
 * Team based discussions & projects
 
 #### November 12
+
+**Homework Due for November 12, 2015 Class**
 
 * **Read:** Producing Open Source Software: How to Run a Successful Free Software Project  
 http://producingoss.com/en/index.html  
@@ -409,6 +413,9 @@ Chapter 5. Supporting Workflows with Tools
 * Openness / Recognize the use of open source principles and practices beyond software development projects.
 
 #### November 19
+
+**Homework Due for November 19, 2015 Class**
+
 * **Read:** Wikipedia: Open Content  
 https://en.wikipedia.org/wiki/Open_content  
 * **Read:** Wikipedia: Open Educational Resources  
@@ -449,6 +456,8 @@ Develop a business plan and project community for "Mutiny."
 ***NO CLASS!***
 
 #### December 3
+
+**Homework Due for December 3, 2015 Class**
 
 * **Read:** The Open Organization: Igniting Passion and Performance  
 https://www.redhat.com/en/about/blog/excerpt-red-hat-ceo-jim-whitehursts-new-book-open-organization-igniting-passion-and-performance  
