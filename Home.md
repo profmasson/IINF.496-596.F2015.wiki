@@ -439,6 +439,9 @@ https://dev.twitter.com/
 **Classwork** 
 * Readiness Assessment Test V (iRAT/tRAT) 
 * Team based discussions & projects
+* Introduce and begin course final / class term paper:  
+Develop a business plan and project community for "Mutiny."  
+***DUE DAY OF FINAL***
 
 
 #### November 26
@@ -458,5 +461,6 @@ Chapter 2. The Open Organization Defined
 ***Other readings will be added as the semester progresses.***
 
 **Classwork** 
-* Introduce and begin course final / class term paper: Develop a business plan and project community for "Mutiny."   
+* Continue work on course final / class term paper:  
+Develop a business plan and project community for "Mutiny."  
 ***DUE DAY OF FINAL***
