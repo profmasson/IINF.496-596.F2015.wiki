@@ -332,7 +332,7 @@ https://www.youtube.com/watch?v=BdSiBlLafNY
 **Homework Due for October 15, 2015 Class**
 
 * **Read:** Producing Open Source Software: How to Run a Successful Free Software Project  
-http://producingoss.com/en/index.html
+http://producingoss.com/en/index.html  
 Chapter 2. Getting Started 
 Karl Fogel  
 * **Read:** The Art of Community, Building the New Age of Participation  
@@ -353,6 +353,7 @@ Chapter 2. Planning your Community
 **Homework Due for October 22, 2015 Class**
 
 * **Read:** Producing Open Source Software: How to Run a Successful Free Software Project  
+http://producingoss.com/en/index.html  
 Chapter 4. Social and Political Infrastructure
 Karl Fogel
 * **Read:** The Art of Community, Building the New Age of Participation  
@@ -373,6 +374,7 @@ Chapter 8. Governance
 #### November 5
 
 * **Read:** Producing Open Source Software: How to Run a Successful Free Software Project  
+http://producingoss.com/en/index.html  
 Chapter 6. Communications, &  
 Chapter 8. Managing Participants
 * **Read:** The Art of Community, Building the New Age of Participation  
@@ -389,7 +391,8 @@ Chapter 3. Communicating Clearly
 #### November 12
 
 * **Read:** Producing Open Source Software: How to Run a Successful Free Software Project  
-Chapter 3. Technical Infrastructure
+http://producingoss.com/en/index.html  
+Chapter 3. Technical Infrastructure  
 * **Read:** The Art of Community, Building the New Age of Participation  
 http://www.artofcommunityonline.org/downloads/jonobacon-theartofcommunity-1ed.pdf  
 Jono Bacon  
