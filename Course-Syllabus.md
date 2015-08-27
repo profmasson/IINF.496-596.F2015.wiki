@@ -4,7 +4,7 @@
 Days/times: Thursdays 2:45PM - 5:35PM  
 Location: BB 217  
 Instructor: Patrick Masson  
-Office location: BA 456 & teleconference  
+Office location: BA 356 & teleconference  
 Office hours: by appointment (please email me with at least 1 day notice)  
 Contact information: pmasson@albany.edu  
 
