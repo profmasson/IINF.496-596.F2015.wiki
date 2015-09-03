@@ -77,10 +77,10 @@ A typical class session will unfold in the following steps:
  * An individual part (iRAT)--each student will answer the questions on the test individually.  
  * A group part (tRAT)-- after completing the individual component, you will work in your teams to come up with a group answer to the test.  
  * Scoring for both the iRAT and tRAT will be:  
-   * Correct answer select on first try, 10pt.s   
-   * Correct answer select on second try, 7pt.s    
-   * Correct answer select on third try, 4pt.s    
-   * Correct answer select on fourth try, 1pt.    
+   * Correct answer select on first try, 10pt.s  
+   * Correct answer select on second try, 7pt.s  
+   * Correct answer select on third try, 4pt.s  
+   * Correct answer select on fourth try, 1pt.  
    * Correct answer select on fourth try, 0pt.    
  * Appeals--if your team believes the answer selected by the instructor is not correct and/or you believe the question was ambiguous, you may prepare an appeal; it must be in writing and given to the instructor.    If it is decided that your appeal has sufficient merit, credit will be restored to the group part (and consequently to each member of the group). 
 * Peer Evaluation: You will have the chance to provide feedback to your team members on a regular basis throughout the semester. This will help everyone improve their skills and value peer-assessment practices. Specific details on peer-evaluation will be provided at the beginning of every class.
