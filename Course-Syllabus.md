@@ -73,10 +73,16 @@ The majority of work in this class will be performed in teams. On the first day 
 A typical class session will unfold in the following steps:
 
 * Preparation: You will complete specified readings before the class. Reading assignments will be posted in Github. All reading assignments must be completed before the next class in order to actively participate with your team and across teams in the class.
-* Readiness Assessment Tests (RATs): During this course you will be given several Readiness Assessment Tests. These tests will be similar to quizzes, but with several important distinctions. There will be three components to them, as well as a flexible method of answering the items on the test:
-** An individual part (iRAT)--each student will answer the questions on the test individually. 
-** A group part (tRAT)-- after completing the individual component, you will work in your teams to come up with a group answer to the test. 
-** Appeals--if your team believes the answer selected by the instructor is not correct and/or you believe the question was ambiguous, you may prepare an appeal; it must be in writing and given to the instructor. If it is decided that your appeal has sufficient merit, credit will be restored to the group part (and consequently to each member of the group). 
+* Readiness Assessment Tests (RATs): During this course you will be given several Readiness Assessment Tests. These tests will be similar to quizzes, but with several important distinctions. There will be three components to them, as well as a flexible method of answering the items on the test:  
+** An individual part (iRAT)--each student will answer the questions on the test individually.  
+** A group part (tRAT)-- after completing the individual component, you will work in your teams to come up with a group answer to the test.  
+** Scoring for both the iRAT and tRAT will be:  
+*** Correct answer select on first try, 10pt.s  
+*** Correct answer select on second try, 7pt.s   
+*** Correct answer select on third try, 4pt.s  
+*** Correct answer select on fourth try, 1pt.  
+*** Correct answer select on fourth try, 0pt.  
+** Appeals--if your team believes the answer selected by the instructor is not correct and/or you believe the question was ambiguous, you may prepare an appeal; it must be in writing and given to the instructor.    If it is decided that your appeal has sufficient merit, credit will be restored to the group part (and consequently to each member of the group). 
 * Peer Evaluation: You will have the chance to provide feedback to your team members on a regular basis throughout the semester. This will help everyone improve their skills and value peer-assessment practices. Specific details on peer-evaluation will be provided at the beginning of every class.
 * In-Class Activities: Discussion topics, activities and projects will be assigned to your team, based on the common reading material and building on previous discussions. Most of the questions to be discussed in class do not have a right answer, rather a best answer, informed by discussions within the team, individual perspectives, and the content of the readings and other homework. These class activities are a mechanism for examining the many arguments that can weight in a discussion. For example, a typical question could be: “What should be the ideal duration of copyright for software, as opposed to books, and why ?”
 
