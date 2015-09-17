@@ -1,0 +1,1 @@
+Hi all, I am Hagyoung (Ha-Gyoung). I'm an informatics major with a concentration in social media. I'm from South Korea, and this is my fifth year in the U.S. Hope we have fun this semester.
