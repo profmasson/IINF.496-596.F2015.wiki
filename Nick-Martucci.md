@@ -1,0 +1,2 @@
+Hey All,
+My name is Nick, I'm a senior here at UAlbany with a major in informatics. I have a concentration in Interactive User Experience or more commonly known as front end design. I generally deal with Web development and digital media editing. I'm looking forward to a great semester and a fun time in class.
