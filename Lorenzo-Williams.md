@@ -1,0 +1,3 @@
+Good Day
+
+My name is Lorenzo Williams.I am a senior at Ualbany majoring in Informatics with a minor in business administration, i transferred to Ualbany in 2013 as i made my transitioned out of the armed forces.It was difficult moving from California to New York but i have enjoyed the little time that i have spent here and look forward to spending this time with you all in class while learning more about this interesting subject.
