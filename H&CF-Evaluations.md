@@ -22,3 +22,5 @@ In episode 5 we really start to see how an open source project is supposed to wo
 Joe mentions to Cameron "How do you think a problem this big works?"....."Throwing as many people at the problem as Bosworth will approve." Cameron also quotes Brooke's Law saying "adding programs to speed up a software project only makes it later". 
 
 The process of adding team work into the open source  helps bring out the whole idea that helps reach the goal of the process.  It provides more feed back and helps to get and solve the problems much better and helps set goals that you are trying to reach faster.
+
+After Cameron has the interaction with Joe Sr., she gains the take what you want attitude. This allows her to push for a more open source methodology of development of software. She takes the "cheaters" of adventure and makes them a team of separate coders. She knows they'll get the job done because of their skill and their work-around in a given problem. They have motivation to get what needs to be done in the time frame set by Cardith Electric.
