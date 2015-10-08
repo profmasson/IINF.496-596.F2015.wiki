@@ -19,5 +19,4 @@ The H&CF episode 5 exemplifies the work of open source software after releasing 
 
 In episode 5 we really start to see how an open source project is supposed to work. Everyone is now collaborating with each other working on creating new software. The Bio code that Cameron created is being shared with the team, so they now can communicate with each other in real time and make changes to the software and hardware right away. When the series first started everyone was working on different parts of the project in separate rooms without any communication with each other. This would cause a lot of problems when trying to combine everything together and something doesn't match up. We see a shift in strategy in episode five where everyone is starting to work together and they begin to have great success to hopefully create a better product than IBM.
 
-Joe mentions to Cameron "How do you think a problem this big works?"....."Throwing as many people at the problem as Bosworth will approve."
-***
+Joe mentions to Cameron "How do you think a problem this big works?"....."Throwing as many people at the problem as Bosworth will approve." Cameron also quotes Brooke's Law saying "adding programs to speed up a software project only makes it later". 
