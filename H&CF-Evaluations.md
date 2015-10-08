@@ -16,4 +16,5 @@ Begin the document below...
 
 Hi everyone,
 The H&CF episode 5 exemplifies the work of open source software after releasing and sharing the original source code. The source code of the Bio that Camron wrote is being shared with the team to work collaboratively and providing high speed and quality software that even exceed the IBM device. In addition, the team expands their boundary by partnered with the Japanese Szoko electronic group. This is also other example of building a community of contributors around the program. Camron ,however, doesn’t like this change of working style. She refers to the “Brooks law” and thinks that this type of working environment will slow the productivity.
+Abdullah
 ***
