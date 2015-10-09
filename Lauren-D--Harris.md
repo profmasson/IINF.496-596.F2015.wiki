@@ -1,0 +1,1 @@
+Hi I am Lauren general studies gadurated from here back in 1979.  Work for state of NY in operations for ITS which Information Technology Service . Returned back to to see how University has changed and to take courses in the IT field that is booming. The State of New York and CSEA pays my tuition so could not pass up a good deal.
