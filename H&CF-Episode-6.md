@@ -4,5 +4,5 @@ Again, your assignment is to review Episode 6 of Halt and Catch Fire and identif
 
 [http://media.albany.edu:8080/ramgen/cellar/informatics/masson/halt_and_catch_fire_episode6.rm](http://media.albany.edu:8080/ramgen/cellar/informatics/masson/halt_and_catch_fire_episode6.rm)
 
-Begin below
+Begin Below
 ---
