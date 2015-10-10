@@ -1,0 +1,1 @@
+[http://media.albany.edu:8080/ramgen/cellar/informatics/masson/halt_and_catch_fire_episode6.rm](http://media.albany.edu:8080/ramgen/cellar/informatics/masson/halt_and_catch_fire_episode6.rm)
