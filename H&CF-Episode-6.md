@@ -6,3 +6,7 @@ Again, your assignment is to review Episode 6 of Halt and Catch Fire and identif
 
 Begin Below
 ---
+
+In this episode of Halt and Catch Fire, we see a number of instances of open source principles and practices occurring.
+
+At one point in HaCF, Cameron comes up with an idea to give the operating system a "personality". Being experimental in nature, Joe and Gordon aren't on-board at first because of the "If it's not broken dont fix it" mentality. However, Joe, after reflecting on himself, entertains the idea to see what Cameron can come up with. Cameron's idea of giving the OS a personality is a key example of an open source principle. Shes want to make something that everyone can use with a feature that is unheard of that could potentially benefit it's users. Almost immediately after conception, she has all of the coders working on the code for the "OS Expansion" instead of drivers as directed by Gordon.
