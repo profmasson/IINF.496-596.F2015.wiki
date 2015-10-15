@@ -295,7 +295,11 @@ Chapters:
 
 #### October 1
 
-**Homework Due for October 1, 2015 Class**
+No class due to instructor absence (jury duty). 
+
+#### October 8
+
+**Homework Due for October 8, 2015 Class**
 
 * **Read:** Manifesto for Agile Software Development
 http://agilemanifesto.org/
@@ -313,9 +317,9 @@ https://dreamsongs.com/IHE/IHE-28.html
 * Watch Halt and Catch Fire, Episode 105 (AMC, TWC)
 * Team based discussions & projects
 
-#### October 8
+#### October 15
 
-**Homework Due for October 8, 2015 Class**
+**Homework Due for October 15, 2015 Class**
 
 * **Read:** The Agile Manifesto
 By Martin Fowler and Jim Highsmith
@@ -333,9 +337,9 @@ https://www.youtube.com/watch?v=BdSiBlLafNY
 * Watch Halt and Catch Fire, Episode 106 (AMC, TWC)
 * Team based discussions & projects
 
-#### October 15
+#### October 22
 
-**Homework Due for October 15, 2015 Class**
+**Homework Due for October 22, 2015 Class**
 
 * **Read:** Producing Open Source Software: How to Run a Successful Free Software Project  
 http://producingoss.com/en/index.html  
@@ -398,7 +402,11 @@ Chapter 3. Communicating Clearly
 
 #### November 12
 
-**Homework Due for November 12, 2015 Class**
+***NO CLASS!***
+
+#### November 19
+
+**Homework Due for November 19, 2015 Class**
 
 * **Read:** Producing Open Source Software: How to Run a Successful Free Software Project  
 http://producingoss.com/en/index.html  
@@ -418,9 +426,13 @@ Chapter 5. Supporting Workflows with Tools
 * Organizational adoption and participation / Understand how public and private sector is using and contributing to open source software and communities.
 * Openness / Recognize the use of open source principles and practices beyond software development projects.
 
-#### November 19
+#### November 26
 
-**Homework Due for November 19, 2015 Class**
+***NO CLASS!***
+
+#### December 3
+
+**Homework Due for December 3, 2015 Class**
 
 * **Read:** Wikipedia: Open Content  
 https://en.wikipedia.org/wiki/Open_content  
@@ -456,14 +468,9 @@ https://dev.twitter.com/
 Develop a business plan and project community for "Mutiny."  
 ***DUE DAY OF FINAL***
 
+#### End of Semester / December 18th (Final Project)
 
-#### November 26
-
-***NO CLASS!***
-
-#### December 3
-
-**Homework Due for December 3, 2015 Class**
+**Due by December 18, 2015 Class**
 
 * **Read:** The Open Organization: Igniting Passion and Performance  
 https://www.redhat.com/en/about/blog/excerpt-red-hat-ceo-jim-whitehursts-new-book-open-organization-igniting-passion-and-performance  
