@@ -1,0 +1,1 @@
+As a class post ONE final version of your alignments between Raymond's Open Source Practices, The Agile Principles and the values distributed in class.
