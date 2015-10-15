@@ -330,6 +330,9 @@ http://msdn.microsoft.com/en-us/library/dd997578.aspx
 * **Watch:** "Why Agile Works"
 By Alistair Cockburn
 https://www.youtube.com/watch?v=BdSiBlLafNY
+* **Write summary of Halt and Catch Fire, Episode 106 (AMC, TWC)
+http://media.albany.edu:8080/ramgen/cellar/informatics/masson/halt_and_catch_fire_episode6.rm
+
 
 ***Other readings will be added as the semester progresses.***
 
