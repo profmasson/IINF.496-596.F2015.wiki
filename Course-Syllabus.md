@@ -330,14 +330,14 @@ http://msdn.microsoft.com/en-us/library/dd997578.aspx
 * **Watch:** "Why Agile Works"
 By Alistair Cockburn
 https://www.youtube.com/watch?v=BdSiBlLafNY
-* **Write summary of Halt and Catch Fire, Episode 106 (AMC, TWC)
+* **Write** summary of Halt and Catch Fire, Episode 106 (AMC, TWC) on class wiki.
 http://media.albany.edu:8080/ramgen/cellar/informatics/masson/halt_and_catch_fire_episode6.rm
 
 
 ***Other readings will be added as the semester progresses.***
 
 **Classwork** 
-* Watch Halt and Catch Fire, Episode 106 (AMC, TWC)
+* Watch Halt and Catch Fire, Episode 107 (AMC, TWC)
 * Team based discussions & projects
 
 #### October 22
@@ -353,12 +353,14 @@ http://www.artofcommunityonline.org/downloads/jonobacon-theartofcommunity-1ed.pd
 Jono Bacon  
 Chapter 1. The Art of Community, &
 Chapter 2. Planning your Community
+* **Write** summary of Halt and Catch Fire, Episode 107 (AMC, TWC) on class wiki.
+http://media.albany.edu:8080/ramgen/cellar/informatics/masson/halt_and_catch_fire_episode7.rm
 
 ***Other readings will be added as the semester progresses.***
 
 **Classwork** 
 * Readiness Assessment Test IV (iRAT/tRAT) 
-* Watch Halt and Catch Fire, Episode 107 (AMC, TWC)
+* Watch Halt and Catch Fire, Episode 108 (AMC, TWC)
 * Team based discussions & projects
 
 #### October 22
@@ -373,16 +375,19 @@ Karl Fogel
 http://www.artofcommunityonline.org/downloads/jonobacon-theartofcommunity-1ed.pdf  
 Jono Bacon  
 Chapter 8. Governance
+* **Write** summary of Halt and Catch Fire, Episode 108 (AMC, TWC) on class wiki.
+http://media.albany.edu:8080/ramgen/cellar/informatics/masson/halt_and_catch_fire_episode8.rm
 
 ***Other readings will be added as the semester progresses.***
 
 **Classwork** 
-* Watch Halt and Catch Fire, Episode 108 (AMC, TWC)
+* Watch Halt and Catch Fire, Episode 109 (AMC, TWC)
 * Team based discussions & projects
 
 #### October 29
 
 ***NO CLASS!***
+
 
 #### November 5
 
@@ -396,11 +401,13 @@ Chapter 8. Managing Participants
 http://www.artofcommunityonline.org/downloads/jonobacon-theartofcommunity-1ed.pdf  
 Jono Bacon  
 Chapter 3. Communicating Clearly
+* **Write** summary of Halt and Catch Fire, Episode 109 (AMC, TWC) on class wiki.
+http://media.albany.edu:8080/ramgen/cellar/informatics/masson/halt_and_catch_fire_episode9.rm
 
 ***Other readings will be added as the semester progresses.***
 
 **Classwork** 
-* Watch Halt and Catch Fire, Episode 109 (AMC, TWC)
+* Watch Halt and Catch Fire, Episode 110 (AMC, TWC)
 * Team based discussions & projects
 
 #### November 12
@@ -418,9 +425,10 @@ Chapter 3. Technical Infrastructure
 http://www.artofcommunityonline.org/downloads/jonobacon-theartofcommunity-1ed.pdf  
 Jono Bacon  
 Chapter 5. Supporting Workflows with Tools
+* **Write** summary of Halt and Catch Fire, Episode 110 (AMC, TWC) on class wiki.
+http://media.albany.edu:8080/ramgen/cellar/informatics/masson/halt_and_catch_fire_episode10.rm
 
 **Classwork** 
-* Watch Halt and Catch Fire, Episode 110 (AMC, TWC)
 * Team based discussions & projects
 
 ### Unit Four: Contemporary Theory & Industry Impact (November 19 - December 3)
