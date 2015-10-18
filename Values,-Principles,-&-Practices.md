@@ -10,12 +10,17 @@ let's start by each group placing their columns and then voting on the best resu
 Raymond's Open Source Practices           The Agile Principles                            Values
 
 1- Treating your user as co-developers is your least-hassle route to rapid code improvement and efficient. (Agile)- Business people and developers must work together daily. (Value) Participation & Maturity. 
+
  
 2- To solve an interesting problem, start by finding a problem that is interesting to you. (Agile) Simplicity - the art of maximizing the amount of work not done - is essential. (Value) Simplicity.
 
 3- Every good work starts by scratching a developer's personal itch.  (Agile) -build projects around motivated individuals, Given them the environment and support they need, and trust them to get the job done. (Value) Humility.
 
 4- any tool should be useful in the expected way, but a truly great tool lends itself to uses         
-you never expected. (Agile 1) continue attention to technical excellence and good design enhances agility.                    (Agile 2) the most efficient and effective method of conveying information to and within a development team is face-to-face conversation. (Value) Communication&Collaboration.
+you never expected. (Agile 1) continue attention to technical excellence and good design enhances agility.                    (Agile 2) the most efficient and effective method of conveying information to and within a development team is face-to-face conversation. (Value) Communication & Collaboration.
+
+5-Working software is the primary measure of progress. (Agile) Perfection(in design) is achieved not when there is nothing more to add, but rather when there is nothing more to take away. (value) Iteration.
+
+6- If you have the right attitude, interesting problems will find you. (Agile) The best architectures requirements, and designs emerge from self-organizing teams. (Value) Self-organizing Groups.
     
 
