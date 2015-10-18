@@ -8,24 +8,14 @@ let's start by each group placing their columns and then voting on the best resu
 [Abdullah: thanks Lauren for initiating the structure. for the Finux team, i will start filling the four lines listed below] [@Rob and Nick, can you please continue listing the remaining items of our group list]
 
 Raymond's Open Source Practices           The Agile Principles                            Values
-1- Treating your user as co-developers    -Business people and developers                Participation & Maturity
-is your least-hassle route to rapid       must work together daily 
-code improvement and efficient. 
 
-2- To solve an interesting problem,     -Simplicity - the art of maximizing              Simplicity 
-start by finding a problem that is      the amount of work not done - is 
-interesting to you.                     essential.
+1- Treating your user as co-developers is your least-hassle route to rapid code improvement and efficient. (Agile)- Business people and developers must work together daily. (Value) Participation & Maturity. 
+ 
+2- To solve an interesting problem, start by finding a problem that is interesting to you. (Agile) Simplicity - the art of maximizing the amount of work not done - is essential. (Value) Simplicity.
 
-3- Every good work starts by            -build projects around motivated individuals,     Humility
-scratching a developer's                Given them the environment and support they
-personal itch.                          need, and trust them to get the job done
+3- Every good work starts by scratching a developer's personal itch.  (Agile) -build projects around motivated individuals, Given them the environment and support they need, and trust them to get the job done. (Value) Humility.
 
-
-4- any tool should be useful in         -continue attention to technical excellence       Communication&
-the expected way, but a truly           and good design enhances agility.                 Collaboration
-great tool lends itself to uses         The 
-you never expected                      - the most efficient and effective method of
-                                          conveying information to and within a 
-                                          development team is face-to-face conversation
+4- any tool should be useful in the expected way, but a truly great tool lends itself to uses         
+you never expected. (Agile 1) continue attention to technical excellence and good design enhances agility.                    (Agile 2) the most efficient and effective method of conveying information to and within a development team is face-to-face conversation. (Value) Communication&Collaboration.
     
 
