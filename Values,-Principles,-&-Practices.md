@@ -28,4 +28,6 @@ you never expected. (Agile 1) continue attention to technical excellence and goo
 8-If you treat your beta-testers as if they're your most valuable resource, they will respond by becoming your most valuable resource. (Agile 1)Build projects around motivated individuals.  Give them the environment and support they need, and trust them to get the job done.  (Agile 2) Agile processes promote sustainable development.  The sponsors, developers, and users should be able to maintain a constant pace indefinitely. (Value)
 Evidence-based. Emergence & Courage.
     
+9- Release early release often and listen to your customers. (Agile 1) Our high priority is to satisfy customer through early and continuous delivery of valuable software. (Agile 2) Delivering working software frequently, from a couple of weeks to a couple of months, with a preference to the shorter timescale. (Value) Incremental development. 
 
+10- Given a large beta-tester and co-developer base, almost every problem will be characterized quickly and the fix obvious to someone. (Agile) At regular intervals, the team reflect on how to become more effective, then tunes and adjusts its behavior accordingly.(Value)  Continuous & Rapid feedback.       
