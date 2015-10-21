@@ -7,6 +7,8 @@ let's start by each group placing their columns and then voting on the best resu
 
 [Abdullah: thanks Lauren for initiating the structure. for the Finux team, i will start filling the four lines listed below] [@Rob and Nick, can you please continue listing the remaining items of our group list]
 
+[Lorenzo: I went over the item listed below and agree with my class mates ratings and work, i hold high value in there abilities. please feel free to let me know if there is anything else i can do to help further]
+
 Raymond's Open Source Practices           The Agile Principles                            Values
 
 1- Treating your user as co-developers is your least-hassle route to rapid code improvement and efficient. (Agile)- Business people and developers must work together daily. (Value) Participation & Maturity. 
