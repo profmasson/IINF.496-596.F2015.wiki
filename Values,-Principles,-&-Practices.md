@@ -51,12 +51,13 @@ Value- Self-organizing Groups.
 
 7- Good programmers know what to write. Great ones know what to rewrite(and reuse).
 Agile- Welcome changing requirements even late in development.  Agile processes harness change for the customer's competitive advantage. 
-Value- Transparency & Openness and Simplicity.
+Value- Transparency, Openness and Simplicity.
 >>>
 [Rafael: Hi guys, I added Simplicity because when you reuse in software development, in my opinion you are using simplicity.]
 
 8- If you treat your beta-testers as if they're your most valuable resource, they will respond by becoming your most valuable resource. 
 Agile 1 - Build projects around motivated individuals.  Give them the environment and support they need, and trust them to get the job done.  
+[Nick: I think these two really fit well. My group had these together in class. Nice work guys :+1: ]
 Agile 2 - Agile processes promote sustainable development.  The sponsors, developers, and users should be able to maintain a constant pace indefinitely.
 >>>
 [Aneesa: I think it's Agile 2 because this reinforces the fact that users (beta-testers) are very important.]
