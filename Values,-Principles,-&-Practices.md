@@ -24,7 +24,9 @@ Agile- Simplicity-the art of maximizing the amount of work not done - is essenti
 Value- Simplicity.
 
 3- Every good work starts by scratching a developer's personal itch.  
+
 Agile - Build projects around motivated individuals, Given them the environment and support they need, and trust them to get the job done. 
+
 Value - Humility, Evidence-Based
 >>>
 [Aneesa: I added evidence-based because I think in order to scratch a developer's personal itch... there needs to be some sort of evidence related to this. There must be evidence behind motivation.]
