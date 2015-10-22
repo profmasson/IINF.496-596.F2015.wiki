@@ -10,4 +10,4 @@ The children team
 developer team  
 
 
-Online chat group where everyone interested in this idea can join, discuss, respond, and develop the project as it goes. 
+Online discussion form where everyone interested in this idea can join, discuss, respond, and develop the project as it goes. 
