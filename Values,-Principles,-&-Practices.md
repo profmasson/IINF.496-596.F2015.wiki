@@ -39,24 +39,19 @@ Agile- Perfection (in design) is achieved not when there is nothing more to add,
 Value- Iteration.
 
 6- "To solve an interesting problem, start by finding a problem that is interesting to you" and "If you have the right attitude, interesting problems will find you". 
+Agile- The best architectures requirements, and designs emerge from self-organizing teams.
+Value- Self-organizing Groups.
 
-(Agile) The best architectures requirements, and designs emerge from self-organizing teams.
- 
-(Value) Self-organizing Groups.
-
-7- Good programmers know what to write.  Great ones know what to rewrite(and reuse).
-
-(Agile)  Welcome changing requirements even late in development.  Agile processes harness change for the customer's competitive advantage. 
-
-(Value) Transparency & Openness and Simplicity.[Rafael:HI guys, i put also Simplicity because when you reuse in software development,in my opinion you are using simplicity.]
+7- Good programmers know what to write. Great ones know what to rewrite(and reuse).
+Agile- Welcome changing requirements even late in development.  Agile processes harness change for the customer's competitive advantage. 
+Value- Transparency & Openness and Simplicity.
+>>>
+[Rafael: Hi guys, I added Simplicity because when you reuse in software development, in my opinion you are using simplicity.]
 
 8- If you treat your beta-testers as if they're your most valuable resource, they will respond by becoming your most valuable resource. 
-
-(Agile 1)Build projects around motivated individuals.  Give them the environment and support they need, and trust them to get the job done.  
-
-(Agile 2) Agile processes promote sustainable development.  The sponsors, developers, and users should be able to maintain a constant pace indefinitely. 
-
-(Value)Evidence-based. Emergence & Courage.
+Agile 1) - Build projects around motivated individuals.  Give them the environment and support they need, and trust them to get the job done.  
+Agile 2 - Agile processes promote sustainable development.  The sponsors, developers, and users should be able to maintain a constant pace indefinitely. 
+Value - Evidence-based, Emergence & Courage.
     
 9- Release early release often and listen to your customers. 
 
