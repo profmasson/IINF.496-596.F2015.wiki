@@ -1,7 +1,7 @@
 As a class post ONE final version of your alignments between Raymond's Open Source Practices, The Agile Principles and the values distributed in class.
 
 Begin work below... [Pat: I added this so folks knew where to begin] 
-[@Rob, can you add some stuff here...]
+[We should follow a standard format to keep it consistent and easy to read.]
 [Lauren: HOW I think we should start: Let's start by each group placing their columns and then voting on the best results by numbering them and keeping the ones each group has the same then writing why we like these]
 [Abdullah: Thanks Lauren for initiating the structure. For the Finux team, I will start filling the four lines listed below] - [@Rob and Nick, can you please continue listing the remaining items of our group list]
 [Lorenzo: I went over the item listed below and agree with my class mates ratings and work, I hold high value in their abilities. Please feel free to let me know if there is anything else I can do to help further.]
@@ -16,8 +16,7 @@ Value - Participation & Maturity and Humility
 [Rafael: I think it's important to note that when you watch the views of users you need to be humble to accepted idea of all because one idea or opinion might hurt your ego as developer so I added humility
 Aneesa: I agree with Rafael... I think humility is an important value.]
  
-2-
-To solve an interesting problem, start by finding a problem that is interesting to you.
+2-To solve an interesting problem, start by finding a problem that is interesting to you.
 Agile- Simplicity-the art of maximizing the amount of work not done - is essential.
 Value- Simplicity.
 
@@ -25,7 +24,7 @@ Value- Simplicity.
 (Agile) -build projects around motivated individuals, Given them the environment and support they need, and trust them to get the job done. 
 (Value) Humility.
 
-4- any tool should be useful in the expected way, but a truly great tool lends itself to uses         
+4- Any tool should be useful in the expected way, but a truly great tool lends itself to uses         
 you never expected. 
 (Agile 1) continue attention to technical excellence and good design enhances agility.                    
 (Agile 2) the most efficient and effective method of conveying information to and within a development team is face-to-face conversation. 
