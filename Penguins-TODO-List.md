@@ -1,5 +1,5 @@
 1. First Point: Create a website for recreation found on campus. The page will hold a calendar with every day activities, images and video's; all hosting links to different communities for individuals. It will be the home to a open blog that any member wants to communicate or make suggestions in regards to activities and groups the wish to add or remove.
 
-propose or support ideas (a focus) in the group to give direction to the efforts, in other words, facilitate the conference on the blog that will discuss a trending topic on the discussions on the blog.  
+2. Propose or support ideas (a focus) in the group to give direction to the efforts, in other words, facilitate the conference on the blog that will discuss a trending topic on the discussions on the blog.  
+Each individual that takes part in the conference held on the blog would have a link to the page attached to there names. so if you wish to contact that person you can click on there names; that would take you to their page where you an find means of contact for that individual person, and let everyone in the community know of our discussion.
 
-.
