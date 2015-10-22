@@ -24,11 +24,14 @@ Value- Simplicity.
 (Agile) -build projects around motivated individuals, Given them the environment and support they need, and trust them to get the job done. 
 (Value) Humility.
 
-4- Any tool should be useful in the expected way, but a truly great tool lends itself to uses         
+4-
+Any tool should be useful in the expected way, but a truly great tool lends itself to uses         
 you never expected. 
-(Agile 1) continue attention to technical excellence and good design enhances agility.                    
-(Agile 2) the most efficient and effective method of conveying information to and within a development team is face-to-face conversation. 
-(Value) Communication & Collaboration.
+(Agile 1) Continue attention to technical excellence and good design enhances agility.
+>>>
+[Aneesa: I think it's this agile principle (above) because this is talking about using tools in ways you have never imagined to achieve "technical excellence".                   
+or.... (Agile 2) the most efficient and effective method of conveying information to and within a development team is face-to-face conversation. 
+Value- Communication & Collaboration
 
 5-Working software is the primary measure of progress. 
 (Agile) Perfection(in design) is achieved not when there is nothing more to add, but rather when there is nothing more to take away. 
