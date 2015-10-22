@@ -1,16 +1,17 @@
 As a class post ONE final version of your alignments between Raymond's Open Source Practices, The Agile Principles and the values distributed in class.
 
 Begin work below... [Pat: I added this so folks knew where to begin] 
-[We should follow a standard format to keep it consistent and easy to read.]
+[Rob: We should follow a standard format to keep it consistent and easy to read.]
 [Lauren: HOW I think we should start: Let's start by each group placing their columns and then voting on the best results by numbering them and keeping the ones each group has the same then writing why we like these]
 [Abdullah: Thanks Lauren for initiating the structure. For the Finux team, I will start filling the four lines listed below] - [@Rob and Nick, can you please continue listing the remaining items of our group list]
 [Lorenzo: I went over the item listed below and agree with my class mates ratings and work, I hold high value in their abilities. Please feel free to let me know if there is anything else I can do to help further.]
 [Abdullah: Hi everyone, the below list is the ten OS Raymond's practices aligned with agile principle and values....please feel free to modify the list with a short note explaining where the change takes place.]
 [Nick: Hey guys I know I'm a bit late on this but I'm going to do my best to improve on what's here]
 
-1-
-Treating your user as co-developers is your least-hassle route to rapid code improvement and efficient.
+1- Treating your user as co-developers is your least-hassle route to rapid code improvement and efficient.
+
 Agile - Business people and developers must work together daily. 
+
 Value - Participation & Maturity and Humility
 >>>
 [Rafael: I think it's important to note that when you watch the views of users you need to be humble to accepted idea of all because one idea or opinion might hurt your ego as developer so I added humility
