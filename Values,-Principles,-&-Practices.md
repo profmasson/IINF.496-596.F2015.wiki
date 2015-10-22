@@ -57,7 +57,8 @@ Value- Transparency, Openness and Simplicity.
 
 8- If you treat your beta-testers as if they're your most valuable resource, they will respond by becoming your most valuable resource. 
 Agile 1 - Build projects around motivated individuals.  Give them the environment and support they need, and trust them to get the job done.  
-[Nick: I think these two really fit well. My group had these together in class. Nice work guys :+1: ]
+>>>[Nick: I think these two really fit well. My group had these together in class. Nice work guys :+1: ]
+
 Agile 2 - Agile processes promote sustainable development.  The sponsors, developers, and users should be able to maintain a constant pace indefinitely.
 >>>
 [Aneesa: I think it's Agile 2 because this reinforces the fact that users (beta-testers) are very important.]
