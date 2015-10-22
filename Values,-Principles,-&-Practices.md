@@ -29,21 +29,24 @@ Value - Humility, Evidence-Based
 you never expected. 
 (Agile 1) Continue attention to technical excellence and good design enhances agility.
 >>>
-[Aneesa: I think it's this agile principle (above) because this is talking about using tools in ways you have never imagined to achieve "technical excellence".]                  
+[Aneesa: I think it's this agile principle (above) because this is talking about using tools in ways you have never imagined to achieve "technical excellence".]
+
 or.... 
 (Agile 2) the most efficient and effective method of conveying information to and within a development team is face-to-face conversation. 
 Value- Communication & Collaboration
 
 5- Working software is the primary measure of progress.
 Agile- Perfection (in design) is achieved not when there is nothing more to add, but rather when there is nothing more to take away. 
-[Rob: I believe this one should be the Agile principle: Our highest priority is to satisfy the customer through early and continuous delivery of valuable software. 
+>>>[Rob: I believe this one should be the Agile principle: Our highest priority is to satisfy the customer through early and continuous delivery of valuable software. 
 I believe this one is a better fit because as you release working software more often the feedback you receive from your customers and how they interact with it will allow you to really measure your progress.
-Anyone else agree? ] 
-Value- Iteration.
+Anyone else agree?
+Aneesa: I agree!]
+Value - Iteration
 
 6- "To solve an interesting problem, start by finding a problem that is interesting to you" and "If you have the right attitude, interesting problems will find you". 
-Agile- The best architectures requirements, and designs emerge from self-organizing teams.
+Agile - The best architectures requirements, and designs emerge from self-organizing teams.
 Value- Self-organizing Groups.
+[Aneesa: This is important because when a group of people find something interesting to them, they are naturally placing themselves in self-organizing teams/groups.
 
 7- Good programmers know what to write. Great ones know what to rewrite(and reuse).
 Agile- Welcome changing requirements even late in development.  Agile processes harness change for the customer's competitive advantage. 
@@ -52,20 +55,15 @@ Value- Transparency & Openness and Simplicity.
 [Rafael: Hi guys, I added Simplicity because when you reuse in software development, in my opinion you are using simplicity.]
 
 8- If you treat your beta-testers as if they're your most valuable resource, they will respond by becoming your most valuable resource. 
-Agile 1) - Build projects around motivated individuals.  Give them the environment and support they need, and trust them to get the job done.  
+Agile 1 - Build projects around motivated individuals.  Give them the environment and support they need, and trust them to get the job done.  
 Agile 2 - Agile processes promote sustainable development.  The sponsors, developers, and users should be able to maintain a constant pace indefinitely. 
 Value - Evidence-based, Emergence & Courage.
     
 9- Release early release often and listen to your customers. 
-
-(Agile 1) Our high priority is to satisfy customer through early and continuous delivery of valuable software. 
-
-(Agile 2) Delivering working software frequently, from a couple of weeks to a couple of months, with a preference to the shorter timescale. 
-
-(Value) Incremental development. 
+Agile 1 - Our high priority is to satisfy customer through early and continuous delivery of valuable software. 
+Agile 2 - Delivering working software frequently, from a couple of weeks to a couple of months, with a preference to the shorter timescale. 
+Value- Incremental development. 
 
 10- Given a large beta-tester and co-developer base, almost every problem will be characterized quickly and the fix obvious to someone. 
-
-(Agile) At regular intervals, the team reflect on how to become more effective, then tunes and adjusts its behavior accordingly.
-
-(Value)  Continuous & Rapid feedback.       
+Agile- At regular intervals, the team reflect on how to become more effective, then tunes and adjusts its behavior accordingly.
+Value- Continuous & Rapid feedback.
