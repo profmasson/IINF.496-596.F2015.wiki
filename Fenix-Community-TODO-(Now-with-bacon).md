@@ -10,4 +10,4 @@ The children team
 developer team  
 
 
-online Chart group where everyone interesting in this idea can join. 
+Online chat group where everyone interested in this idea can join, discuss, respond, and develop the project as it goes. 
