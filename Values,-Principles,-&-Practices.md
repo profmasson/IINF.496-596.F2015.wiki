@@ -12,12 +12,14 @@ Begin work below... [Pat: I added this so folks knew where to begin]
 Treating your user as co-developers is your least-hassle route to rapid code improvement and efficient.
 Agile - Business people and developers must work together daily. 
 Value - Participation & Maturity and Humility
-
+>>>
 [Rafael: I think it's important to note that when you watch the views of users you need to be humble to accepted idea of all because one idea or opinion might hurt your ego as developer so I added humility
 Aneesa: I agree with Rafael... I think humility is an important value.]
  
-
-2- To solve an interesting problem, start by finding a problem that is interesting to you. (Agile) Simplicity - the art of maximizing the amount of work not done - is essential. (Value) Simplicity.
+2-
+To solve an interesting problem, start by finding a problem that is interesting to you.
+Agile- Simplicity-the art of maximizing the amount of work not done - is essential.
+Value- Simplicity.
 
 3- Every good work starts by scratching a developer's personal itch.  (Agile) -build projects around motivated individuals, Given them the environment and support they need, and trust them to get the job done. (Value) Humility.
 
