@@ -17,7 +17,7 @@ Value - Participation & Maturity and Humility
 [Rafael: I think it's important to note that when you watch the views of users you need to be humble to accepted idea of all because one idea or opinion might hurt your ego as developer so I added humility
 Aneesa: I agree with Rafael... I think humility is an important value.]
  
-2-To solve an interesting problem, start by finding a problem that is interesting to you.
+2- To solve an interesting problem, start by finding a problem that is interesting to you.
 
 Agile- Simplicity-the art of maximizing the amount of work not done - is essential.
 
@@ -29,8 +29,7 @@ Value- Simplicity.
  
 (Value) Humility.
 
-4-
-Any tool should be useful in the expected way, but a truly great tool lends itself to uses         
+4- Any tool should be useful in the expected way, but a truly great tool lends itself to uses         
 you never expected. 
 
 (Agile 1) Continue attention to technical excellence and good design enhances agility.
@@ -41,7 +40,7 @@ or....
 
 Value- Communication & Collaboration
 
-5-Working software is the primary measure of progress.
+5- Working software is the primary measure of progress.
  
 (Agile) Perfection(in design) is achieved not when there is nothing more to add, but rather when there is nothing more to take away. 
 
@@ -53,13 +52,13 @@ Value- Communication & Collaboration
  
 (Value) Self-organizing Groups.
 
-7-Good programmers know what to write.  Great ones know what to rewrite(and reuse).
+7- Good programmers know what to write.  Great ones know what to rewrite(and reuse).
 
 (Agile)  Welcome changing requirements even late in development.  Agile processes harness change for the customer's competitive advantage. 
 
 (Value) Transparency & Openness and Simplicity.[Rafael:HI guys, i put also Simplicity because when you reuse in software development,in my opinion you are using simplicity.]
 
-8-If you treat your beta-testers as if they're your most valuable resource, they will respond by becoming your most valuable resource. 
+8- If you treat your beta-testers as if they're your most valuable resource, they will respond by becoming your most valuable resource. 
 
 (Agile 1)Build projects around motivated individuals.  Give them the environment and support they need, and trust them to get the job done.  
 
