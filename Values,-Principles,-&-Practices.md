@@ -2,8 +2,7 @@ As a class post ONE final version of your alignments between Raymond's Open Sour
 
 Begin work below... [Pat: I added this so folks knew where to begin]
 
-[@Rob, can you add some stuff here...][Lauren: HOW I think we should start
-let's start by each group placing their columns and then voting on the best results by numbering them and keeping the ones each group has the same then writing why we like these]
+[Lauren: HOW I think we should start let's start by each group placing their columns and then voting on the best results by numbering them and keeping the ones each group has the same then writing why we like these]
 
 [Abdullah: thanks Lauren for initiating the structure. for the Finux team, i will start filling the four lines listed below] [@Rob and Nick, can you please continue listing the remaining items of our group list]
 
