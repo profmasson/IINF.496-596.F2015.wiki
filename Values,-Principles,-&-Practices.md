@@ -36,6 +36,9 @@ Value- Communication & Collaboration
 
 5- Working software is the primary measure of progress.
 Agile- Perfection (in design) is achieved not when there is nothing more to add, but rather when there is nothing more to take away. 
+[Rob: I believe this one should be the Agile principle: Our highest priority is to satisfy the customer through early and continuous delivery of valuable software. 
+I believe this one is a better fit because as you release working software more often the feedback you receive from your customers and how they interact with it will allow you to really measure your progress.
+Anyone else agree? ] 
 Value- Iteration.
 
 6- "To solve an interesting problem, start by finding a problem that is interesting to you" and "If you have the right attitude, interesting problems will find you". 
