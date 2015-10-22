@@ -9,44 +9,34 @@ Begin work below... [Pat: I added this so folks knew where to begin]
 [Nick: Hey guys I know I'm a bit late on this but I'm going to do my best to improve on what's here]
 
 1- Treating your user as co-developers is your least-hassle route to rapid code improvement and efficient.
-
 Agile - Business people and developers must work together daily. 
-
 Value - Participation & Maturity and Humility
 >>>
 [Rafael: I think it's important to note that when you watch the views of users you need to be humble to accepted idea of all because one idea or opinion might hurt your ego as developer so I added humility
 Aneesa: I agree with Rafael... I think humility is an important value.]
  
 2- To solve an interesting problem, start by finding a problem that is interesting to you.
-
 Agile- Simplicity-the art of maximizing the amount of work not done - is essential.
-
 Value- Simplicity.
 
 3- Every good work starts by scratching a developer's personal itch.  
-
 Agile - Build projects around motivated individuals, Given them the environment and support they need, and trust them to get the job done. 
-
 Value - Humility, Evidence-Based
 >>>
 [Aneesa: I added evidence-based because I think in order to scratch a developer's personal itch... there needs to be some sort of evidence related to this. There must be evidence behind motivation.]
 
 4- Any tool should be useful in the expected way, but a truly great tool lends itself to uses         
 you never expected. 
-
 (Agile 1) Continue attention to technical excellence and good design enhances agility.
 >>>
 [Aneesa: I think it's this agile principle (above) because this is talking about using tools in ways you have never imagined to achieve "technical excellence".]                  
 or.... 
 (Agile 2) the most efficient and effective method of conveying information to and within a development team is face-to-face conversation. 
-
 Value- Communication & Collaboration
 
 5- Working software is the primary measure of progress.
- 
-(Agile) Perfection(in design) is achieved not when there is nothing more to add, but rather when there is nothing more to take away. 
-
-(value) Iteration.
+Agile- Perfection (in design) is achieved not when there is nothing more to add, but rather when there is nothing more to take away. 
+Value- Iteration.
 
 6- "To solve an interesting problem, start by finding a problem that is interesting to you" and "If you have the right attitude, interesting problems will find you". 
 
