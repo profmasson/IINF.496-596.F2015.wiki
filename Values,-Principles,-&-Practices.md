@@ -15,7 +15,8 @@ let's start by each group placing their columns and then voting on the best resu
 
 Raymond's Open Source Practices           The Agile Principles                            Values
 
-1- Treating your user as co-developers is your least-hassle route to rapid code improvement and efficient. (Agile)- Business people and developers must work together daily. (Value) Participation & Maturity. 
+1- Treating your user as co-developers is your least-hassle route to rapid code improvement and efficient. (Agile)- Business people and developers must work together daily. (Value) Participation & Maturity and Humility.
+[Rafael:I think it's important to note that when you watch the views of users you need to be humble to accepted idea of all because one idea or opinion might hurt your ego as developer so i  added humility]
 
  
 2- To solve an interesting problem, start by finding a problem that is interesting to you. (Agile) Simplicity - the art of maximizing the amount of work not done - is essential. (Value) Simplicity.
@@ -27,9 +28,9 @@ you never expected. (Agile 1) continue attention to technical excellence and goo
 
 5-Working software is the primary measure of progress. (Agile) Perfection(in design) is achieved not when there is nothing more to add, but rather when there is nothing more to take away. (value) Iteration.
 
-6- If you have the right attitude, interesting problems will find you. (Agile) The best architectures requirements, and designs emerge from self-organizing teams. (Value) Self-organizing Groups.
+6- "To solve an interesting problem, start by finding a problem that is interesting to you" and "If you have the right attitude, interesting problems will find you". (Agile) The best architectures requirements, and designs emerge from self-organizing teams. (Value) Self-organizing Groups.
 
-7-Good programmers know what to write.  Great ones know what to rewrite(and reuse).(Agile)  Welcome changing requirements even late in development.  Agile processes harness change for the customer's competitive advantage. (Value) Transparency & Openness.
+7-Good programmers know what to write.  Great ones know what to rewrite(and reuse).(Agile)  Welcome changing requirements even late in development.  Agile processes harness change for the customer's competitive advantage. (Value) Transparency & Openness and Simplicity.[Rafael:HI guys, i put also Simplicity because when you reuse in software development,in my opinion you are using simplicity.]
 
 8-If you treat your beta-testers as if they're your most valuable resource, they will respond by becoming your most valuable resource. (Agile 1)Build projects around motivated individuals.  Give them the environment and support they need, and trust them to get the job done.  (Agile 2) Agile processes promote sustainable development.  The sponsors, developers, and users should be able to maintain a constant pace indefinitely. (Value)
 Evidence-based. Emergence & Courage.
