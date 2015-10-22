@@ -41,7 +41,7 @@ Agile- Perfection (in design) is achieved not when there is nothing more to add,
 I believe this one is a better fit because as you release working software more often the feedback you receive from your customers and how they interact with it will allow you to really measure your progress.
 Anyone else agree?
 Aneesa: I agree!]
-[Christian: [Christian: I totally agree with Rob because you will not keep providing software that users are not happy with which will then in turn hinder your progress, so when the users/customers are satisfied you know you are progressing.] 
+[Christian: I totally agree with Rob because you will not keep providing software that users are not happy with which will then in turn hinder your progress, so when the users/customers are satisfied you know you are progressing.] 
 Value - Iteration
 
 6- "To solve an interesting problem, start by finding a problem that is interesting to you" and "If you have the right attitude, interesting problems will find you". 
