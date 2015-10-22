@@ -29,7 +29,7 @@ Any tool should be useful in the expected way, but a truly great tool lends itse
 you never expected. 
 (Agile 1) Continue attention to technical excellence and good design enhances agility.
 >>>
-[Aneesa: I think it's this agile principle (above) because this is talking about using tools in ways you have never imagined to achieve "technical excellence".                   
+[Aneesa: I think it's this agile principle (above) because this is talking about using tools in ways you have never imagined to achieve "technical excellence".]                  
 or.... (Agile 2) the most efficient and effective method of conveying information to and within a development team is face-to-face conversation. 
 Value- Communication & Collaboration
 
