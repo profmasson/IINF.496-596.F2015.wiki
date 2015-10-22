@@ -6,7 +6,7 @@ Begin work below... [Pat: I added this so folks knew where to begin]
 [Abdullah: Thanks Lauren for initiating the structure. For the Finux team, I will start filling the four lines listed below] - [@Rob and Nick, can you please continue listing the remaining items of our group list]
 [Lorenzo: I went over the item listed below and agree with my class mates ratings and work, I hold high value in their abilities. Please feel free to let me know if there is anything else I can do to help further.]
 [Abdullah: Hi everyone, the below list is the ten OS Raymond's practices aligned with agile principle and values....please feel free to modify the list with a short note explaining where the change takes place.]
-[Nick: Hey guys I know I'm a bit late on this but I'm going to do my best to improve on what's here]
+[Nick: Hey guys I know I'm a bit late on this but I'm going to do my best to improve on what's here][Christian: I will also try to add on and improve what is already posted]
 
 1- Treating your user as co-developers is your least-hassle route to rapid code improvement and efficient.
 Agile - Business people and developers must work together daily. 
