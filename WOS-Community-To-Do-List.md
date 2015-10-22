@@ -25,3 +25,41 @@ Divide our community in teams:
 
 
 Communicate clearly:
+-WIKI helps people organize themselves in various groups
+-Make various posts (and allow them to add posts) and allow for comments which is room for discussion
+-Facilitate meetings
+
+Attract diverse range of contributors:
+-Make connections with other schools by inviting them to meetings and inviting them to check out out website
+  -video chatting, instant messaging
+-Meeting times will have it's own post (people can say when works best for them re: meeting times and then we (admins)
+-Exchange social media accounts, so people can contact each other whenever they want (ex: Facebook, email listerv, video chat)
+-Set notifications for users of the group
+---
+---
+
+-Make a facebook page
+-Make public, but closed so we need to approve additions, this prevents spam and 
+-Collect ideas from all students
+-Ask users to ask their friends who may have a a common interest in our club to spread awareness
+
+---
+-Blur the line between consumer and contributor 
+-Ask members why they are there at our group? What made them interested?
+-Then focus on events or programs revolving around people's "personal itch's" and more people will do the same and lead us to have other events
+-Make posts prompting people to share experience relating to our company or cause
+-Community outreach
+-Affiliations between organizations leads to growth and recognition and motivation
+
+
+
+
+
+
+
+
+
+
+
+
+
