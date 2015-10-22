@@ -11,6 +11,8 @@ let's start by each group placing their columns and then voting on the best resu
 
 [Abdullah: hi everyone, the below list is the ten OS Raymond's practices aligned with agile principle and values. please feel free to modify the list with a short note explaining where the change take place]
 
+[Nick: Hey guys I know I'm a bit late on this but I'm going to do my best to improve on what's here]
+
 Raymond's Open Source Practices           The Agile Principles                            Values
 
 1- Treating your user as co-developers is your least-hassle route to rapid code improvement and efficient. (Agile)- Business people and developers must work together daily. (Value) Participation & Maturity. 
