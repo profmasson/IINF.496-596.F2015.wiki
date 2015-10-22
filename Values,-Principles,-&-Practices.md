@@ -18,28 +18,39 @@ Value - Participation & Maturity and Humility
 Aneesa: I agree with Rafael... I think humility is an important value.]
  
 2-To solve an interesting problem, start by finding a problem that is interesting to you.
+
 Agile- Simplicity-the art of maximizing the amount of work not done - is essential.
+
 Value- Simplicity.
 
-3- Every good work starts by scratching a developer's personal itch.  
-(Agile) -build projects around motivated individuals, Given them the environment and support they need, and trust them to get the job done. 
+3- Every good work starts by scratching a developer's personal itch.
+  
+(Agile) -build projects around motivated individuals, Given them the environment and support they need, and trust them to get the job done.
+ 
 (Value) Humility.
 
 4-
 Any tool should be useful in the expected way, but a truly great tool lends itself to uses         
 you never expected. 
+
 (Agile 1) Continue attention to technical excellence and good design enhances agility.
 >>>
 [Aneesa: I think it's this agile principle (above) because this is talking about using tools in ways you have never imagined to achieve "technical excellence".]                  
-or.... (Agile 2) the most efficient and effective method of conveying information to and within a development team is face-to-face conversation. 
+or.... 
+(Agile 2) the most efficient and effective method of conveying information to and within a development team is face-to-face conversation. 
+
 Value- Communication & Collaboration
 
-5-Working software is the primary measure of progress. 
+5-Working software is the primary measure of progress.
+ 
 (Agile) Perfection(in design) is achieved not when there is nothing more to add, but rather when there is nothing more to take away. 
+
 (value) Iteration.
 
 6- "To solve an interesting problem, start by finding a problem that is interesting to you" and "If you have the right attitude, interesting problems will find you". 
-(Agile) The best architectures requirements, and designs emerge from self-organizing teams. 
+
+(Agile) The best architectures requirements, and designs emerge from self-organizing teams.
+ 
 (Value) Self-organizing Groups.
 
 7-Good programmers know what to write.  Great ones know what to rewrite(and reuse).
