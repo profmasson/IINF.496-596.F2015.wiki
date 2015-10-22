@@ -1,7 +1,7 @@
 As a class post ONE final version of your alignments between Raymond's Open Source Practices, The Agile Principles and the values distributed in class.
 
 Begin work below... [Pat: I added this so folks knew where to begin] 
-[Rob: We should follow a standard format to keep it consistent and easy to read.]
+[Rob: We should follow a standard format to keep it consistent and easy to read.] 
 [Lauren: HOW I think we should start: Let's start by each group placing their columns and then voting on the best results by numbering them and keeping the ones each group has the same then writing why we like these]
 [Abdullah: Thanks Lauren for initiating the structure. For the Finux team, I will start filling the four lines listed below] - [@Rob and Nick, can you please continue listing the remaining items of our group list]
 [Lorenzo: I went over the item listed below and agree with my class mates ratings and work, I hold high value in their abilities. Please feel free to let me know if there is anything else I can do to help further.]
@@ -56,12 +56,15 @@ Value- Transparency & Openness and Simplicity.
 
 8- If you treat your beta-testers as if they're your most valuable resource, they will respond by becoming your most valuable resource. 
 Agile 1 - Build projects around motivated individuals.  Give them the environment and support they need, and trust them to get the job done.  
-Agile 2 - Agile processes promote sustainable development.  The sponsors, developers, and users should be able to maintain a constant pace indefinitely. 
+Agile 2 - Agile processes promote sustainable development.  The sponsors, developers, and users should be able to maintain a constant pace indefinitely.
+>>>
+[Aneesa: I think it's Agile 2 because this reinforces the fact that users (beta-testers) are very important.]
 Value - Evidence-based, Emergence & Courage.
     
 9- Release early release often and listen to your customers. 
 Agile 1 - Our high priority is to satisfy customer through early and continuous delivery of valuable software. 
 Agile 2 - Delivering working software frequently, from a couple of weeks to a couple of months, with a preference to the shorter timescale. 
+[Aneesa: I think it's Agile 2 because this reiterates the fact that releasing often is important. Releasing a product whenever it is ready is making the customer happy.]
 Value- Incremental development. 
 
 10- Given a large beta-tester and co-developer base, almost every problem will be characterized quickly and the fix obvious to someone. 
