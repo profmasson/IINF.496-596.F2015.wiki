@@ -4,3 +4,15 @@ This wiki is used by the faculty and students of the University at Albany, Infor
 
 Table of contents  
 * [Course Syllabus](https://github.com/profmasson/IINF.496-596.F2015/wiki/Course-Syllabus)
+
+How to set up a RSS Feed to keep you notified of changes here.
+
+For Firefox users:
+
+1. Goto: https://addons.mozilla.org/en-US/firefox/addon/simple-rss-reader-srr/?src=search
+2. Click "Add to Firefox"
+3. Click "Install"
+4. Click "Restart" (Be sure you do not have anything open, as this will restart your browser)
+5. Enter this URL into your browser, "https://github.com/profmasson.atom. "The screen will update with a list of updates from the github wiki. You must now save the RSS Feed as a bookmark
+6. Be sure "Live Bookmarks" is selected and click, "Subscribe"
+7. Select where in your bookmarks you would like to save the feed, click subscribe.
