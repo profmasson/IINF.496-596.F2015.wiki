@@ -5,6 +5,9 @@ This wiki is used by the faculty and students of the University at Albany, Infor
 Table of contents  
 * [Course Syllabus](https://github.com/profmasson/IINF.496-596.F2015/wiki/Course-Syllabus)
 
+
+
+**Additional Information**
 How to set up a RSS Feed to keep you notified of changes here.
 
 For Firefox users ([view video](https://youtu.be/jmX9P5Opmac)):
