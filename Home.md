@@ -21,4 +21,13 @@ Table of contents
 6. Be sure "Live Bookmarks" is selected and click, "Subscribe"
 7. Select where in your bookmarks you would like to save the feed, click subscribe.
 
-**For Chrome users (view video):**
+**For Chrome users ([view video](https://youtu.be/c-wFjtVC4OI)):**
+
+1. Open your Chrome Browser
+2. Search for Chrome extensions
+3. When the Chrome store loads, enter "rss reader" in ther search field
+4. Look for Feedly and then select, "Add to Chrome"
+5. Open Feedly (You may need to set up an account--I already use it so my example skips this)
+6. Find the "Add Content" filed and enter the RSS Feed URL: https://github.com/profmasson/IINF.496-596.F2015/wiki.atom
+7. Click the Feedly link to see the latest changes.
+
