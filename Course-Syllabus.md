@@ -367,21 +367,11 @@ http://media.albany.edu:8080/ramgen/cellar/informatics/masson/halt_and_catch_fir
 
 **Homework Due for October 22, 2015 Class**
 
-* **Read:** Producing Open Source Software: How to Run a Successful Free Software Project  
-http://producingoss.com/en/index.html  
-Chapter 4. Social and Political Infrastructure
-Karl Fogel
-* **Read:** The Art of Community, Building the New Age of Participation  
-http://www.artofcommunityonline.org/downloads/jonobacon-theartofcommunity-1ed.pdf  
-Jono Bacon  
-Chapter 8. Governance
-* **Write** summary of Halt and Catch Fire, Episode 108 (AMC, TWC) on class wiki.
-http://media.albany.edu:8080/ramgen/cellar/informatics/masson/halt_and_catch_fire_episode8.rm
+
 
 ***Other readings will be added as the semester progresses.***
 
 **Classwork** 
-* Watch Halt and Catch Fire, Episode 109 (AMC, TWC)
 * Team based discussions & projects
 
 #### October 29
@@ -395,18 +385,24 @@ http://media.albany.edu:8080/ramgen/cellar/informatics/masson/halt_and_catch_fir
 
 * **Read:** Producing Open Source Software: How to Run a Successful Free Software Project  
 http://producingoss.com/en/index.html  
+Chapter 4. Social and Political Infrastructure
+Karl Fogel
+* **Read:** Producing Open Source Software: How to Run a Successful Free Software Project  
+http://producingoss.com/en/index.html  
 Chapter 6. Communications, &  
 Chapter 8. Managing Participants
 * **Read:** The Art of Community, Building the New Age of Participation  
 http://www.artofcommunityonline.org/downloads/jonobacon-theartofcommunity-1ed.pdf  
 Jono Bacon  
 Chapter 3. Communicating Clearly
-* **Write** summary of Halt and Catch Fire, Episode 109 (AMC, TWC) on class wiki.
+* **Write** summary of Halt and Catch Fire, Episode 109 & Episode 108 (AMC, TWC) on class wiki.
+http://media.albany.edu:8080/ramgen/cellar/informatics/masson/halt_and_catch_fire_episode8.rm
 http://media.albany.edu:8080/ramgen/cellar/informatics/masson/halt_and_catch_fire_episode9.rm
 
 ***Other readings will be added as the semester progresses.***
 
 **Classwork** 
+* Watch Halt and Catch Fire, Episode 109 (AMC, TWC)
 * Watch Halt and Catch Fire, Episode 110 (AMC, TWC)
 * Team based discussions & projects
 
