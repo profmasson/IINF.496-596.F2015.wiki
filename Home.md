@@ -7,7 +7,7 @@ Table of contents
 
 How to set up a RSS Feed to keep you notified of changes here.
 
-For Firefox users:
+For Firefox users ([view video](https://www.youtube.com/watch?v=qCPDydLMnGA)):
 
 1. Goto: https://addons.mozilla.org/en-US/firefox/addon/simple-rss-reader-srr/?src=search
 2. Click "Add to Firefox"
