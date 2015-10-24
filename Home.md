@@ -7,10 +7,11 @@ Table of contents
 
 
 
-**Additional Information**
-How to set up a RSS Feed to keep you notified of changes here.
+# Additional Information
 
-For Firefox users ([view video](https://youtu.be/jmX9P5Opmac)):
+## How to set up a RSS Feed to keep you notified of changes here.
+
+**For Firefox users ([view video](https://youtu.be/jmX9P5Opmac)):**
 
 1. Goto: https://addons.mozilla.org/en-US/firefox/addon/simple-rss-reader-srr/?src=search
 2. Click "Add to Firefox"
@@ -19,3 +20,5 @@ For Firefox users ([view video](https://youtu.be/jmX9P5Opmac)):
 5. Enter this URL into your browser: https://github.com/profmasson/IINF.496-596.F2015/wiki.atom "The screen will update with a list of updates from the github wiki. You must now save the RSS Feed as a bookmark
 6. Be sure "Live Bookmarks" is selected and click, "Subscribe"
 7. Select where in your bookmarks you would like to save the feed, click subscribe.
+
+**For Chrome users (view video):**
