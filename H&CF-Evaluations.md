@@ -1,4 +1,4 @@
-CLASS ASSIGNMENT: DUE OCTOBER 8, 2015
+# CLASS ASSIGNMENT: DUE OCTOBER 8, 2015
 
 As a class, please create one, single document here, that describes any elements of the Halt & Catch Fire episode 5, relevant to the concepts we've discussed so far in the course.
 
