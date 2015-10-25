@@ -8,10 +8,6 @@ We could divide our community teams based on their domain of expertise such as s
 
 
 
-
-
-
-
 2. Ensure that teams can communicate clearly and effectively:
 Create a website. The page will hold a calendar with every day activities, images and video's; all hosting links to different communities for individuals. It will be the home to an open blog. This means that if any member wants to communicate or make suggestions in regards to activities and/or groups they wish to add or remove. Also, there will be a discussion forum embedded in the website; so community members can discuss some points.
 Propose or support ideas (a focus) in the group to give direction to the efforts, in other words, facilitate the conference on the blog that will discuss a trending topic in the discussions on the blog.
