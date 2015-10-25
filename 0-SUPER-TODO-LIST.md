@@ -2,7 +2,7 @@
 
 We could divide our community teams based on their domain of expertise such as software developers, users. For software developers we could also divide them based on programming language (java, PHP, Python, ...)
 
-[Abdullah: let brainstorm some idea in this point. Finux, Penguin, WOS teams let together produce our super list point by point! we can do it]
+[Abdullah: let brainstorm some idea in this point. Finux, Penguin, WOS teams let together produce our super list! we can do it]
 
 
 
