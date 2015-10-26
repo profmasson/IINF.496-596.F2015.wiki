@@ -2,8 +2,6 @@
 
 We could divide our community teams based on their domain of expertise such as software developers, users. For software developers we could also divide them based on programming language (java, PHP, Python, ...)
 
-[Abdullah: let brainstorm some idea in this point. Finux, Penguin, WOS teams let together produce our super list! we can do it]
-
 
 
 
@@ -14,7 +12,7 @@ Propose or support ideas (a focus) in the group to give direction to the efforts
 Each individual that takes part in the conference held on the blog would have a link to the page attached to there names. So, if you wish to contact that person you can click on their names; in turn, that would take you to their page where you an find means of contact for that individual person, and let everyone in the community know of our discussion.
 
 --> Attract a diverse range of contributors to our community to get involved and contribute to our goals:
- Hosting a physical event/events sponsored by our website. This will allow us to attract a large and diverse range of contributors with like goals.(ex: people with a goal probably know people with similar goals/interests and can invite their contacts to join in the effort of the group on the idea).
+Hosting a physical event sponsored by our website. This will allow us to attract a large and diverse range of contributors with like goals.For example, people with a goal probably know people with similar goals/interests and can invite their contacts to join in the effort of the group on the idea. Another technique to attract contributors is by story sharing. Community members can share their successful stories of the community to their friends and coworkers. The Stories would be hosted in a dedicated page in the community website. Social media account can be also used to publicize these stories.   
 
 
 --> Build an environment conducive to our wider goals:
