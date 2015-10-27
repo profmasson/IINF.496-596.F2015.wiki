@@ -1,9 +1,9 @@
 ## Identify how we can divide our community into teams:
-We could divide our community teams based on their domain of expertise such as software developers, users. For software developers we could also divide them based on programming language (java, PHP, Python, ...)
+We could divide our community teams based on their domain of expertise such as software developers, users. For software developers we could also divide them based on programming language (java, PHP, Python, ...)or based on their own interest(maybe someone wants to evolve his skills in some language or technology).
 
 
 ## Ensure that teams can communicate clearly and effectively:
-Create a website. The page will hold a calendar with every day activities, images and video's; all hosting links to different communities for individuals. It will be the home to an open blog , this means that if any member wants to communicate or make suggestions in regards to activities and/or groups they wish to add or remove. Also, there will be a discussion forum embedded in the website so community members can discuss some points.
+Firstly Create a website. The page will hold a calendar with every day activities, images and video's and maybe a synopsis about the activity; all hosting links to different communities for individuals. It will be the home to an open blog , this means that if any member wants to communicate or make suggestions in regards to activities and/or groups they wish to add or remove. Also, there will be a discussion forum embedded in the website so community members can discuss some points.
 They can propose or support ideas (a focus) in the group to give direction to the efforts, in other words, facilitate the conference on the blog that will discuss a trending topic in the discussions on the blog.
 Each individual that takes part in the conference held on the blog would have a link to the page attached to there names. So, if you wish to contact that person you can click on their names; in turn, that would take you to their profile page where you an find means of contact for that individual person, and let everyone in the community know of our discussion.
 
