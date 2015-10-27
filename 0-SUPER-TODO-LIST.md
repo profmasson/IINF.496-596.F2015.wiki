@@ -12,7 +12,9 @@ Hosting a physical event sponsored by our website. This will allow us to attract
 
 
 ## Build an environment conducive to our wider goals:
- To make the community "buy your idea" you should let the community take the credits for the project, in other words, you have to let the members of the community the part of the ownership of the project. Transforming your idea in their idea, what will motivate the community to shape and spread by itself.
+ To make the community "buy your idea" you should let the community take the credits for the project, in other words, you have to let the members of the community the part of the ownership of the project. Transforming your idea in their idea, what will motivate the community to shape and spread by itself. Also, building a culture of equity and trust. Every member in the community treated the same regardless of their level of experience or celebrity. All members contributions are trusted to satisfy the community goals. The community members also listen to each other and value all their contributions and ideas.
+
+
 
 
 ## Define the scope of each team, and help team members understand that scope:
