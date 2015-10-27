@@ -3,32 +3,28 @@ We could divide our community teams based on their domain of expertise such as s
 
 
 ## Ensure that teams can communicate clearly and effectively:
-Create a website. The page will hold a calendar with every day activities, images and video's; all hosting links to different communities for individuals. It will be the home to an open blog. This means that if any member wants to communicate or make suggestions in regards to activities and/or groups they wish to add or remove. Also, there will be a discussion forum embedded in the website; so community members can discuss some points.
-Propose or support ideas (a focus) in the group to give direction to the efforts, in other words, facilitate the conference on the blog that will discuss a trending topic in the discussions on the blog.
-Each individual that takes part in the conference held on the blog would have a link to the page attached to there names. So, if you wish to contact that person you can click on their names; in turn, that would take you to their page where you an find means of contact for that individual person, and let everyone in the community know of our discussion.
+Create a website. The page will hold a calendar with every day activities, images and video's; all hosting links to different communities for individuals. It will be the home to an open blog , this means that if any member wants to communicate or make suggestions in regards to activities and/or groups they wish to add or remove. Also, there will be a discussion forum embedded in the website so community members can discuss some points.
+They can propose or support ideas (a focus) in the group to give direction to the efforts, in other words, facilitate the conference on the blog that will discuss a trending topic in the discussions on the blog.
+Each individual that takes part in the conference held on the blog would have a link to the page attached to there names. So, if you wish to contact that person you can click on their names; in turn, that would take you to their profile page where you an find means of contact for that individual person, and let everyone in the community know of our discussion.
 
 ## Attract a diverse range of contributors to our community to get involved and contribute to our goals:
-Hosting a physical event sponsored by our website. This will allow us to attract a large and diverse range of contributors with like goals.For example, people with a goal probably know people with similar goals/interests and can invite their contacts to join in the effort of the group on the idea. Another technique to attract contributors is by story sharing. Community members can share their successful stories of the community to their friends and coworkers. The Stories would be hosted in a dedicated page in the community website. Social media account can be also used to publicize these stories.   
-
+Hosting a physical event sponsored by our website. This will allow us to attract a large and diverse range of contributors with like goals. For example, people with a goal probably know people with similar goals/interests and can invite their contacts to join in the effort of the group on the idea. Another technique to attract contributors is by story sharing. Community members can share their successful stories of the community to their friends and coworkers. The Stories would be hosted in a dedicated page in the community website. Social media account can be also used to publicize these stories or events.  
 
 ## Build an environment conducive to our wider goals:
- To make the community "buy your idea" you should let the community take the credits for the project, in other words, you have to let the members of the community the part of the ownership of the project. Transforming your idea in their idea, what will motivate the community to shape and spread by itself. Also, building a culture of equity and trust. Every member in the community treated the same regardless of their level of experience or celebrity. All members contributions are trusted to satisfy the community goals. The community members also listen to each other and value all their contributions and ideas.
-
-
-
+ To make the community "buy your idea" you should let the community take the credits for the project, in other words, you have to let the members of the community the part of the ownership of the project. Transforming your idea into their idea, that will motivate the community to shape and spread by itself. Also, building a culture of equity and trust, every member in the community treated the same regardless of their level of experience or celebrity. All members contributions are trusted to satisfy the community goals. The community members also listen to each other and value all their contributions and ideas.
 
 ## Define the scope of each team, and help team members understand that scope:
 
 To share the scope of the project, there will be an about page on the main website. The about page will have a given amount of information to shed some light on goals, projects, meetings etc.... Also this about page will have a comprehensive list of participants, contributors, moderators and sponsors. 
 
 ## Understand the extent and range of collaboration between our teams:
-Our community is more than just collaboration, but every members will act a a producer and player to a final product.  
+Our community is more than just collaboration, but every members will act a producer and player to a final product. The community will be the beta testers and users. 
 
 ## Encourage diversity and opportunity in the community:
-welcome any type of opinion, viewpoints. open and transparent communication between all members. 
+The community is welcome to any type of opinion, viewpoints. open and transparent communication between all members. No persons will be at a disadvantage because of their background, ethnicity or way of life.
 
 ## Produce a Code of Conduct:
-To prevent inconsiderate behaviors between contributors, there should be a code of conduct for the community. The website will have every person agree on it when entering to join the community. It will include that contributors encourage each other to share ideas, show respect to each other, and never slander others. 
+To prevent inconsiderate behaviors between contributors, there should be a code of conduct for the community. The website will have every person agree on it when entering to join the community. It will include that contributors encourage each other to share ideas, show respect to each other, and never slander others. The Code of conduct will contain a set of rules and guidelines that promotes equality, fairness and positivity in the community.
 
 
 
@@ -81,7 +77,7 @@ Attract diverse range of contributors:
 -Affiliations between organizations leads to growth and recognition and motivation
 
 
-I will edit and compile later today
+
 
 
 
