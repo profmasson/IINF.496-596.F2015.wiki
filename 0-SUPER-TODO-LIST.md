@@ -24,6 +24,7 @@ To share the scope of the project, there will be an about page on the main websi
 ## Encourage diversity and opportunity in the community:
 
 ## Produce a Code of Conduct:
+To prevent inconsiderate behaviors between contributors, there should be a code of conduct for the community. The website will have every person agree on it when entering to join the community. It will include that contributors encourage each other to share ideas, show respect to each other, and never slander others. 
 
 
 
