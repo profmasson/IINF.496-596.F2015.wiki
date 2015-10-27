@@ -15,7 +15,7 @@ Hosting a physical event sponsored by our website. This will allow us to attract
 
 ## Define the scope of each team, and help team members understand that scope:
 
-To share the scope of the project, there will be an about page on the main website. The about page will have a given amount of information to shed some light on goals, projects, meetings etc.... Also this about page will have a comprehensive list of participants, contributors, moderators and sponsors. 
+To share the scope of the project, there will be an about page on the main website. The about page will have a given amount of information to shed some light on goals, projects, meetings etc.... Also this about page will have a comprehensive list of participants, contributors, moderators and sponsors. Furthermore, the documentation of the project will include some information that determine the scope such as teams and sub-teams, type of participation expected, and the targeted segment.
 
 ## Understand the extent and range of collaboration between our teams:
 Our community is more than just collaboration, but every members will act a producer and player to a final product. The community will be the beta testers and users. 
