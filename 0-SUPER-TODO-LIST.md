@@ -22,8 +22,10 @@ Hosting a physical event sponsored by our website. This will allow us to attract
 To share the scope of the project, there will be an about page on the main website. The about page will have a given amount of information to shed some light on goals, projects, meetings etc.... Also this about page will have a comprehensive list of participants, contributors, moderators and sponsors. 
 
 ## Understand the extent and range of collaboration between our teams:
+Our community is more than just collaboration, but every members will act a a producer and player to a final product.  
 
 ## Encourage diversity and opportunity in the community:
+welcome any type of opinion, viewpoints. open and transparent communication between all members. 
 
 ## Produce a Code of Conduct:
 To prevent inconsiderate behaviors between contributors, there should be a code of conduct for the community. The website will have every person agree on it when entering to join the community. It will include that contributors encourage each other to share ideas, show respect to each other, and never slander others. 
