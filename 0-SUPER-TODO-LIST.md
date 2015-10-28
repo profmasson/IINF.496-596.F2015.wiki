@@ -18,10 +18,11 @@ Hosting a physical event sponsored by our website. This will allow us to attract
 To share the scope of the project, there will be an about page on the main website. The about page will have a given amount of information to shed some light on goals, projects, meetings etc.... Also this about page will have a comprehensive list of participants, contributors, moderators and sponsors. Furthermore, the documentation of the project will include some information that determine the scope such as teams and sub-teams, type of participation expected, and the targeted segment.
 
 ## Understand the extent and range of collaboration between our teams:
-Our community is more than just collaboration, but every members will act a producer and player to a final product. The community will be the beta testers and users. 
+Our community is more than just collaboration, but every members will act as a producer and player to a final product. The community will be the beta testers and users.also the teams will self organizely allocate efforts to help other groups having problems, in order to acomplish a goal in the project .
 
 ## Encourage diversity and opportunity in the community:
-The community is welcome to any type of opinion, viewpoints. open and transparent communication between all members. No persons will be at a disadvantage because of their background, ethnicity or way of life.
+The community is welcome to any type of opinion, viewpoints. open and transparent communication between all members. No persons will be at a disadvantage because of their background, ethnicity or way of life.[rafael:awesome,it remember a lot one of the opensource principles :)]
+The teams will also open oportunities to others with desire to learn a new technology or language, what makes the reallocation of efforts when needed much more easier because the teams menbers will  gradually improve their multidiciplinary skills.
 
 ## Produce a Code of Conduct:
 To prevent inconsiderate behaviors between contributors, there should be a code of conduct for the community. The website will have every person agree on it when entering to join the community. It will include that contributors encourage each other to share ideas, show respect to each other, and never slander others. The Code of conduct will contain a set of rules and guidelines that promotes equality, fairness and positivity in the community. 
