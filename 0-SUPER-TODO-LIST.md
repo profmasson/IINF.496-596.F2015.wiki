@@ -9,6 +9,8 @@ Firstly Create a website. The page will hold a calendar with every day activitie
 They can propose or support ideas (a focus) in the group to give direction to the efforts, in other words, facilitate the conference on the blog that will discuss a trending topic in the discussions on the blog.
 Each individual that takes part in the conference held on the blog would have a link to the page attached to there names. So, if you wish to contact that person you can click on their names; in turn, that would take you to their profile page where you can find means of contact for that individual person, and let everyone in the community know of our discussion.
 
+Creating an online chat such as Skype or Instant messenger. Where different group chats can be created and also individual messaging can be used. This will allow for real time communication, an advantage over email or blogs where you would have to wait for someone to see your message. With an online chat platform users can see when people are online or offline and recieve instant notifications when someone is trying to contact you.  
+
 
 ## Attract a diverse range of contributors to our community to get involved and contribute to our goals:
 Hosting a physical event sponsored by our website. This will allow us to attract a large and diverse range of contributors with like minded goals. For example, people with a goal probably know people with similar goals/interests and can invite their contacts to join in the effort of the group on the idea. Another technique to attract contributors is by story sharing. Community members can share their successful stories of the community to their friends and coworkers. The Stories would be hosted on a dedicated page in the community website. A social media account can be also used to publicize these stories or events.  We can also attract more contributors by expanding our alliances/affiliation with other communities.
@@ -82,7 +84,6 @@ Attract diverse range of contributors:
 -Affiliations between organizations leads to growth and recognition and motivation
  
 What other things should be worked on or added to the list, I just read through what we currently have. We have a great list going so far. I am working on adding a section once I complete the draft I'll add it in.- Rob 
-
 
 
 
