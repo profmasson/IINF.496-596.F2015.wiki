@@ -11,7 +11,7 @@ Each individual that takes part in the conference held on the blog would have a 
 
 
 ## Attract a diverse range of contributors to our community to get involved and contribute to our goals:
-Hosting a physical event sponsored by our website. This will allow us to attract a large and diverse range of contributors with like minded goals. For example, people with a goal probably know people with similar goals/interests and can invite their contacts to join in the effort of the group on the idea. Another technique to attract contributors is by story sharing. Community members can share their successful stories of the community to their friends and coworkers. The Stories would be hosted in a dedicated page in the community website. Social media account can be also used to publicize these stories or events.  We can also attract more contributors by expanding our alliances/affiliation with other communities.
+Hosting a physical event sponsored by our website. This will allow us to attract a large and diverse range of contributors with like minded goals. For example, people with a goal probably know people with similar goals/interests and can invite their contacts to join in the effort of the group on the idea. Another technique to attract contributors is by story sharing. Community members can share their successful stories of the community to their friends and coworkers. The Stories would be hosted on a dedicated page in the community website. A social media account can be also used to publicize these stories or events.  We can also attract more contributors by expanding our alliances/affiliation with other communities.
 
 
 ## Build an environment conducive to our wider goals:
