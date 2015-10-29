@@ -1,15 +1,18 @@
 ## Identify how we can divide our community into teams:
-We could divide our community teams based on their domain of expertise such as software developers, users. For software developers we could also divide them based on programming language (java, PHP, Python, ...)or based on their own interest(maybe someone wants to evolve his skills in some language or technology). We can also divide teams based on their level of experience (beginner, intermediate, advanced).
+We could divide our community teams based on their domain of expertise such as software developers, users. For software developers we could also divide them based on programming language (java, PHP, Python, ...) or based on their own interest (maybe someone wants to evolve his skills in some language or technology). We can also divide teams based on their level of experience (beginner, intermediate, advanced).
 
 
 ## Ensure that teams can communicate clearly and effectively:
 Firstly Create a website. The page will hold a calendar with every day activities, images and video's and maybe a synopsis about the activity; all hosting links to different communities for individuals. It will be the home to an open blog , this means that if any member wants to communicate or make suggestions in regards to activities and/or groups they wish to add or remove. Also, there will be a discussion forum embedded in the website so community members can discuss some points.
 
+
 They can propose or support ideas (a focus) in the group to give direction to the efforts, in other words, facilitate the conference on the blog that will discuss a trending topic in the discussions on the blog.
 Each individual that takes part in the conference held on the blog would have a link to the page attached to there names. So, if you wish to contact that person you can click on their names; in turn, that would take you to their profile page where you an find means of contact for that individual person, and let everyone in the community know of our discussion.
 
+
 ## Attract a diverse range of contributors to our community to get involved and contribute to our goals:
 Hosting a physical event sponsored by our website. This will allow us to attract a large and diverse range of contributors with like goals. For example, people with a goal probably know people with similar goals/interests and can invite their contacts to join in the effort of the group on the idea. Another technique to attract contributors is by story sharing. Community members can share their successful stories of the community to their friends and coworkers. The Stories would be hosted in a dedicated page in the community website. Social media account can be also used to publicize these stories or events.  We can also attract more contributors by expanding our alliances/affiliation with other communities.
+
 
 ## Build an environment conducive to our wider goals:
  To make the community "buy your idea" you should let the community take the credits for the project, in other words, you have to let the members of the community the part of the ownership of the project. Transforming your idea into their idea, that will motivate the community to shape and spread by itself. Also, building a culture of equity and trust, every member in the community treated the same regardless of their level of experience or celebrity. All members contributions are trusted to satisfy the community goals. The community members also listen to each other and value all their contributions and ideas.
