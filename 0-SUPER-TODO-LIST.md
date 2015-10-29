@@ -29,7 +29,7 @@ The community is welcome to any type of opinion, viewpoints. open and transparen
 The teams will also open oportunities to others with desire to learn a new technology or language, what makes the reallocation of efforts when needed much more easier because the teams menbers will  gradually improve their multidiciplinary skills.
 
 ## Produce a Code of Conduct:
-To prevent inconsiderate behaviors between contributors, there should be a code of conduct for the community. The website will have every person agree on it when entering to join the community. It will include that contributors encourage each other to share ideas, show respect to each other, and never slander others. The Code of conduct will contain a set of rules and guidelines that promotes equality, fairness and positivity in the community. 
+To prevent inconsiderate behaviors between contributors, there should be a code of conduct for the community. The website will have every person agree on it when entering to join the community. It will include that contributors encourage each other to share ideas, show respect to each other, and never slander others. The Code of conduct will contain a set of rules and guidelines that promotes equality, fairness and positivity in the community. Moreover, the Code of conduct will include policies that govern any conflict or disagreement between members. For example, having a committee board that help figuring out the right direction.
 
 
 
