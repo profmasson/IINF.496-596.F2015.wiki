@@ -7,7 +7,7 @@ Firstly Create a website. The page will hold a calendar with every day activitie
 
 
 They can propose or support ideas (a focus) in the group to give direction to the efforts, in other words, facilitate the conference on the blog that will discuss a trending topic in the discussions on the blog.
-Each individual that takes part in the conference held on the blog would have a link to the page attached to there names. So, if you wish to contact that person you can click on their names; in turn, that would take you to their profile page where you an find means of contact for that individual person, and let everyone in the community know of our discussion.
+Each individual that takes part in the conference held on the blog would have a link to the page attached to there names. So, if you wish to contact that person you can click on their names; in turn, that would take you to their profile page where you can find means of contact for that individual person, and let everyone in the community know of our discussion.
 
 
 ## Attract a diverse range of contributors to our community to get involved and contribute to our goals:
