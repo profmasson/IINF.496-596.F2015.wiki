@@ -1,5 +1,5 @@
 ## Identify how we can divide our community into teams:
-We could divide our community teams based on their domain of expertise such as software developers, users. For software developers we could also divide them based on programming language (java, PHP, Python, ...) or based on their own interest (maybe someone wants to evolve his skills in some language or technology). We can also divide teams based on their level of experience (beginner, intermediate, advanced).
+We could divide our community teams based on their domain of expertise such as software developers, users. For software developers we could also divide them based on programming language (java, PHP, Python, ...) or based on their own interest (maybe someone wants to evolve his skills in some language or technology). We can also divide teams based on their level of experience (beginner, intermediate, advanced). Being that teams are one of the important parts of the community the ideas mentioned above are good ideas. Also the teams should all have individuals that have the same goals and are looking to achieve the same think.
 
 
 ## Ensure that teams can communicate clearly and effectively:
