@@ -17,6 +17,8 @@ Creating an online chat such as Skype or Instant messenger. Where different grou
 ## Attract a diverse range of contributors to our community to get involved and contribute to our goals:
 Hosting a physical event sponsored by our website. This will allow us to attract a large and diverse range of contributors with like minded goals. For example, people with a goal probably know people with similar goals/interests and can invite their contacts to join in the effort of the group on the idea. Another technique to attract contributors is by story sharing. Community members can share their successful stories of the community to their friends and coworkers. The Stories would be hosted on a dedicated page in the community website. A social media account can be also used to publicize these stories or events.  We can also attract more contributors by expanding our alliances/affiliation with other communities.
 
+We discussed in class that giving an incentive to contributors can be a great way to attract other users. An example of this could be creating a FaceBook group with current contributors to the project. As users invite other people to the group they receive a ranking that everyone else can see. Such as an icon next to their name. This will show everyone how many contributors you have invited to the project. The more people you invite the higher you can be ranked and receive cooler icons. I think this would be a great way for people to be motivated to invite others and add some style to it. 
+
 
 ## Build an environment conducive to our wider goals:
  To make the community "buy your idea" you should let the community take the credits for the project, in other words, you have to let the members of the community the part of the ownership of the project. Transforming your idea into their idea, that will motivate the community to shape and spread by itself. Also, building a culture of equity and trust, every member in the community treated the same regardless of their level of experience or celebrity. All members contributions are trusted to satisfy the community goals. The community members also listen to each other and value all their contributions and ideas.
@@ -86,6 +88,5 @@ Attract diverse range of contributors:
 -Affiliations between organizations leads to growth and recognition and motivation
  
 What other things should be worked on or added to the list, I just read through what we currently have. We have a great list going so far. I am working on adding a section once I complete the draft I'll add it in.- Rob 
-
 
 
