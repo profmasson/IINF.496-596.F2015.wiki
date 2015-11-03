@@ -45,6 +45,10 @@ The teams will also open oportunities to others with desire to learn a new techn
 We can add a section on our site for suggestions and updates. Anyone can add a new topic for which they wish to discuss. As other users see this new thread they can up vote or down vote the importance of it and give their own opinion. The end result will be if the majority of the community believes it is important and should be added, by the popularity of the thread the action to implement can be taken. 
 
 ## Produce a Code of Conduct:
+
+I think this section can be left blank, because we shouldn't have one person set the rules for the community. This could be added to our site rules as an open edit thread. Where contributors over time can create the rules that everyone agrees upon. Some kind of voting system can be in place for making rules official. Just like we give people the option to join any team they want we should allow for a code of conduct to develop on its own as people begin to collaborate. 
+Anyone else agree?- Rob 
+
 To prevent inconsiderate behaviors between contributors, there should be a code of conduct for the community. The website will have every person agree on it when entering to join the community. It will include that contributors encourage each other to share ideas, show respect to each other, and never slander others. The Code of conduct will contain a set of rules and guidelines that promotes equality, fairness and positivity in the community. Moreover, the Code of conduct will include policies that govern any conflict or disagreement between members. For example, having a committee board that help figuring out the right direction.
 
 
