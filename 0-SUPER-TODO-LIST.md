@@ -49,6 +49,7 @@ The community is welcome to any type of opinion, viewpoints. open and transparen
 The teams will also open opportunities to others with desire to learn a new technology or language, what makes the reallocation of efforts when needed much more easier because the teams members will gradually improve their multidisciplinary skills.
 
 We can add a section on our site for suggestions and updates. Anyone can add a new topic for which they wish to discuss. As other users see this new thread they can up vote or down vote the importance of it and give their own opinion. The end result will be if the majority of the community believes it is important and should be added, by the popularity of the thread the action to implement can be taken. 
+As stated in the reading it's needed because " it encourages us to not only take responsibility for our actions and our reactions but also to use this diversity as an opportunity to learn and grow, turning differences into opportunities for personal development and learning".
 
 ## Produce a Code of Conduct:
 
