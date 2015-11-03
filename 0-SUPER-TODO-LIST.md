@@ -2,7 +2,7 @@
 We could divide our community teams based on their domain of expertise such as software developers, users. For software developers we could also divide them based on programming language (java, PHP, Python, ...) or based on their own interest (maybe someone wants to evolve his skills in some language or technology). We can also divide teams based on their level of experience (beginner, intermediate, advanced). Being that teams are one of the important parts of the community the ideas mentioned above are good ideas. Also the teams should all have individuals that have the same goals and are looking to achieve the same thing.
 
 **/ I think instead of stating that we will divide them based on a certain criteria, we should write we will create different category topics with headlines. Allowing for any users that come to us to join into a spefic team they find interesting. We shouldn't be the judge by where they should be placed but allow for them to end up on a team on their own. 
-Anyone else have any ideas related to divide our community? -Rob 
+Anyone else have any ideas related to dividing our community? -Rob 
  
 ## Ensure that teams can communicate clearly and effectively:
 Firstly Create a website. The page will hold a calendar with every day activities, images and video's and maybe a synopsis about the activity; all hosting links to different communities for individuals. It will be the home to an open blog , this means that if any member wants to communicate or make suggestions in regards to activities and/or groups they wish to add or remove. Also, there will be a discussion forum embedded in the website so community members can discuss some points.
