@@ -23,6 +23,8 @@ We discussed in class that giving an incentive to contributors can be a great wa
 ## Build an environment conducive to our wider goals:
  To make the community "buy your idea" you should let the community take the credits for the project, in other words, you have to let the members of the community the part of the ownership of the project. Transforming your idea into their idea, that will motivate the community to shape and spread by itself. Also, building a culture of equity and trust, every member in the community treated the same regardless of their level of experience or celebrity. All members contributions are trusted to satisfy the community goals. The community members also listen to each other and value all their contributions and ideas.
 
+The community should govern itself, as people begin to work together and discuss ideas a level of respect will be created. We should have someone who checks up on diccussions to make sure no one is being completely rude. Overall the environment will be created people begin to move into there teams. Arguments and disagreements are not bad because it could lead to a great compromise, along as its done in a kind matter.  
+
 ## Define the scope of each team, and help team members understand that scope:
 
 To share the scope of the project, there will be an about page on the main website. The about page will have a given amount of information to shed some light on goals, projects, meetings etc.... Also this about page will have a comprehensive list of participants, contributors, moderators and sponsors. Furthermore, the documentation of the project will include some information that determine the scope such as teams and sub-teams, type of participation expected, and the targeted segment.
@@ -88,5 +90,4 @@ Attract diverse range of contributors:
 -Affiliations between organizations leads to growth and recognition and motivation
  
 What other things should be worked on or added to the list, I just read through what we currently have. We have a great list going so far. I am working on adding a section once I complete the draft I'll add it in.- Rob 
-
 
