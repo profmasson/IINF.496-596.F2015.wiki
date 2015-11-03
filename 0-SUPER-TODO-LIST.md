@@ -34,10 +34,10 @@ The community should govern itself, as people begin to work together and discuss
 
 To share the scope of the project, there will be an about page on the main website. The about page will have a given amount of information to shed some light on goals, projects, meetings etc.... Also this about page will have a comprehensive list of participants, contributors, moderators and sponsors. Furthermore, the documentation of the project will include some information that determine the scope such as teams and sub-teams, type of participation expected, and the targeted segment.
 
-We should allow for contributors to be able to create there own sub categories as they divide into teams. Allow for them to post and edit the scope of the project that their team is working on. We can have one general scope that will allow for anyone to understand what the project is about. Then allow for teams to share the scope of the tasks they are working on. To help teammates understand the scope of their projects they will have a wiki page where they can ask questions and discuss any questions a teammate may have. As questions are answered and resolved the scope can be updated. 
+We should allow for contributors to be able to create there own sub-categories as they divide into teams. Allow for them to post and edit the scope of the project that their team is working on. We can have one general scope that will allow for anyone to understand what the project is about. Then allow for teams to share the scope of the tasks they are working on. To help teammates understand the scope of their projects they will have a wiki page where they can ask questions and discuss any questions a teammate may have. As questions are answered and resolved the scope can be updated. 
 
 ## Understand the extent and range of collaboration between our teams:
-Our community is more than just collaboration, thus, every member will act as a producer and player to a final product. The community will be the beta testers and users, and the teams will self-organizely allocate efforts to help other groups having problems, in order to accomplish a goal in the project.
+Our community is more than just collaboration, thus, every member will act as a producer and player to a final product. The community will be the beta testers and users. Furthermore, respective teams will allocate efforts to help other groups having problems in order to support accomplishing goals in the project.
 
 I forgot the name of the example social media platform Professor Masson showed us in class. It was the one him and his fellow teachers used for seeing what everyone is doing. Can someone provide the name? 
 
@@ -45,7 +45,7 @@ A social Media account such as *insert here* can be used to keep the community u
 
 ## Encourage diversity and opportunity in the community:
 The community is welcome to any type of opinion, viewpoints. open and transparent communication between all members. No persons will be at a disadvantage because of their background, ethnicity or way of life.[rafael:awesome,it remember a lot one of the opensource principles :)]
-The teams will also open oportunities to others with desire to learn a new technology or language, what makes the reallocation of efforts when needed much more easier because the teams menbers will  gradually improve their multidiciplinary skills.
+The teams will also open opportunities to others with desire to learn a new technology or language, what makes the reallocation of efforts when needed much more easier because the teams members will gradually improve their multidisciplinary skills.
 
 We can add a section on our site for suggestions and updates. Anyone can add a new topic for which they wish to discuss. As other users see this new thread they can up vote or down vote the importance of it and give their own opinion. The end result will be if the majority of the community believes it is important and should be added, by the popularity of the thread the action to implement can be taken. 
 
