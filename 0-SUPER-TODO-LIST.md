@@ -34,9 +34,15 @@ We should allow for contributors to be able to create there own sub categories a
 ## Understand the extent and range of collaboration between our teams:
 Our community is more than just collaboration, thus, every member will act as a producer and player to a final product. The community will be the beta testers and users, and the teams will self-organizely allocate efforts to help other groups having problems, in order to accomplish a goal in the project.
 
+I forgot the name of the example social media platform Professor Masson showed us in class. It was the one him and his fellow teachers used for seeing what everyone is doing. Can someone provide the name? 
+
+A social Media account such as *insert here* can be used to keep the community updated. With this platform everyone will be able to receive notifications of what everyone is up to and by clicking on their profile they can see a more in depth description. This will allow for all the teams to stayed connected. Also if anyone wants to contact each other they can do so by clicking on the users profile and messaging them. Allowing everyone to know whats going on will help keep the equality. 
+
 ## Encourage diversity and opportunity in the community:
 The community is welcome to any type of opinion, viewpoints. open and transparent communication between all members. No persons will be at a disadvantage because of their background, ethnicity or way of life.[rafael:awesome,it remember a lot one of the opensource principles :)]
 The teams will also open oportunities to others with desire to learn a new technology or language, what makes the reallocation of efforts when needed much more easier because the teams menbers will  gradually improve their multidiciplinary skills.
+
+We can add a section on our site for suggestions and updates. Anyone can add a new topic for which they wish to discuss. As other users see this new thread they can up vote or down vote the importance of it and give their own opinion. The end result will be if the majority of the community believes it is important and should be added, by the popularity of the thread the action to implement can be taken. 
 
 ## Produce a Code of Conduct:
 To prevent inconsiderate behaviors between contributors, there should be a code of conduct for the community. The website will have every person agree on it when entering to join the community. It will include that contributors encourage each other to share ideas, show respect to each other, and never slander others. The Code of conduct will contain a set of rules and guidelines that promotes equality, fairness and positivity in the community. Moreover, the Code of conduct will include policies that govern any conflict or disagreement between members. For example, having a committee board that help figuring out the right direction.
