@@ -1,4 +1,5 @@
 I think as a class we should create a Skype group chat where we can discuss our ideas more effectively. If we can talk about things live, distribute the work, and compromise on ideas, in a separate chat. We can come up with a great final to do list. We don't really discuss ideas on here we just all add our own input, how will we decide what should be edited or taken out. I can start the Skype group chat if everyone can download the application and add their username below.
+
 Skype Group Chat User Names:
 Robert Zakharchuk:Rob_Zakharchuk 
 
