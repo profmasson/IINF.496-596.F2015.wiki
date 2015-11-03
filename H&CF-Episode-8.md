@@ -1,1 +1,5 @@
 This page for H&CF Episode 8 evaluation 
+
+In this episode a lot of drama is happening. Joe's antics are being exposed, during an argument about the bank hacking Gordon calls out Joe for purposefully crashing Cameron's computer for publicity. Cameron is shocked that Joe would do such a thing and yells back at him "You didn't create anything". A huge argument erupts about who has contributed the most to the project and who is to blame for the problems. Not only is the team starting to fall apart and turn against each other the FBI gets involved and raids Cardiff. With all of this drama going on does Cardiff have a future? 
+
+Watching this episode made me think of our in class deaccession about what makes up a good team. I think Joe should of told Cameron of the beginning that he sent someone to clean up her room and caused the data to be destroyed. Eventually the truth comes out and thats what happened here. A good team should have trust amongst all team members and nothing should be kept secrete. If everyone was treated equally and Joe wasn't so power hunger maybe they wouldn't be in this situation. 
