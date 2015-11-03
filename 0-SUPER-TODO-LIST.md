@@ -1,3 +1,7 @@
+I think as a class we should create a Skype group chat where we can discuss our ideas more effectively. If we can talk about things live, distribute the work, and compromise on ideas, in a separate chat. We can come up with a great final to do list. We don't really discuss ideas on here we just all add our own input, how will we decide what should be edited or taken out. I can start the Skype group chat if everyone can download the application and add their username below.
+Skype Group Chat User Names:
+Robert Zakharchuk:Rob_Zakharchuk 
+
 ## Identify how we can divide our community into teams:
 We could divide our community teams based on their domain of expertise such as software developers, users. For software developers we could also divide them based on programming language (java, PHP, Python, ...) or based on their own interest (maybe someone wants to evolve his skills in some language or technology). We can also divide teams based on their level of experience (beginner, intermediate, advanced). Being that teams are one of the important parts of the community the ideas mentioned above are good ideas. Also the teams should all have individuals that have the same goals and are looking to achieve the same thing.
 
