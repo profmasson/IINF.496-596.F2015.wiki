@@ -58,6 +58,10 @@ As stated in the reading it's needed because " it encourages us to not only take
 I think this section can be left blank, because we shouldn't have one person set the rules for the community. This could be added to our site rules as an open edit thread. Where contributors over time can create the rules that everyone agrees upon. Some kind of voting system can be in place for making rules official. Just like we give people the option to join any team they want we should allow for a code of conduct to develop on its own as people begin to collaborate. 
 Anyone else agree?- Rob 
 
+[Rafael: Guys, i was looking for some code of conduct made by some open source projects and found a very interesting one from eclipse project(https://www.eclipse.org/org/documents/Community_Code_of_Conduct.php)which is small but simple to understand and cover the opensource principles]
+
+As project members, we cherish the respect and consideration to the project participants.
+
 To prevent inconsiderate behaviors between contributors, there should be a code of conduct for the community. The website will have every person agree on it when entering to join the community. It will include that contributors encourage each other to share ideas, show respect to each other, and never slander others. The Code of conduct will contain a set of rules and guidelines that promotes equality, fairness and positivity in the community. Moreover, the Code of conduct will include policies that govern any conflict or disagreement between members. For example, having a committee board that help figuring out the right direction.
 Being that the code of conduct is a set of rules for the project and keeps the whole thing together it's necessary for nothing left out or no one has all the power and all are giving the same levels communications.
 
