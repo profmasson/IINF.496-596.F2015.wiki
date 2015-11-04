@@ -59,7 +59,7 @@ Anyone else agree?- Rob
 To prevent inconsiderate behaviors between contributors, there should be a code of conduct for the community. The website will have every person agree on it when entering to join the community. It will include that contributors encourage each other to share ideas, show respect to each other, and never slander others. The Code of conduct will contain a set of rules and guidelines that promotes equality, fairness and positivity in the community. Moreover, the Code of conduct will include policies that govern any conflict or disagreement between members. For example, having a committee board that help figuring out the right direction.
 Being that the code of conduct is a set of rules for the project and keeps the whole thing together it's necessary for nothing left out or no one has all the power and all are giving the same levels communications.
 
-
+[@Abdullah: i think the below WOS section has been incorporated into the list above. Do you think we should take it off to organize our paper? ]
 
 @ahussain6, this needs to be incorporated into the rest of the document, not added as a separate section.
 This is what WOS has:
