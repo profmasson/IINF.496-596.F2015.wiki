@@ -9,13 +9,16 @@ license: https://www.debian.org/social_contract.en.html
 How is the community divided into teams (what are those teams)?
 
 How does the community communicate?
+
 use forums to communicate with each other 
 
 How do teams communicate collectively?
+
 through Events / Conferences
 
 How are diverse contributors attracted to join / participate?
 They attract diverse contributors to the project by allowing anyone to join who has free time and some technical knowledge and interest in free software.
+
 What is the governance model for the community?
 https://www.debian.org/devel/constitution.en.html 
 In the link above is Debian's constitution to governing their community. 
