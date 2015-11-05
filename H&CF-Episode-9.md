@@ -3,3 +3,4 @@ In episode 9, the Cardiff crew attends COMDEX, the big convention where they pla
 The episode also shows some management tactics to influence customers. Joe inspire clients about the Cardiff's computer (Giant) even it was not working at that time. He plays with words to maintain customers until the Giant is fixed.  
 ``//"The slingshot" seems to be a play on "The Giant" referencing the story of David and Goliath``
 I believe the code of conduct may have been validated due Donna's boss was using her through out to find out what was going on with her husband's company. He would also ask and eavesdrop on Donna when she would be talking to Gordon.
+We see some hints towards Apple's upcoming at the very end of the episode when Joe wanders into a room nearby. He is shocked to see a computer that speaks to you when the floppy is put in. Maybe Cameron will be interested in showing them what shes got.
