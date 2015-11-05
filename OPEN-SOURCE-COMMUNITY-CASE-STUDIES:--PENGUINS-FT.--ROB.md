@@ -55,3 +55,4 @@ https://www.debian.org/doc/manuals/project-history/ch-intro.en.html
 Buttons and banners, social networking, events, videos, print advertising, merchandise 
 
 ## Are are participants motivated?
+Yes , Debian is made collaboratively by many people spread around the world and now its a big international project
