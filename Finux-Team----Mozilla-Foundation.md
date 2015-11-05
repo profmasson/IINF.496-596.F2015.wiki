@@ -1,38 +1,38 @@
-What is the project ? is it fork?
+### What is the project ? is it fork?
 
 the project is Firefox web browser. it is forked from Netscape Navigator program.
 
-Where is the download and what license is the work distributed under?
+### Where is the download and what license is the work distributed under?
 https://www.mozilla.org/en-US/firefox/new/
 
-How is the community divided into teams (what are those teams)?
+### How is the community divided into teams (what are those teams)?
 The Mozilla Foundation created a community group called Firefox Friends. This where the community can browse through their news feeds for topics that interests them, or submit their own content. This allows people to track their impact and share often for opportunities to be recognized and rewarded. For development, owners and contributors are separated into different modules for different projects.
 
-How does the community communicate?
+### How does the community communicate?
 The community communicates via an IRC chat, a wiki, mailing list, forums
 
-How do teams communicate collectively?
+### How do teams communicate collectively?
 
-How are diverse contributors attracted to join / participate?
+### How are diverse contributors attracted to join / participate?
 
-What is the governance model for the community?
+### What is the governance model for the community?
 
-Where, and how, are roles / opportunities for participation described?
+### Where, and how, are roles / opportunities for participation described?
 
-How do teams/groups collaborate?
+### How do teams/groups collaborate?
 
-Is there a code of conduct?
+### Is there a code of conduct?
 
-Find an example of a good communications exchange, explain.
+### Find an example of a good communications exchange, explain.
 
-Find an example of a poor communications exchange, explain.
+### Find an example of a poor communications exchange, explain.
 
-Where is historical information about the project maintained?
+### Where is historical information about the project maintained?
 
-Are there any “traditions”?
+### Are there any “traditions”?
 
-How is the project promoted: re. technical updates; re. marketing updates?
+### How is the project promoted: re. technical updates; re. marketing updates?
 
-Are are participants motivated?
+### Are are participants motivated?
 
 
