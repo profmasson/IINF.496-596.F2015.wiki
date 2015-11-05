@@ -33,7 +33,6 @@ They're attracted to join by receiving any given rewards for their contributions
 - Reps who represent Mozilla in their country or region. 
 - Stewards are responsible for the growth and health of the community 
 
-### How do teams/groups collaborate?
 
 
 ### Is there a code of conduct?
