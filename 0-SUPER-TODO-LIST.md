@@ -65,7 +65,7 @@ Examples of unacceptable behavior in our community are sexual or moral harassmen
 Clearly, the project team has full autonomy and obligation to remove comments, codes, modifications in the documentation, members who have any kind of behavior that violates the above mentioned rules or that are reported and analyzed as inappropriate by our community.
 
 To prevent inconsiderate behaviors between contributors, there should be a code of conduct for the community. The website will have every person agree on it when entering to join the community. It will include that contributors encourage each other to share ideas, show respect to each other, and never slander others. The Code of conduct will contain a set of rules and guidelines that promotes equality, fairness and positivity in the community. Moreover, the Code of conduct will include policies that govern any conflict or disagreement between members. For example, having a committee board that help figuring out the right direction.
-Being that the code of conduct is a set of rules for the project and keeps the whole thing together it's necessary for nothing left out or no one has all the power and all are giving the same levels communications.
+Being that the code of conduct is a set of rules for the project and keeps the whole thing together it's necessary for nothing left out or no one has all the power and all are giving the same levels of communications.
 
 [@Abdullah: i think the below WOS section has been incorporated into the list above. Do you think we should take it off to organize our paper? ]
 
