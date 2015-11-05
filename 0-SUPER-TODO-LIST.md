@@ -5,6 +5,8 @@ Robert Zakharchuk:Rob_Zakharchuk
 
 Aneesa: I unfortunately don't remember my Skype username or password since I haven't used it in a while and I've never actually used the chat feature....I prefer GroupMe. Does GroupMe work better for anyone else?
 
+GroupMe works too, which one do you guys want to use? -Rob 
+
 ## Identify how we can divide our community into teams:
 We could divide our community teams by creating groups that are labeled based on programming language (java, PHP, Python, ...) or based on people interest (maybe someone wants to evolve his skills in some language or technology). Other groups will be created based on function (programming, documentation,... ). Some groups can be classified based on class ranking in college (freshman, sophomore, junior, senior). Moe generally, some groups can be divided by level of experience related towards a certain topic (beginner, intermediate, advanced, etc). Each group has a title and goals to be achieved. Teams in a group should all have individuals that have the same goals and are looking to achieve the same outcome. Being that teams are one of the important parts of the community the ideas mentioned above are good ideas. When the community grows up, we can allow groups to create sub-groups to maintain the communication efficiency.  
 
