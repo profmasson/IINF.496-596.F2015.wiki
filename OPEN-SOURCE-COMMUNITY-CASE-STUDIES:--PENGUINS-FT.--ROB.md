@@ -12,22 +12,25 @@ How does the community communicate?
 use forums to communicate with each other 
 
 How do teams communicate collectively?
+through Events / Conferences
 
 How are diverse contributors attracted to join / participate?
-
+They attract diverse contributors to the project by allowing anyone to join who has free time and some technical knowledge and interest in free software.
 What is the governance model for the community?
+https://www.debian.org/devel/constitution.en.html 
+In the link above is Debian's constitution to governing their community. 
 
 Where, and how, are roles / opportunities for participation described?
 
 How do teams/groups collaborate?
 
 Is there a code of conduct?
+yes: https://www.debian.org/code_of_conduct
 
 Find an example of a good communications exchange, explain.
 
 Find an example of a poor communications exchange, explain.
 
-an example of poor communication exchange would be when we posted in the Debian forum and barely got any replies, and what we did get was not very helpful.
 
 Where is historical information about the project maintained?
 
