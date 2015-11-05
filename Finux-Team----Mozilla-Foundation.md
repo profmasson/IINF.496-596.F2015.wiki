@@ -55,7 +55,7 @@ This is where all the version history are located.
 
 ### Are there any “traditions”?
 
-
+mozillians 
 ### How is the project promoted: re. technical updates; re. marketing updates?
 
 
