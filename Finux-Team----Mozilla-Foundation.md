@@ -2,13 +2,11 @@ What is the project ? is it fork?
 
 the project is Firefax web browser. it is forked from Netscape Navigator program.
 
-Where is the download?
+Where is the download and what license is the work distributed under?
 https://www.mozilla.org/en-US/firefox/new/
 
+The license 
 
-What is the project, is this a fork?
-
-Where is the download and what license is the work distributed under?
 
 How is the community divided into teams (what are those teams)?
 
