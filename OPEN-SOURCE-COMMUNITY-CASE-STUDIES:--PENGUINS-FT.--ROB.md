@@ -21,8 +21,10 @@ https://www.debian.org/devel/constitution.en.html
 In the link above is Debian's constitution to governing their community. 
 
 Where, and how, are roles / opportunities for participation described?
+They have a Debian constitution under which all the roles and opportunities are listed. It also provides links to where you can go to participate in the role you want. 
 
 How do teams/groups collaborate?
+They use the online forum section to share ideas and receive feedback. They have different categories under which anyone can post. 
 
 Is there a code of conduct?
 yes: https://www.debian.org/code_of_conduct
