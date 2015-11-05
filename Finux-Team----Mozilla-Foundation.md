@@ -37,7 +37,12 @@ They're attracted to join by receiving any given rewards for their contributions
 
 
 ### Is there a code of conduct?
-
+ - Be respectful. We may not always agree, but disagreement is no excuse for poor manners. We will all experience some frustration now and then, but we don’t allow that frustration to turn into a personal attack. A community where people feel uncomfortable or threatened is not a productive one.
+- Try to understand different perspectives. Our goal should not be to "win" every disagreement or argument. A more productive goal is to be open to ideas that make our own ideas better. "Winning" is when different perspectives make our work richer and stronger.
+- Do not threaten violence.
+Empower others.
+- Strive for excellence. Our products must be great and our communities must be healthy and vigorous. Being respectful does not mean papering over disagreements or accepting less than we can do.
+- Don’t expect to agree with every decision.
 
 ### Find an example of a good communications exchange, explain.
 
