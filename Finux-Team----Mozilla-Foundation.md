@@ -61,4 +61,4 @@ mozillians
 
 ### Are are participants motivated?
 
-
+ Provide a list of projects in Mozilla organized by contribution area. 
