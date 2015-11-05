@@ -9,6 +9,11 @@ https://www.mozilla.org/en-US/firefox/new/
 The Mozilla Foundation created a community group called Firefox Friends. This where the community can browse through their news feeds for topics that interests them, or submit their own content. This allows people to track their impact and share often for opportunities to be recognized and rewarded. For development, owners and contributors are separated into different modules for different projects.
 The break down of the Mozilla community is Mozillians->Core Contributors -> Active Contributor -> Casual Contributor -> Supporter -> User -> Alumni
 
+-  module owners are responsible for leading the development of a module of code or a community activity. 
+- Super-reviewers are a designated group of strong hackers who review code 
+- Reps who represent Mozilla in their country or region. 
+- Stewards are responsible for the growth and health of the community 
+
 ### How does the community communicate?
 The community communicates via an IRC chat, a wiki, mailing list, newsgroup and a google group.
 
@@ -19,7 +24,10 @@ The community communicates via an IRC chat and a google group.
 They're attracted to join by receiving any given rewards for their contributions to the Mozilla community at different levels.
 
 ### What is the governance model for the community?
-governed by a virtual management team made up of experts from various parts of the community. Some people with leadership roles are employed to work on Mozilla and others are not.
+- governed by a virtual management team made up of experts from various parts of the community. Some people with leadership roles are employed to work on Mozilla and others are not.
+
+- Module owners are responsible for leading the development of a module of code or a community activity.
+- Super-reviewers are a designated group of strong hackers who review code
 
 ### Where, and how, are roles / opportunities for participation described?
 
