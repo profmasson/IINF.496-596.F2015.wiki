@@ -1,10 +1,15 @@
 What is the project, is this a fork?
 
+The Debian Project is a free operating system and it was forked because Linux only offered a kernel. Ian Murdock wanted to create a user interface to provide better interaction between the user and the machine.the Debian systems currently use the Linux kernel or the FreeBSD kernel.  
+
 Where is the download and what license is the work distributed under?
+download: https://www.debian.org/distrib/netinst
+license: https://www.debian.org/social_contract.en.html
 
 How is the community divided into teams (what are those teams)?
 
 How does the community communicate?
+use forums to communicate with each other 
 
 How do teams communicate collectively?
 
