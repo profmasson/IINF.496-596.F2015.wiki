@@ -1,3 +1,3 @@
 What is the project ? is it fork?
 
-it is a web browser project
+the project is Firefax web browser 
