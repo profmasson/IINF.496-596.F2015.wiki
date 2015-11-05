@@ -50,6 +50,8 @@ https://www.debian.org/doc/manuals/project-history/ch-intro.en.html
 
 ## Are there any “traditions”?
 
-## How is the project promoted: re. technical updates; re. marketing updates?
+## How is the project promoted: re. technical updates; re. marketing updates? 
+
+Buttons and banners, social networking, events, videos, print advertising, merchandise 
 
 ## Are are participants motivated?
