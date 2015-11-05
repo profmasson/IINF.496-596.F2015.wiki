@@ -19,7 +19,7 @@ The community communicates via an IRC chat and a google group.
 They're attracted to join by receiving any given rewards for their contributions to the Mozilla community at different levels.
 
 ### What is the governance model for the community?
-
+governed by a virtual management team made up of experts from various parts of the community. Some people with leadership roles are employed to work on Mozilla and others are not.
 
 ### Where, and how, are roles / opportunities for participation described?
 
@@ -28,7 +28,7 @@ They're attracted to join by receiving any given rewards for their contributions
 
 
 ### Is there a code of conduct?
-N/A
+
 
 ### Find an example of a good communications exchange, explain.
 
