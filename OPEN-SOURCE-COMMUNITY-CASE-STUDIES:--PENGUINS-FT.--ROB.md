@@ -28,9 +28,11 @@ Is there a code of conduct?
 yes: https://www.debian.org/code_of_conduct
 
 Find an example of a good communications exchange, explain.
+A good example would be when someone in the forum did not give us a direct answer but instead provided us with a link. 
 
 Find an example of a poor communications exchange, explain.
 
+an example of poor communication exchange would be when we posted in the Debian forum and barely got any replies, and what we did get was not very helpful.
 
 Where is historical information about the project maintained?
 
