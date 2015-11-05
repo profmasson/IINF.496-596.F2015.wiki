@@ -13,8 +13,10 @@ The break down of the Mozilla community is Mozillians->Core Contributors -> Acti
 The community communicates via an IRC chat, a wiki, mailing list, newsgroup and a google group.
 
 ### How do teams communicate collectively?
+The community communicates via an IRC chat and a google group.
 
 ### How are diverse contributors attracted to join / participate?
+They're attracted to join by receiving any given rewards for their contributions to the Mozilla community at different levels.
 
 ### What is the governance model for the community?
 
