@@ -4,4 +4,4 @@ In this episode the Cardiff crew attends COMDEX, the big convention where they p
 
 The episode  also shows some management tactics to influence customers. Joe inspire clients about the Cardiff's computer (Giant) even it was not working at that time. He plays with words to maintain customers until the Giant is fixed.  
 ``//"The slingshot" seems to be a play on "The Giant" referencing the story of David and Goliath``
-I believe the code of conduct may have been validated due Donna's boss was using her   through out to find out what was going on with Her husband's company. Also he would ask  and ease drop on Donna when she would be,talking to Gordon.
+I believe the code of conduct may have been validated due Donna's boss was using her   through out to find out what was going on with her husband's company. He would also ask and eavesdrop on Donna when she would be talking to Gordon.
