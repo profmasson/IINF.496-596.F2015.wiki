@@ -43,12 +43,13 @@ We should allow for contributors to be able to create there own sub-categories a
 ## Understand the extent and range of collaboration between our teams:
 Our community is more than just collaboration, thus, every member will act as a producer and player to a final product. The community will be the beta testers and users. Furthermore, respective teams will allocate efforts to help other groups having problems in order to support accomplishing goals in the project.
 
-I forgot the name of the example social media platform Professor Masson showed us in class. It was the one him and his fellow teachers used for seeing what everyone is doing. Can someone provide the name? 
+I forgot the name of the example social media platform Professor Masson showed us in class. It was the one him and his fellow teachers used for seeing what everyone is doing. Can someone provide the name?  
 
 A social Media account such as *insert here* can be used to keep the community updated. With this platform everyone will be able to receive notifications of what everyone is up to and by clicking on their profile they can see a more in depth description. This will allow for all the teams to stayed connected. Also if anyone wants to contact each other they can do so by clicking on the users profile and messaging them. Allowing everyone to know whats going on will help keep the equality. 
 
 ## Encourage diversity and opportunity in the community:
-The community is welcome to any type of opinion, viewpoints. open and transparent communication between all members. No persons will be at a disadvantage because of their background, ethnicity or way of life.[Rafael: awesome,it remember a lot one of the opensource principles :)]
+The community is welcome to any type of opinion, viewpoints. open and transparent communication between all members. No persons will be at a disadvantage because of their background, ethnicity or way of life.[Rafael: awesome,it remember a lot one of the opensource principles :)]. Also, the decision making group to have members from diverse groups to ensure equal opportunity is given to all. 
+ 
 The teams will also open opportunities to others with desire to learn a new technology or language, what makes the reallocation of efforts when needed much more easier because the teams members will gradually improve their multidisciplinary skills.
 
 We can add a section on our site for suggestions and updates. Anyone can add a new topic for which they wish to discuss. As other users see this new thread they can up vote or down vote the importance of it and give their own opinion. The end result will be if the majority of the community believes it is important and should be added, by the popularity of the thread the action to implement can be taken. 
