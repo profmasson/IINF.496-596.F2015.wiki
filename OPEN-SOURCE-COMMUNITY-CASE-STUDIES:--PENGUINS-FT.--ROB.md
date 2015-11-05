@@ -7,14 +7,14 @@ download: https://www.debian.org/distrib/netinst
 license: https://www.debian.org/social_contract.en.html
 
 ## How is the community divided into teams (what are those teams)?
+Debian is produced by almost a thousand active developers spread around the world who volunteer in their spare time. Few of the developers have actually met in person.
 
 ## How does the community communicate?
-
-use forums to communicate with each other 
+Communication is done primarily through e-mail (mailing lists at lists.debian.org) and IRC (#debian channel at irc.debian.org).they also use forums to communicate with each other 
 
 ## How do teams communicate collectively?
 
-through Events / Conferences
+Communication is done primarily through e-mail (mailing lists at lists.debian.org) and IRC (#debian channel at irc.debian.org).
 
 ## How are diverse contributors attracted to join / participate?
 
