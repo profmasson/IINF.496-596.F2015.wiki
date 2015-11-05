@@ -6,8 +6,10 @@ Where is the download and what license is the work distributed under?
 https://www.mozilla.org/en-US/firefox/new/
 
 How is the community divided into teams (what are those teams)?
+The Mozilla Foundation created a community group called Firefox Friends. This where the community can browse through their news feeds for topics that interests them, or submit their own content. This allows people to track their impact and share often for opportunities to be recognized and rewarded. For development, owners and contributors are separated into different modules for different projects.
 
 How does the community communicate?
+The community communicates by an IRC chat.
 
 How do teams communicate collectively?
 
