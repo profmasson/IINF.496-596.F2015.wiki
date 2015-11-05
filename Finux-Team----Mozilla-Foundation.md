@@ -5,6 +5,8 @@ the project is Firefox web browser. it is forked from Netscape Navigator program
 ### Where is the download and what license is the work distributed under?
 https://www.mozilla.org/en-US/firefox/new/
 
+Mozilla Public license
+
 ### How is the community divided into teams (what are those teams)?
 The Mozilla Foundation created a community group called Firefox Friends. This where the community can browse through their news feeds for topics that interests them, or submit their own content. This allows people to track their impact and share often for opportunities to be recognized and rewarded. For development, owners and contributors are separated into different modules for different projects.
 The break down of the Mozilla community is Mozillians->Core Contributors -> Active Contributor -> Casual Contributor -> Supporter -> User -> Alumni
