@@ -402,7 +402,6 @@ http://media.albany.edu:8080/ramgen/cellar/informatics/masson/halt_and_catch_fir
 ***Other readings will be added as the semester progresses.***
 
 **Classwork** 
-* Watch Halt and Catch Fire, Episode 109 (AMC, TWC)
 * Watch Halt and Catch Fire, Episode 110 (AMC, TWC)
 * Team based discussions & projects
 
