@@ -20,21 +20,31 @@ They're attracted to join by receiving any given rewards for their contributions
 
 ### What is the governance model for the community?
 
+
 ### Where, and how, are roles / opportunities for participation described?
+
 
 ### How do teams/groups collaborate?
 
+
 ### Is there a code of conduct?
+N/A
 
 ### Find an example of a good communications exchange, explain.
 
+
 ### Find an example of a poor communications exchange, explain.
 
+
 ### Where is historical information about the project maintained?
+https://wiki.mozilla.org/Releases
+This is where all the version history are located.
 
 ### Are there any “traditions”?
 
+
 ### How is the project promoted: re. technical updates; re. marketing updates?
+
 
 ### Are are participants motivated?
 
