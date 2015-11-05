@@ -27,6 +27,8 @@ Find an example of a good communications exchange, explain.
 
 Find an example of a poor communications exchange, explain.
 
+an example of poor communication exchange would be when we posted in the Debian forum and barely got any replies, and what we did get was not very helpful.
+
 Where is historical information about the project maintained?
 
 Are there any “traditions”?
