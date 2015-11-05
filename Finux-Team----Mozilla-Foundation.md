@@ -26,8 +26,7 @@ They're attracted to join by receiving any given rewards for their contributions
 ### What is the governance model for the community?
 - governed by a virtual management team made up of experts from various parts of the community. Some people with leadership roles are employed to work on Mozilla and others are not.
 
-- Module owners are responsible for leading the development of a module of code or a community activity.
-- Super-reviewers are a designated group of strong hackers who review code
+
 
 ### Where, and how, are roles / opportunities for participation described?
 
