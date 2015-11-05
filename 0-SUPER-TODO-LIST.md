@@ -71,7 +71,6 @@ Being that the code of conduct is a set of rules for the project and keeps the w
 
 @ahussain6, this needs to be incorporated into the rest of the document, not added as a separate section.
 
-@Abdullah: I will edit it now and remove it!!
 
 
 
