@@ -1,2 +1,2 @@
 Last show of the series.  
-Cameron opens her own company and has taken people from Cardiff Electric and Gordans wife Donna decides to join.  Cameron gives everyone the same opportunity making it a true open source company. They are going to be making open source software. Gordans is trying to see what direction they should now go in.  Joe has left and trying to find some person some university.
+Cameron opens her own company and has taken people from Cardiff Electric and Gordans wife Donna decides to join.  Cameron gives everyone the same opportunity making it a true open source company. They are going to be making open games. Gordans is trying to see what direction they should now go in.  Joe has left and trying to find some person some university.
