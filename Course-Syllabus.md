@@ -461,6 +461,6 @@ Develop a business plan and project community for "Mutiny."
 
 **Due by December 18, 2015 Class**
 
-**FINAL PROJECT** 
-**Develop a business plan and project community for "Mutiny."**
-***DUE DAY OF FINAL***
+**FINAL PROJECT**  
+**Develop a business plan and project community for "Mutiny."**  
+***DUE DAY OF FINAL***  
