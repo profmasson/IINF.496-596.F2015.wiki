@@ -463,4 +463,13 @@ Develop a business plan and project community for "Mutiny."
 
 **FINAL PROJECT**  
 **Develop a business plan and project community for "Mutiny."**  
+Throughout the course we have been documenting how the lessons learned related to Open Source Principles and Practices could have been applied to the fictional computer company, Cardiff Electric, in the AMC Series, "Halt & Catch Fire." The final project for this course will continue this exercise by asking you to design and propose an "open source community" in support of Cameron Howe's start-up "Mutiny."
+
+The assignment will be graded based on the quality of the proposed design. A high quality proposal will include:
+*  A strategic plan for the Mutiny open source community as prescribed by J. Bacon in the "Art of Community" Chapter 2.
+*  An inventory of tools which will support the Mutiny open source community and aligns with the strategic plan, as described by K. Fogel (Chapter 3.) and J. Bacon (Chapter 5)
+*  Techniques describing how the Mutiny open source community will engage with one another (individuals, groups, users, developers, public, etc.) using the tools prescribes to achieve the strategic goals.
+
+
+
 ***DUE DAY OF FINAL***  
