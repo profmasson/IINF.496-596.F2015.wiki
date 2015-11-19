@@ -440,30 +440,13 @@ http://media.albany.edu:8080/ramgen/cellar/informatics/masson/halt_and_catch_fir
 
 **Homework Due for December 3, 2015 Class**
 
-* **Read:** Wikipedia: Open Content  
-https://en.wikipedia.org/wiki/Open_content  
-* **Read:** Wikipedia: Open Educational Resources  
-https://en.wikipedia.org/wiki/Open_educational_resources  
-* **Read:** Wikipedia: Open Source Cola  
-https://en.wikipedia.org/wiki/Open-source_cola  
-* **Read:** Wikipedia: Open Source Beer  
-https://en.wikipedia.org/wiki/Open_Source_Beer_Project
-* **Read:** Wikipedia: Open Source Governance  
-https://en.wikipedia.org/wiki/Open-source_governance  
-* **Read:** Wikipedia: Open Source Hardware  
-https://en.wikipedia.org/wiki/Open-source_hardware  
-* **Read:** Wikipedia: Open Source Music  
-https://en.wikipedia.org/wiki/Open_music  
-* **Explore:** Drupal Community  
-https://www.drupal.org/documentation/develop
-* **Explore:** MoodleDev  
-https://docs.moodle.org/dev/Main_Page  
-* **Explore:** Mozilla Developer Network  
-https://developer.mozilla.org/en-US/  
-* **Explore:** ReditDev  
-https://www.reddit.com/r/redditdev  
-* **Explore:** Twitter Developers  
-https://dev.twitter.com/  
+* **Read:** The Open Organization: Igniting Passion and Performance  
+https://www.redhat.com/en/about/blog/excerpt-red-hat-ceo-jim-whitehursts-new-book-open-organization-igniting-passion-and-performance  
+Forward & Chapter 1. Why Opening Up Your Organization Matters  
+* **Read:** The Open Organization: A New Era of Leadership and Organizational Development  
+Philip A. Foster  
+https://www.ashgate.com/pdf/SamplePages/The-Open-Organization-CH2.pdf  
+Chapter 2. The Open Organization Defined 
 
 ***Other readings will be added as the semester progresses.***
 
@@ -478,17 +461,6 @@ Develop a business plan and project community for "Mutiny."
 
 **Due by December 18, 2015 Class**
 
-* **Read:** The Open Organization: Igniting Passion and Performance  
-https://www.redhat.com/en/about/blog/excerpt-red-hat-ceo-jim-whitehursts-new-book-open-organization-igniting-passion-and-performance  
-Forward & Chapter 1. Why Opening Up Your Organization Matters  
-* **Read:** The Open Organization: A New Era of Leadership and Organizational Development  
-Philip A. Foster  
-https://www.ashgate.com/pdf/SamplePages/The-Open-Organization-CH2.pdf  
-Chapter 2. The Open Organization Defined 
-
-***Other readings will be added as the semester progresses.***
-
-**Classwork** 
-* Continue work on course final / class term paper:  
-Develop a business plan and project community for "Mutiny."  
+**FINAL PROJECT** 
+**Develop a business plan and project community for "Mutiny."**
 ***DUE DAY OF FINAL***
