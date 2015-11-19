@@ -441,7 +441,7 @@ http://media.albany.edu:8080/ramgen/cellar/informatics/masson/halt_and_catch_fir
 **Homework Due for December 3, 2015 Class**
 
 * **Read:** The Open Organization: Igniting Passion and Performance  
-https://www.redhat.com/en/about/blog/excerpt-red-hat-ceo-jim-whitehursts-new-book-open-organization-igniting-passion-and-performance  
+http://www.slideshare.net/RedHatInc/theopenorg-forward-chapter-1?ref=https://www.redhat.com/en/about/blog/excerpt-red-hat-ceo-jim-whitehursts-new-book-open-organization-igniting-passion-and-performance  
 Forward & Chapter 1. Why Opening Up Your Organization Matters  
 * **Read:** The Open Organization: A New Era of Leadership and Organizational Development  
 Philip A. Foster  
