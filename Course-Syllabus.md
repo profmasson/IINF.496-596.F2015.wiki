@@ -485,4 +485,4 @@ Individual grades will be based on your individual involvement with the developm
 * Engagement of the community, as recognized by the level of activity generated from an original contribution.
 * Adherence to best practices in authoring, e.g. commenting on edits, "TLDR" in requests/comments, etc.
 
-***DUE DAY OF FINAL***  
+***DUE FINAL DAY OF EXAMINATIONS: December 18, 2015***  
