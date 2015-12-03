@@ -469,7 +469,20 @@ The assignment will be graded based on the quality of the proposed design. A hig
 *  A strategic plan for the Mutiny open source community as prescribed by J. Bacon in the "Art of Community" Chapter 2.
 *  An inventory of tools which will support the Mutiny open source community and aligns with the strategic plan, as described by K. Fogel (Chapter 3.) and J. Bacon (Chapter 5)
 *  Techniques describing how the Mutiny open source community will engage with one another (individuals, groups, users, developers, public, etc.) using the tools prescribes to achieve the strategic goals.
+* Job descriptions (i.e. roles and responsibilities), in line with open communities of practice, and how each position will use (e.g. their techniques and desired outcomes) for any tools prescribed.
+* Key performance indicators (KPI) for each job, tool and technique that will guide the success of "Mutiny."
 
+**Final Project Grading**
 
+*Project Grade:*
+Grades will be based on the total grade awarded for the group writing assignment. Once the final project is graded (based on the above), this will become the highest grade possible for any individual student. The higher the group project, the higher possible grade for individual students. For example, if the final project is awarded a 90%, no student can receive a higher grade than 90%.
+
+*Individual Grades for Final Project:*
+Individual grades will be based on your individual involvement with the development of the final project. The individual will be graded based on the final grade of the proposed design and the student's engagement and contributions. Engagement and contributions include:
+* Consistent participation in the review of the work, recognized through communications with classmates, submission of issues to others, requests for support from others, assignment of tasks to others, completion of tasks/requests from others. 
+* Actively contributing to the document, recognized by original work submitted and the quality of those submissions.
+* Modifications of the work, recognized by the level of activity undertaken in editing, extending, building upon, adding clarity around others' work. 
+* Engagement of the community, as recognized by the level of activity generated from an original contribution.
+* Adherence to best practices in authoring, e.g. commenting on edits, "TLDR" in requests/comments, etc.
 
 ***DUE DAY OF FINAL***  
