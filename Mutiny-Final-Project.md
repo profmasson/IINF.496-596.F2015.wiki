@@ -11,4 +11,4 @@ Encourage diversity and opportunity in the community:
 
 Produce a Code of Conduct:
 
-Christian: Hey guys, Lorenzo, Rob and I started a group me so that we could all communicate easier. If you could all please write your numbers down so that we could add you to the group. 
+>>>Christian: Hey guys, Lorenzo, Rob and I started a group me so that we could all communicate easier. If you could all please write your numbers down so that we could add you to the group. 
