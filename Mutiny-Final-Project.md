@@ -1,7 +1,7 @@
                                    Mutiny Community Business Plan 
 
 ## Mission Statement:
-
+  Develop online games that help people to connect and interact through multiplayer activities.
 
 ## Strategic Plan 
 
