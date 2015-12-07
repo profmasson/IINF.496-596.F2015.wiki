@@ -3,7 +3,7 @@
 ## Mission Statement:
 
 
-## Strategic Plan: 
+## Strategic Plan 
 
 1. Identify a Way to divide the community into team:
 
@@ -22,14 +22,14 @@
 8. Produce a Code of Conduct:
 
 
-## Tools Required 
+## Tools Required:
 
 
-## How the tools can be effectively utilized to achieve the community goal
+## How the tools can be effectively utilized to achieve the community goal:
 
-## Roles and Responsibilities 
+## Roles and Responsibilities: 
 
-## Key Performance Indicators (KPIs) 
+## Key Performance Indicators (KPIs): 
 
 
 
