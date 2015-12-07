@@ -22,7 +22,7 @@
 8. Produce a Code of Conduct:
 
 
-## Tools Required:
+## Required Tools:
 
 
 ## How the tools can be effectively utilized to achieve the community goal:
