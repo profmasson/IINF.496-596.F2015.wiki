@@ -1,15 +1,37 @@
-Mutiny Final Project Page
-Attract a diverse range of contributors to our community to get involved and contribute to our goals:
+                                   Mutiny Community Business Plan 
 
-Build an environment conducive to our wider goals:
+## Mission Statement:
 
-Define the scope of each team, and help team members understand that scope:
 
-Understand the extent and range of collaboration between our teams:
+## Strategic Plan: 
 
-Encourage diversity and opportunity in the community:
+1. Identify a Way to divide the community into team:
 
-Produce a Code of Conduct:
+2. Ensure that teams can communicate clearly and effectively:
+ 
+3. Attract a diverse range of contributors to our community to get involved and contribute to our goals:
+
+4. Build an environment conducive to our wider goals:
+
+5. Define the scope of each team, and help team members understand that scope:
+
+6. Understand the extent and range of collaboration between our teams:
+
+7. Encourage diversity and opportunity in the community:
+
+8. Produce a Code of Conduct:
+
+
+## Tools Required 
+
+
+## How the tools can be effectively utilized to achieve the community goal
+
+## Roles and Responsibilities 
+
+## Key Performance Indicators (KPIs) 
+
+
 
 >Christian: Hey guys, Lorenzo, Rob and I started a group me so that we could all communicate easier. If you could all please write your numbers down, so that we could add you to the group. 
 
