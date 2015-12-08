@@ -9,7 +9,7 @@
 
   The community will have three main teams: users, programmers, and graphic designers. User team would participate in activities such as documentation, providing feedback about the game programs. Programmers team would participate in fixing bugs. graphic designer team would participate in developing the interface design of the game programs.
 
-2. Ensure that teams can communicate clearly and effectively:
+## 2. Ensure that teams can communicate clearly and effectively:
 
 # Skype 
 
@@ -23,9 +23,9 @@ This will be one of the communication tools our teams will be using.
 
 # Wiki Forum 
 
-**Website** Wiki Forum will be offered on our website for the community's use. It will allow anyone to create a new thread and interact with each other. This will be very important at the start of our community to allow teams to form on their own. Individuals can start up a topic and communicate with other members who find the topic interesting. As different Wiki threads begin to develop, people will start to divide into teams based on the topics they are interested in and want to work on. We want to make sure we can scratch everyones individual itch and allow for anyone to give input on a topic they like. 
+**Website:** Wiki Forum will be offered on our website for the community's use. It will allow anyone to create a new thread and interact with each other. This will be very important at the start of our community to allow teams to form on their own. Individuals can start up a topic and communicate with other members who find the topic interesting. As different Wiki threads begin to develop, people will start to divide into teams based on the topics they are interested in and want to work on. We want to make sure we can scratch everyones individual itch and allow for anyone to give input on a topic they like. 
 
-**Teams** Once our community develops teams we will create another section where teams can have their own Wiki forum setup. This will allow teams to have their own organized Wiki page without being mixed into the general websites Wiki forum. 
+**Teams:** Once our community develops teams we will create another section where teams can have their own Wiki forum setup. This will allow teams to have their own organized Wiki page without being mixed into the general websites Wiki forum. 
 
 
 
