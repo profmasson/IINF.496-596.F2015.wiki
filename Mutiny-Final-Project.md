@@ -10,7 +10,25 @@
   The community will have three main teams: users, programmers, and graphic designers. User team would participate in activities such as documentation, providing feedback about the game programs. Programmers team would participate in fixing bugs. graphic designer team would participate in developing the interface design of the game programs.
 
 2. Ensure that teams can communicate clearly and effectively:
- 
+
+# Skype 
+
+This will be one of the communication tools our teams will be using. 
+
+**Individuals:** Skype will allow everyone in the Mutiny community to add each other as a friend. They will then be able to see the status of everyone in the community, such as available, away, busy, offline. Individuals can use this feature to message each other privately to contact anyone in Mutiny. This will be a great tool allowing everyone to keep in touch when needed. 
+
+**Teams:** Skype will allow for every single team to create their own group chats. They can communicate within their teams in this chat, asking questions, providing updates, working together to complete tasks. 
+
+**Mobile:** Skype is a cross platform application. It can be used on all mobile devices and operating systems. This is very important making sure everyone in the community can use this tool on any device they might own. Having Skype on our mobile devices will allow for the community to keep in contact on the go. If something important comes and an individual is away from their computer, they will be able to communicate using their mobile device. 
+
+# Wiki Forum 
+
+**Website** Wiki Forum will be offered on our website for the community's use. It will allow anyone to create a new thread and interact with each other. This will be very important at the start of our community to allow teams to form on their own. Individuals can start up a topic and communicate with other members who find the topic interesting. As different Wiki threads begin to develop, people will start to divide into teams based on the topics they are interested in and want to work on. We want to make sure we can scratch everyones individual itch and allow for anyone to give input on a topic they like. 
+
+**Teams** Once our community develops teams we will create another section where teams can have their own Wiki forum setup. This will allow teams to have their own organized Wiki page without being mixed into the general websites Wiki forum. 
+
+
+
 3. Attract a diverse range of contributors to our community to get involved and contribute to our goals:
 
 4. Build an environment conducive to our wider goals:
