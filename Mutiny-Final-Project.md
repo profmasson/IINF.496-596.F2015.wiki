@@ -33,7 +33,9 @@
 
 ## Key Performance Indicators (KPIs): 
 
-
+ 1- The number of users: this will measure the popularity of the community.
+ 2- The number of revision per year: this will measure the speed of the program development activities. 
+ 3- Time spent to reply to users: this will measure the communication efficiency.      
 
 >Christian: Hey guys, Lorenzo, Rob and I started a group me so that we could all communicate easier. If you could all please write your numbers down, so that we could add you to the group. 
 
