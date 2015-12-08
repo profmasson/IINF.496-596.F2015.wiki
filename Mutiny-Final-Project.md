@@ -7,6 +7,8 @@
 
 1. Identify a Way to divide the community into team:
 
+  The community will have three main teams: users, programmers, and graphic designers. User team would participate in activities such as documentation, providing feedback about the game programs. Programmers team would participate in fixing bugs. graphic designer team would participate in developing the interface design of the game programs.
+
 2. Ensure that teams can communicate clearly and effectively:
  
 3. Attract a diverse range of contributors to our community to get involved and contribute to our goals:
