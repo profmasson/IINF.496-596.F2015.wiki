@@ -42,10 +42,12 @@ This will be one of the communication tools our teams will be using.
 8. Produce a Code of Conduct:
 
 
-## Required Tools:
+## Required Tools: COMBINE ## How the tools can be effectively utilized to achieve the community goal:
+
+I think for this section we should make a list of all the tools we will be using and a brief summary for their functions. A more in-depth explanation should be added into the sections where the tools will be used. If they don't apply to a specify section then we can have an in-depth write under here. We can combine required tools with how the tools will be effectively used so that we don't have to repeat information. 
 
 
-## How the tools can be effectively utilized to achieve the community goal:
+
 
 ## Roles and Responsibilities: 
 
