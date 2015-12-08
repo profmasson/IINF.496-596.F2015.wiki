@@ -39,7 +39,7 @@ This will be one of the communication tools our teams will be using.
 
 7. Encourage diversity and opportunity in the community:
 
-8. Produce a Code of Conduct:
+## # 8. Produce a Code of Conduct:
 
 Started doing some research on different code of conducts. One I found interesting is Red Hats, it meets a lot of the aspects we are looking for. We should take a vote on which code of conduct to use.
 Red Hat Code of Conduct: http://files.shareholder.com/downloads/RHAT/0x0x253951/e50f47b3-79aa-43b7-8f49-a60231f11ebc/conduct.pdf 
