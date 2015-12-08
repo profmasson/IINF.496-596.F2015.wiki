@@ -23,7 +23,7 @@ This will be one of the communication tools our teams will be using.
 
 # Wiki Forum 
 
-**Website:** Wiki Forum will be offered on our website for the community's use. It will allow anyone to create a new thread and interact with each other. This will be very important at the start of our community to allow teams to form on their own. Individuals can start up a topic and communicate with other members who find the topic interesting. As different Wiki threads begin to develop, people will start to divide into teams based on the topics they are interested in and want to work on. We want to make sure we can scratch everyones individual itch and allow for anyone to give input on a topic they like. 
+**Website:** Wiki Forum will be offered on our website for the community's use. It will allow anyone to create a new thread and interact with each other. This will be very important at the start of our community to allow teams to form on their own. Individuals can start up a topic and communicate with other members who find the topic interesting. As different Wiki threads begin to develop, people will start to divide into teams based on the topics they are interested in and want to work on. We want to make sure we can scratch everyones individual itch and allow for anyone to give input on a topic they like.
 
 **Teams:** Once our community develops teams we will create another section where teams can have their own Wiki forum setup. This will allow teams to have their own organized Wiki page without being mixed into the general websites Wiki forum. 
 
@@ -41,10 +41,13 @@ This will be one of the communication tools our teams will be using.
 
 8. Produce a Code of Conduct:
 
+Started doing some research on different code of conducts. One I found interesting is Red Hats, it meets a lot of the aspects we are looking for. We should take a vote on which code of conduct to use.
+Red Hat Code of Conduct: http://files.shareholder.com/downloads/RHAT/0x0x253951/e50f47b3-79aa-43b7-8f49-a60231f11ebc/conduct.pdf 
+
 
 ## Required Tools: COMBINE ## How the tools can be effectively utilized to achieve the community goal:
 
-I think for this section we should make a list of all the tools we will be using and a brief summary for their functions. A more in-depth explanation should be added into the sections where the tools will be used. If they don't apply to a specify section then we can have an in-depth write under here. We can combine required tools with how the tools will be effectively used so that we don't have to repeat information. 
+I think for this section we should make a list of all the tools we will be using and a brief summary for their functions. A more in-depth explanation should be added into the sections where the tools will be used. If they don't apply to a specify section then we can have an in-depth write under here. We can combine required tools with how the tools will be effectively used so that we don't have to repeat information. -Rob
 
 
 
@@ -57,6 +60,6 @@ I think for this section we should make a list of all the tools we will be using
  2- The number of revision per year: this will measure the speed of the program development activities. 
  3- Time spent to reply to users: this will measure the communication efficiency.      
 
->Christian: Hey guys, Lorenzo, Rob and I started a group me so that we could all communicate easier. If you could all please write your numbers down, so that we could add you to the group. 
 
->This is Lauren I have been looking and finding that must of the code of  conducts are the same but because of the Creative Commons Attribution-Share Alike 3.0 license you are able to reuse for your projects and modify as we wish  and let others use our modifications  and must give credit to the project we got them from.
+
+>This is Lauren I have been looking and finding that must of the code of  conducts are the same but because of the Creative Commons Attribution-Share Alike 3.0 license you are able to reuse for your projects and modify as we wish  and let others use our modifications and must give credit to the project we got them from.
