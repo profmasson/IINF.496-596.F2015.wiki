@@ -30,15 +30,15 @@ This will be one of the communication tools our teams will be using.
 # IRC
 Our website will also have IRC channel to allow teams to communicate in real-time about the project. In the beginning, we will have one IRC channel. Then when the community member is growing, we could include different channels for each team category.  
 
-3. Attract a diverse range of contributors to our community to get involved and contribute to our goals:
+##3. Attract a diverse range of contributors to our community to get involved and contribute to our goals:
 
-4. Build an environment conducive to our wider goals:
+##4. Build an environment conducive to our wider goals:
 
-5. Define the scope of each team, and help team members understand that scope:
+##5. Define the scope of each team, and help team members understand that scope:
 
-6. Understand the extent and range of collaboration between our teams:
+##6. Understand the extent and range of collaboration between our teams:
 
-7. Encourage diversity and opportunity in the community:
+##7. Encourage diversity and opportunity in the community:
 
 ## # 8. Produce a Code of Conduct:
 
