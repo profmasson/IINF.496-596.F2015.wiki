@@ -53,7 +53,8 @@ Our website will also have IRC channel to allow teams to communicate in real-tim
 Started doing some research on different code of conducts. One I found interesting is Red Hats, it meets a lot of the aspects we are looking for. We should take a vote on which code of conduct to use.
 Red Hat Code of Conduct: http://files.shareholder.com/downloads/RHAT/0x0x253951/e50f47b3-79aa-43b7-8f49-a60231f11ebc/conduct.pdf 
 
-// it looks nice. but we need to make sure that the selected codes are aligned to our project.   
+// it looks nice. but we need to make sure that the selected codes are aligned to our project.
+// I have found code of conduct from Ubuntu which I think will be good for us to use and compare it to the OSI's the address is http://www.ubuntu.com/about/about-ubuntu/conduct   
 
 ## Required Tools: COMBINE ## How the tools can be effectively utilized to achieve the community goal:
 
