@@ -28,7 +28,7 @@ This will be one of the communication tools our teams will be using.
 **Teams:** Once our community develops teams we will create another section where teams can have their own Wiki forum setup. This will allow teams to have their own organized Wiki page without being mixed into the general websites Wiki forum. 
 
 # IRC
-Our website will also have IRC channel to allow teams to communicate about projects in real-time. In the beginning, we will have one IRC channel. Then when the community member is growing, we could include different channels for each team category.  
+Our website will also have IRC channel to allow teams to communicate in real-time about the project. In the beginning, we will have one IRC channel. Then when the community member is growing, we could include different channels for each team category.  
 
 3. Attract a diverse range of contributors to our community to get involved and contribute to our goals:
 
