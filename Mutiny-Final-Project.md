@@ -46,7 +46,9 @@ We will also Use the power of social media to produce the community events, cont
 
 
 ##4. Build an environment conducive to our wider goals:
+     Since our goal is to develop games, our environment should be built on the base of fun, entertainment, and trust. The community environment will be a place to entertain and connect with other people. It will advocate equity and diversity of members, all participate will be welcome, and any idea will be respected.   
 
+ 
 ##5. Define the scope of each team, and help team members understand that scope:
 
 ##6. Understand the extent and range of collaboration between our teams:
