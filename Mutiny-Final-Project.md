@@ -31,6 +31,9 @@ This will be one of the communication tools our teams will be using.
 Our website will also have IRC channel to allow teams to communicate in real-time about the project. In the beginning, we will have one IRC channel. Then when the community member is growing, we could include different channels for each team category.  
 
 ##3. Attract a diverse range of contributors to our community to get involved and contribute to our goals:
+    * We could attract members by offering incentive. For example, we could offer a free internet subscription for one  month for anyone join the community. or arrange a game contest and provide rewards for the winners. 
+    * Using social media to produce the community events, contest news. etc.
+
 
 ##4. Build an environment conducive to our wider goals:
 
