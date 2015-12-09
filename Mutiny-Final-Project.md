@@ -1,16 +1,18 @@
                                    ###Mutiny Community Business Plan 
 
 ## Mission Statement:
-  Develop online games that help people to connect and interact through multiplayer activities.
+  Develop a online gaming system that allows you to connect,interact and communicate while engaging in multiplayer activities.
 
 ## Strategic Plan 
 
 ##1. Identify a Way to divide the community into team:
 
-  The community will have three main teams: users, programmers, and graphic designers. User team would participate in activities such as documentation, providing feedback about the game programs. Programmers team would participate in fixing bugs. graphic designer team would participate in developing the interface design of the game programs.
+  The community will have three main teams: users, programmers, and graphic designers. User team would participate in activities such as documentation, providing feedback about the game programs. Programmers team would participate in fixing bugs. graphic designer team would participate in developing the interface design of the game programs.This process shall be done by slightly guiding the community in to areas that is interesting to them as individuals,by providing descriptive information, steps and links of the roles undertaken by each team. In places such as our wiki, website and mailing list, allowing them to decision which team or however many teams the would like to be a partition.
 
 ## 2. Ensure that teams can communicate clearly and effectively:
 
+Communication is said to be a vital point in any undertaking, thus in our community, we will strive to ensure there is never a lack of means to communicate. Each team though seem separate will have the ability to communicate and collaborate with each other via individual users profile, mailing list that will allow you to reach the entire community or a individual, optional live chat through Skype, wiki forums, our IRC channel and last our monthly optional peer to peer interactions.
+   
 # User Profile
 
 On our site every member of the community will be asked to create an account. With this account users can interact with each other by having full access to the website. In the my profile page users will be able to list all forums of contact information and personal information they would like to share. Being able to list your email, cell phone number, Skype user name, and any other forums of communication contact will allow for great collaboration. Users can view each others profiles like Facebook, from here they can chose which forum of contact they would like to use. The account holders will have privacy settings so that if they don't want to share their cell phone number they don't have to. They can just list their email or any forum of contact information. Users will also have a user name that will be made when signing up for the website. This user name will show up anywhere on the site that the user participates in. Such as posting in the websites wiki forums individuals user names will be shown. This user name will have a hyper link that will prompt you to the persons my profile page. Making it efficient and effective to contact someone. 
@@ -22,22 +24,25 @@ This will be one of the communication tools our teams will be using.
 
 **Individuals:** Skype will allow everyone in the Mutiny community to add each other as a friend. They will then be able to see the status of everyone in the community, such as available, away, busy, offline. Individuals can use this feature to message each other privately to contact anyone in Mutiny. This will be a great tool allowing everyone to keep in touch when needed. 
 
-**Teams:** Skype will allow for every single team to create their own group chats. They can communicate within their teams in this chat, asking questions, providing updates, working together to complete tasks. 
+**Group:** Skype will allow for every single team to create their own group chats. They can communicate within their teams in this chat, asking questions, providing updates, working together to complete tasks. 
 
 **Mobile:** Skype is a cross platform application. It can be used on all mobile devices and operating systems. This is very important making sure everyone in the community can use this tool on any device they might own. Having Skype on our mobile devices will allow for the community to keep in contact on the go. If something important comes and an individual is away from their computer, they will be able to communicate using their mobile device. 
 
 # Wiki Forum 
 
-**Website:** Wiki Forum will be offered on our website for the community's use. It will allow anyone to create a new thread and interact with each other. This will be very important at the start of our community to allow teams to form on their own. Individuals can start up a topic and communicate with other members who find the topic interesting. As different Wiki threads begin to develop, people will start to divide into teams based on the topics they are interested in and want to work on. We want to make sure we can scratch everyones individual itch and allow for anyone to give input on a topic they like.
+**Website:** Wiki Forum will be offered on our website for the community's use. It will allow anyone to create a new thread and interact with each other. This will be very important at the start of our community to allow teams to form on their own. Individuals can start up a topic and communicate with other members who find the topic interesting. As different Wiki threads begin to develop, people will start to divide into teams based on the topics they are interested in and want to work on. We want to make sure we can scratch everyone's individual itch and allow for anyone to give input on a topic they like.
 
-**Teams:** Once our community develops teams we will create another section where teams can have their own Wiki forum setup. This will allow teams to have their own organized Wiki page without being mixed into the general websites Wiki forum. 
+**Teams:** Once our community develops teams we will create another section where the can have their own Wiki forum setup. This will allow them to have their own organized Wiki page without being mixed into the general websites Wiki forum. 
 
 # IRC
-Our website will also have IRC channel to allow teams to communicate in real-time about the project. In the beginning, we will have one IRC channel. Then when the community member is growing, we could include different channels for each team category.  
+Our website will also have IRC channel to allow teams to communicate in real-time about the project. In the beginning, we will have one IRC channel. Then as the community members continue to grow, we shall include different channels for each team category.  
 
-##3. Attract a diverse range of contributors to our community to get involved and contribute to our goals:
-    * We could attract members by offering incentive. For example, we could offer a free internet subscription for one  month for anyone join the community. or arrange a game contest and provide rewards for the winners. 
-    * Using social media to produce the community events, contest news. etc.
+# Monthly Peer to Peer interactions
+A final means of communication to foster innovation and collaboration within our community, a optional monthly interactive active held by the community for the community.Each meeting will allow members to come face to face with there peers of different teams and discuss current issues, future paths and participate in festive team building activities. 
+
+##3. Attract a diverse range of contributors to our community to get involved and contribute to our goals: 
+we will offer low subscription cost for the first month for anyone join the community and extend that offer for each individual that gets a friend to join. our second method will be brand promotion done by arranging and hosting a in person  gaming contest featuring our best games and gamer's, and offer a reward to the winner. 
+We will also Use the power of social media to produce the community events, contest news. etc. We shall offer and allow each member to automatically post and share there gaming results to whatever social media platform the might have thus increasing public knowledge of our community.
 
 
 ##4. Build an environment conducive to our wider goals:
