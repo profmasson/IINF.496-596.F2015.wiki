@@ -1,11 +1,11 @@
-                                   Mutiny Community Business Plan 
+                                   ###Mutiny Community Business Plan 
 
 ## Mission Statement:
   Develop online games that help people to connect and interact through multiplayer activities.
 
 ## Strategic Plan 
 
-1. Identify a Way to divide the community into team:
+##1. Identify a Way to divide the community into team:
 
   The community will have three main teams: users, programmers, and graphic designers. User team would participate in activities such as documentation, providing feedback about the game programs. Programmers team would participate in fixing bugs. graphic designer team would participate in developing the interface design of the game programs.
 
@@ -27,7 +27,8 @@ This will be one of the communication tools our teams will be using.
 
 **Teams:** Once our community develops teams we will create another section where teams can have their own Wiki forum setup. This will allow teams to have their own organized Wiki page without being mixed into the general websites Wiki forum. 
 
-
+# IRC
+Our website will also have IRC channel to allow teams to communicate about projects in real-time. In the beginning, we will have one IRC channel. Then when the community member is growing, we could include different channels for each team category.  
 
 3. Attract a diverse range of contributors to our community to get involved and contribute to our goals:
 
@@ -44,6 +45,7 @@ This will be one of the communication tools our teams will be using.
 Started doing some research on different code of conducts. One I found interesting is Red Hats, it meets a lot of the aspects we are looking for. We should take a vote on which code of conduct to use.
 Red Hat Code of Conduct: http://files.shareholder.com/downloads/RHAT/0x0x253951/e50f47b3-79aa-43b7-8f49-a60231f11ebc/conduct.pdf 
 
+// it looks nice. but we need to make sure that the selected codes are aligned to our project.   
 
 ## Required Tools: COMBINE ## How the tools can be effectively utilized to achieve the community goal:
 
