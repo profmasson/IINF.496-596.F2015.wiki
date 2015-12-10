@@ -72,8 +72,8 @@ Red Hat Code of Conduct: http://files.shareholder.com/downloads/RHAT/0x0x253951/
 
 I think for this section we should make a list of all the tools we will be using and a brief summary for their functions. A more in-depth explanation should be added into the sections where the tools will be used. If they don't apply to a specify section then we can have an in-depth write under here. We can combine required tools with how the tools will be effectively used so that we don't have to repeat information. -Rob
 
- 1-  Version Control: this tool will be used to track and manage the changes that occur in the code.
- 2- Issue tracker: this tool to be used for submitting issues such as bugs, new features, user's feedback.
+ 1-  Version Control: this tool will be used to track and manage the changes in the source code, wiki pages, and documentation.
+ 2- Issue tracker: this tool to be used for submitting issues such as bugs, new features, user's feedback, and change request.
  3- Wiki: as explained in the strategic plan 2
  4- IRC: as explained in the strategic plan 2
       
