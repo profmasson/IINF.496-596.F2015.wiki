@@ -1,7 +1,7 @@
                                    ###Mutiny Community Business Plan 
 
 ## Mission Statement:
-  Develop a online gaming system that allows you to connect,interact and communicate while engaging in multiplayer activities.
+  Develop an online gaming system that allows you to connect, interact, and communicate while engaging in multiplayer activities.
 
 ## Strategic Plan 
 
@@ -50,11 +50,11 @@ Since our goal is to develop games, our environment should be built on the base 
 
  
 ##5. Define the scope of each team, and help team members understand that scope:
- User team: use the developed game with other, provide feedback about the game, and the ability to involve in activities such as documentation, translation, and others that not related to programming.
+ User team: use the developed game with other, provide feedback about the game, and have the ability to involve in activities such as documentation, translation, and others that are not related to programming.
 
-Developer team: incorporate user feedback to further improve the game software. developer will engage in activities such as bug fix, and any others that related to code development.
+Developer team: incorporate user feedback to further improve the game software. developers will engage in activities such as bug fix, and any others that are related to code development.
 
-Graphic designers: collaborate in activities related to game interfaces; design and improve user interfaces of the game software.   
+Graphic designers team: collaborate in activities related to game interfaces; design and improve user interfaces of the game software based on feedback from users. Their main goal should be to make it easy for first-time users to find information, sign up, and get engaged in by keeping it simple and clean.
  
 ##6. Understand the extent and range of collaboration between our teams:
 
