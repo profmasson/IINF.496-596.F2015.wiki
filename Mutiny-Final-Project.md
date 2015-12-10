@@ -7,7 +7,7 @@
 
 ##1. Identify a Way to divide the community into team:
 
-  The community will have three main teams: users, programmers, and graphic designers. User team would participate in activities such as documentation, providing feedback about the game programs. Programmers team would participate in fixing bugs. graphic designer team would participate in developing the interface design of the game programs. This process shall be done by slightly guiding the community into areas that is interesting to them as individuals by providing descriptive information, steps, and links of the roles undertaken by each team. In places such as our wiki, website and mailing list, allowing them to decision which team or however many teams the would like to be a partition.
+  The community will have three main teams: users, programmers, and graphic designers. User team would participate in activities such as documentation, providing feedback about the game programs. Programmers team would participate in fixing bugs. Graphic designer team would participate in developing the interface design of the game programs. This process shall be done by slightly guiding the community into areas that is interesting to them as individuals by providing descriptive information, steps, and links of the roles undertaken by each team. In places such as our wiki, website and mailing list, allowing them to decision which team or however many teams the would like to be a partition.
 
 ## 2. Ensure that teams can communicate clearly and effectively:
 
@@ -26,13 +26,13 @@ This will be one of the communication tools our teams will be using.
 
 **Group:** Skype will allow for every single team to create their own group chats. They can communicate within their teams in this chat, asking questions, providing updates, working together to complete tasks. 
 
-**Mobile:** Skype is a cross platform application. It can be used on all mobile devices and operating systems. This is very important making sure everyone in the community can use this tool on any device they might own. Having Skype on our mobile devices will allow for the community to keep in contact on the go. If something important comes and an individual is away from their computer, they will be able to communicate using their mobile device. 
+**Mobile:** Skype is a cross platform application. It can be used on all mobile devices and operating systems. This is very important for making sure that everyone in the community can use this tool on any device they might own. Having Skype on our mobile devices will allow for the community to keep in contact on the go. If something important comes and an individual user is away from his/her computer, it will be able to communicate using a mobile device. 
 
 # Wiki Forum 
 
-**Website:** Wiki Forum will be offered on our website for the community's use. It will allow anyone to create a new thread and interact with each other. This will be very important at the start of our community to allow teams to form on their own. Individuals can start up a topic and communicate with other members who find the topic interesting. As different Wiki threads begin to develop, people will start to divide into teams based on the topics they are interested in and want to work on. We want to make sure we can scratch everyone's individual itch and allow for anyone to give input on a topic they like.
+**Website:** Wiki Forum will be offered on our website for the community's use. It will allow anyone to create a new thread and interact with each other. This will be very important at the start of our community to allow teams to form on their own. Individuals can start up a topic and communicate with other members who find the topic interesting. As different Wiki threads begin to develop, people will start to divide into teams based on the topics they are interested in and want to work on. We want to make sure that we can scratch everyone's individual itch and allow for anyone to give input on a topic they like.
 
-**Teams:** Once our community develops teams we will create another section where the can have their own Wiki forum setup. This will allow them to have their own organized Wiki page without being mixed into the general websites Wiki forum. 
+**Teams:** Once our community develops teams, we will create another section where they can have their own Wiki forum setup. This will allow them to have their own organized Wiki page without being mixed into the general websites' Wiki forum. 
 
 # IRC
 Our website will also have IRC channel to allow teams to communicate in real-time about the project. In the beginning, we will have one IRC channel. Then as the community members continue to grow, we shall include different channels for each team category.  
