@@ -7,7 +7,7 @@
 
 ##1. Identify a Way to divide the community into team:
 
-  The community will have three main teams: users, programmers, and graphic designers. User team would participate in activities such as documentation, providing feedback about the game programs. Programmers team would participate in fixing bugs. Graphic designer team would participate in developing the interface design of the game programs. This process shall be done by slightly guiding the community into areas that is interesting to them as individuals by providing descriptive information, steps, and links of the roles undertaken by each team. In places such as our wiki, website and mailing list, allowing them to decision which team or however many teams the would like to be a partition.
+  The community will have three main teams: users, programmers, and graphic designers. User team would participate in activities such as documentation, providing feedback about the game programs. Programmers team would participate in fixing bugs. Graphic designer team would participate in developing the interface design of the game programs. This process shall be done by slightly guiding the community into areas that is interesting to them as individuals by providing descriptive information, steps, and links of the roles undertaken by each team. In places such as our wiki, website and mailing list, allowing them to decision which team or however many teams the would like to be a partition. <--Hagyoung: Sorry, I don't understand the last sentence.--
 
 ## 2. Ensure that teams can communicate clearly and effectively:
 
@@ -38,7 +38,7 @@ This will be one of the communication tools our teams will be using.
 Our website will also have IRC channel to allow teams to communicate in real-time about the project. In the beginning, we will have one IRC channel. Then as the community members continue to grow, we shall include different channels for each team category.  
 
 # Monthly Peer to Peer interactions
-A final means of communication to foster innovation and collaboration within our community, an optional monthly interactive activity will be held by the community. Each meeting will allow members to come face to face with their peers of different teams and discuss current issues, future paths and participate in festive team building activities. 
+As a final means of communication to foster innovation and collaboration within our community, optional monthly interactive activities will be held by the community. Each meeting will allow members to come face to face with their peers from different teams, and discuss current issues, future paths and participate in festive team-building activities. 
 
 ##3. Attract a diverse range of contributors to our community to get involved and contribute to our goals: 
 We will offer low subscription cost for the first month for anyone who joins the community and extend that offer for each individual that gets a friend to join. The second method will be brand promotion done by arranging and hosting a in person  gaming contest featuring our best games and gamer's, and we will offer a reward to the winner. 
