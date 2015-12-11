@@ -10,7 +10,9 @@ Strategic Plan
 ***
 
 ## 1. Identify a Way to divide the community into team:
-The community will have three main teams: users, programmers, and graphic designers. User team would participate in activities such as documentation, providing feedback about the game programs. Programmers team would participate in fixing bugs. Graphic designer team would participate in developing the interface design of the game programs. This process shall be done by slightly guiding the community into areas that is interesting to them as individuals by providing descriptive information, steps, and links of the roles undertaken by each team. Our wiki, website and mailing list allows them to decide which team (or however many teams) they would like to participate in.
+The community will have three main teams: users, developer, and graphic designers. User team would participate in activities such as documentation, providing feedback about the game programs. Developer team would participate in developing the game programs and fixing bugs. Graphic designer team would participate in developing the interface design of the game programs. there would be additional two teams (Administrative, Q/A) which overlap with the main three teams. Administrative team will include the co-founder of the community who could involve in one of the main three teams. This  team would participate in project management. The QA team members would be nominated by Administrative team to test any change before  committed. QA team members would be experts from the developer and graphic team. 
+This process shall be done by slightly guiding the community into areas that is interesting to them as individuals by providing descriptive information, steps, and links of the roles undertaken by each team. Our wiki, website and mailing list allows them to decide which team (or however many teams) they would like to participate in.
+
 
 ***
 
