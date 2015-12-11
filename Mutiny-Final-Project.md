@@ -18,20 +18,24 @@ This process shall be done by slightly guiding the community into areas that is 
 
 ## 2. Ensure that teams can communicate clearly and effectively:
 Communication is said to be a vital point in any undertaking, thus in our community, we will strive to ensure that there is never a lack of means to communicate. Each team though seems separate will have the ability to communicate and collaborate with each other via individual users' profiles, mailing list that will allow them to reach the entire community or an individual, optional live chat through Skype, wiki forums, our IRC channel, and lastly our monthly optional peer to peer interactions.
-User Profile
+#User Profile
 On our site, every member of the community will be asked to create an account. With this account, users can interact with each other by having full access to the website. In the 'My profile' page, users will be able to list all forms of contact information and personal information they would like to share. Listing their email, cell phone numbers, Skype usernames, and any other forms of communication contact will allow for better collaboration. Users can view each other's profiles like Facebook, from here they can choose which form of contact they would like to use. The account holders will have privacy settings to allow them to share or protect some form of their contact information. Users will also have a username that will be made when signing up for the website. This username will show up anywhere on the site that the user participates in, such as posting in the wiki forums. This username will have a hyperlink that will prompt you to the person's my profile page making it efficient and effective to contact someone.
-*Skype*
+##Mailing list
+
+#Skype
 This will be one of the communication tools our teams will be using.
-*Individuals*: Skype will allow everyone in the Mutiny community to add each other as a friend. They will then be able to see the status of everyone in the community, such as available, away, busy or offline. Individuals can use this feature to message each other privately to contact anyone in Mutiny. This will be a great tool allowing everyone to keep in touch when needed.
-*Group*: Skype will allow for every single team to create their own group chats. They can communicate within their teams in this chat, asking questions, providing updates, working together to complete tasks.
-*Mobile*: Skype is a cross platform application. It can be used on all mobile devices and operating systems. This is very important for making sure that everyone in the community can use this tool on any device they might own. Having Skype on our mobile devices will allow for the community to keep in contact on the go. If something important comes and an individual user is away from his/her computer, it will be able to communicate using a mobile device.
-Wiki Forum
-*Website*: Wiki Forum will be offered on our website for the community's use. It will allow anyone to create a new thread and interact with each other. This will be very important at the start of our community to allow teams to form on their own. Individuals can start up a topic and communicate with other members who find the topic interesting. As different Wiki threads begin to develop, people will start to divide into teams based on the topics they are interested in and want to work on. We want to make sure that we can scratch everyone's individual itch and allow for anyone to give input on a topic they like.
-*Teams*: Once our community develops teams, we will create another section where they can have their own Wiki forum setup. This will allow them to have their own organized Wiki page without being mixed into the general websites' Wiki forum.
-*IRC*
+Individuals: Skype will allow everyone in the Mutiny community to add each other as a friend. They will then be able to see the status of everyone in the community, such as available, away, busy or offline. Individuals can use this feature to message each other privately to contact anyone in Mutiny. This will be a great tool allowing everyone to keep in touch when needed.
+Group: Skype will allow for every single team to create their own group chats. They can communicate within their teams in this chat, asking questions, providing updates, working together to complete tasks.
+Mobile: Skype is a cross platform application. It can be used on all mobile devices and operating systems. This is very important for making sure that everyone in the community can use this tool on any device they might own. Having Skype on our mobile devices will allow for the community to keep in contact on the go. If something important comes and an individual user is away from his/her computer, it will be able to communicate using a mobile device.
+#Wiki Forum
+Website: Wiki Forum will be offered on our website for the community's use. It will allow anyone to create a new thread and interact with each other. This will be very important at the start of our community to allow teams to form on their own. Individuals can start up a topic and communicate with other members who find the topic interesting. As different Wiki threads begin to develop, people will start to divide into teams based on the topics they are interested in and want to work on. We want to make sure that we can scratch everyone's individual itch and allow for anyone to give input on a topic they like.
+Teams: Once our community develops teams, we will create another section where they can have their own Wiki forum setup. This will allow them to have their own organized Wiki page without being mixed into the general websites' Wiki forum.
+#IRC
 Our website will also have IRC channel to allow teams to communicate in real-time about the project. In the beginning, we will have one IRC channel. Then as the community members continue to grow, we shall include different channels for each team category.
-Monthly Peer to Peer interactions
+#Monthly Peer to Peer interactions
 As a final means of communication to foster innovation and collaboration within our community, optional monthly interactive activities will be held by the community. We will invite people to subscribe to our mailing list so it is the user’s choice to receive notifications if they are truly interested in being notified. Each meeting will allow members to come face to face with their peers from different teams, and discuss current issues, future paths and participate in festive team-building activities.
+
+
 
 ***
 
