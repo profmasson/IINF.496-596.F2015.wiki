@@ -103,5 +103,6 @@ I think for this section we should make a list of all the tools we will be using
  3- Time spent to reply to users: this will measure the communication efficiency.      
 
 
+Mutiny Community Business Plan is also available in the google doc (below link)
+https://docs.google.com/document/d/1nCsdC9TjEU_thvdfYDTxLGdVO4K-Br288ZCng07mIZE/edit#heading=h.hcokm8bd5fd2
 
->This is Lauren I have been looking and finding that must of the code of  conducts are the same but because of the Creative Commons Attribution-Share Alike 3.0 license you are able to reuse for your projects and modify as we wish  and let others use our modifications and must give credit to the project we got them from.
