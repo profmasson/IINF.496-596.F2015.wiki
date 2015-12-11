@@ -21,6 +21,7 @@ Communication is said to be a vital point in any undertaking, thus in our commun
 #User Profile
 On our site, every member of the community will be asked to create an account. With this account, users can interact with each other by having full access to the website. In the 'My profile' page, users will be able to list all forms of contact information and personal information they would like to share. Listing their email, cell phone numbers, Skype usernames, and any other forms of communication contact will allow for better collaboration. Users can view each other's profiles like Facebook, from here they can choose which form of contact they would like to use. The account holders will have privacy settings to allow them to share or protect some form of their contact information. Users will also have a username that will be made when signing up for the website. This username will show up anywhere on the site that the user participates in, such as posting in the wiki forums. This username will have a hyperlink that will prompt you to the person's my profile page making it efficient and effective to contact someone.
 ##Mailing list
+This tool will be used as a primary source of communication in the community. It will allow community members to communicate their activities to any team or to the entire community. 
 
 #Skype
 This will be one of the communication tools our teams will be using.
