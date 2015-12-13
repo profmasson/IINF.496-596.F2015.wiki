@@ -71,21 +71,50 @@ Since our goal is to develop games, our environment should be built on the base 
 
 ## 6. Understand the extent and range of collaboration between our teams:
  
-User team collaborate with developer or graphic team via providing feedback, highlighting issues regarding the game software. the communication between developer and graphic team would be in the base of software integration. AQ team communication  with developer and graphic teams for reviewing issues and bugs. Finally, the administrative team communication  with all other teams for ensuring compliance with the code of conduct, appreciate and acknowledge achievement, and rewarding winners.  The communication between teams would be through mailing list.
+User team collaborate with developer or graphic team via providing feedback, highlighting issues regarding the game software. the communication between developer and graphic team would be in the base of software integration. QA team communication  with developer and graphic teams for reviewing issues and bugs. Finally, the administrative team communication  with all other teams for ensuring compliance with the code of conduct, appreciate and acknowledge achievement, and rewarding winners.  The communication between teams would be through mailing list.Communication and further collaboration will be fostered during monthly peer to peer events held for the community by the community. 
 
 ***
 
 ## 7. Encourage diversity and opportunity in the community:
 
+Encourage members to do whatever they are interested in into the project(of course if available). for example with someone is interested in any kind of programming language available in the projects, they are free and encouraged to contribute in what they have real interest. the main thing in mutiny is that with you are involved in some project you must  contribute with your best effort, and its just can be accomplished doing something that really interests you.
+
+The community is opened for  all people to join the community; no racism against age group, gender, religion, field of endeavor . Participates are free to select which team to work with, and could even join multiple teams based on their interest.
+
 ***
 
 ## 8. Produce a Code of Conduct:
 
-Started doing some research on different code of conducts. One I found interesting is Red Hats, it meets a lot of the aspects we are looking for. We should take a vote on which code of conduct to use.
-Red Hat Code of Conduct: http://files.shareholder.com/downloads/RHAT/0x0x253951/e50f47b3-79aa-43b7-8f49-a60231f11ebc/conduct.pdf 
+our Code of Conduct provides for Mutiny rules so All involved are on the same path of Communication with each other including staff.
 
-// it looks nice. but we need to make sure that the selected codes are aligned to our project.
-// I have found code of conduct from Ubuntu which I think will be good for us to use and compare it to the OSI's the address is http://www.ubuntu.com/about/about-ubuntu/conduct   
+Be Considerate
+Our work will be used by other people, and we in turn will depend on the work of others. Any decision we take will affect users and colleagues, and we should consider them when making decisions.
+
+Be respectful
+Disagreement is no excuse for poor manners. We work together to resolve conflict, assume good intentions and do our best to act in an emphatic fashion. We don't allow frustration to turn into a personal attack. A community where people feel uncomfortable or threatened is not a productive one.
+
+Take responsibility for our words and our actions
+We can all make mistakes; when we do, we take responsibility for them. If someone has been harmed or offended, we listen carefully and respectfully, and work to right the wrong.
+
+Be collaborative
+What we produce is a complex whole made of many parts, it is the sum of many dreams. Collaboration between teams that each have their own goal and vision is essential; for the whole to be more than the sum of its parts, each part must make an effort to understand the whole.
+Collaboration reduces redundancy and improves the quality of our work. Internally and externally, we celebrate good collaboration. Wherever possible, we work closely with upstream projects and others in the free software community to coordinate our efforts. We prefer to work transparently and involve interested parties as early as possible.
+
+Value decisiveness, clarity and consensus
+Disagreements, social and technical, are normal, but we do not allow them to persist and fester leaving others uncertain of the agreed direction.
+We expect participants in the project to resolve disagreements constructively. When they cannot, we escalate the matter to structures with designated leaders to arbitrate and provide clarity and direction.
+
+Ask for help when unsure
+Nobody is expected to be perfect in this community. Asking questions early avoids many problems later, so questions are encouraged, though they may be directed to the appropriate forum. Those who are asked should be responsive and helpful.
+Step down considerately
+When somebody leaves or disengages from the project, we ask they do so in a way that minimizes disruption to the project. They should tell people they are leaving and take the proper steps to ensure that others can pick up where they left off.
+
+When we disagree, we consult others. 
+Disagreements, both social and technical, happen all the time. It is important that we resolve disagreements and differing views constructively and with the help of the community and community processes. We have the QA team, the Administrative team, as a governance body which help to decide the right course for our Mutiny community. QA team would be consulted for technical disagreement, and the Administrative team for social issues. In the disagreement scenarios, we encourage the creation of alternative implementations, so that the community can test new ideas and contribute to the discussion.
+
+ 
+http://www.ubuntu.com/about/about-ubuntu/conduct
+
 
 ## Required Tools: COMBINE ## How the tools can be effectively utilized to achieve the community goal:
 
@@ -101,11 +130,10 @@ I think for this section we should make a list of all the tools we will be using
 
 ## Key Performance Indicators (KPIs): 
 
- 1- The number of users: this will measure the popularity of the community.
- 2- The number of revision per year: this will measure the speed of the program development activities. 
- 3- Time spent to reply to users: this will measure the communication efficiency.      
-
+ 1- The number of users/members, will measure the popularity/success of the community and company.
+ 2- The number of revision per year: this will measure the speed of the program development activities.
+ 3- Time spent to reply to users: this will measure the communication efficiency.
+ 4- The success of our marketing campaign will indicate public knowledge of our community.
 
 Mutiny Community Business Plan is also available in the google doc (below link)
 https://docs.google.com/document/d/1nCsdC9TjEU_thvdfYDTxLGdVO4K-Br288ZCng07mIZE/edit#heading=h.hcokm8bd5fd2
-
