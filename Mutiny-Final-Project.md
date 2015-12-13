@@ -43,14 +43,14 @@ As a final means of communication to foster innovation and collaboration within 
 
 
 ## 3. Attract a diverse range of contributors to our community to get involved and contribute to our goals:
-We will offer low subscription cost for the first month for anyone who joins the community and extend that offer for each individual that gets a friend to join. The second method will be brand promotion done by arranging and hosting in person gaming contest featuring our best games and gamers, and we will offer a reward to the winner. We will also use the power of social media to produce the community events, contest news. etc. We shall offer and allow each member to automatically post and share their gaming results to whatever social media platform they might have, thereby, it will raise public awareness of our community. 
+We will offer low subscription cost for the first month for anyone who joins the community and extend that offer for each individual that gets a friend to join. The second method will be brand promotion done by arranging and hosting in person gaming contest featuring our best games and gamer's, and we will offer a reward to the winner. We will also use the power of social media to produce the community events, contest news. etc. We shall offer and allow each member to automatically post and share their gaming results to whatever social media platform they might have, thereby, it will raise public awareness of our community. 
 
 
 ***
 
 
 ## 4. Build an environment conducive to our wider goals:
-Since our goal is to develop games, our environment should be built on the base of fun, entertainment, and trust. The community environment will be a place to entertain and connect with other people. It will advocate equity and diversity of members, all participate will be welcome, and any idea will be respected. Our scope is to generate a community hub where games, people and everything in between is meshed in a cohesive efficient app . On the hub, users will be able to communicate using both text chat and audio chat. The user’s game status will be displayed on a profile that all can be accessed in the mutiny game. The community will reward users (with incentives such as Mutiny branded t-shirts, gift cards, knick knacks, etc...) for attending in-person events and create a line of promotional videos in order to increase knowledge of the system and foster collaboration. 
+Since our goal is to develop games, our environment should be built on the base of fun, entertainment, and trust. The community environment will be a place to entertain and connect with other people. It will advocate equity and diversity of members, all participate will be welcome, and any idea will be respected. Our scope is to generate a community hub where games, people and everything in between is meshed in a cohesive efficient app . On the hub, users will be able to communicate using both text chat and audio chat. The user’s game status will be displayed on a profile that all can be accessed in the mutiny game. The community will reward users (with incentives such as Mutiny branded t-shirts, gift cards, nick knacks, etc...) for attending in-person events and create a line of promotional videos in order to increase knowledge of the system and foster collaboration. 
 
 
 
@@ -61,9 +61,9 @@ Since our goal is to develop games, our environment should be built on the base 
 *User team*: use the developed game with other, provide feedback about the game, and have the ability to involve in activities such as documentation, translation, and others that are not related to programming.
 *Developer team*: incorporate user feedback to further improve the game software. developers will engage in activities such as bug fix, and any others that are related to code development.
 *Graphic designers team*: collaborate in activities related to game interfaces; design and improve user interfaces of the game software based on feedback from users. Their main goal should be to make it easy for first-time users to find information, sign up, and get engaged in by keeping it simple and clean.
-*Administrative team*:
-*Public Relations team*:
-*Language/Accessibility team*: will
+*Administrative/Marketing team*:this team include the co-founders and a nominated members in the main three teams. The team manages the community projects and ensure that activities are moving in the correct direction. It also ensure compliance with the code of conduct, and penalize any illegal act. The team would also coordinate with external founders and manage and use that fund to facilitate and improve the community. 
+*Language/Accessibility team*: will provide and be able document in and translate into several different languages. will give accessibility for person not leaving out people with handicap.
+
 
 
  
