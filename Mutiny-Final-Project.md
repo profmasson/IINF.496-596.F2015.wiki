@@ -70,6 +70,8 @@ Since our goal is to develop games, our environment should be built on the base 
 ***
 
 ## 6. Understand the extent and range of collaboration between our teams:
+ 
+User team collaborate with developer or graphic team via providing feedback, highlighting issues regarding the game software. the communication between developer and graphic team would be in the base of software integration. AQ team communication  with developer and graphic teams for reviewing issues and bugs. Finally, the administrative team communication  with all other teams for ensuring compliance with the code of conduct, appreciate and acknowledge achievement, and rewarding winners.  The communication between teams would be through mailing list.
 
 ***
 
