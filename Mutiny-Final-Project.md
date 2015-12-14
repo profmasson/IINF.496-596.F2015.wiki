@@ -123,10 +123,10 @@ https://www.openstack.org/legal/community-code-of-conduct
 MailMan software will be used to manage and archive the mails. it is a free that support both management and archiving features. it also support multi language,content filtering, and other features such as Auto-response control, privacy control, and urgent header support. 
            
 #Version Control
- Superversion software will be utilized to manage changes in Mutiny community. this software support distributed multi-user support, and has easy to use GUI.
+ Superversion software will be utilized to manage changes in Mutiny community. this software supports distributed multi-user support, and has easy to use GUI. <--Hagyoung: this sentence is incomplete.
 
 #Issue Tracker
- BugZilla software will be used to track bugs and other issues. This software is very popular and been adopted in several open source projects. This tool offer an amazing search capability, advanced reporting systems; can be auto-scheduled.it also provide other features such as patch viewer, time tracking, create or modify bug by email. 
+ BugZilla software will be used to track bugs and other issues. This software is commonly used and has been adopted in several open source projects. This tool offers an amazing search capability and advanced reporting systems; can be auto-scheduled. It also provides other features such as patch viewer and time tracking, and is capable of creating or modifying bug by email. 
 
 ## Roles and Responsibilities: 
 
