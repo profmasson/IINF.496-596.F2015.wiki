@@ -85,7 +85,7 @@ The community is opened for  all people to join the community; no racism against
 
 ## 8. Produce a Code of Conduct:
 
-our Code of Conduct provides for Mutiny rules so All involved are on the same path of Communication with each other including staff.
+Our Code of Conduct provides for Mutiny rules so all involved are on the same path of Communication with each other including staff.
 
 Be Considerate
 Our work will be used by other people, and we in turn will depend on the work of others. Any decision we take will affect users and colleagues, and we should consider them when making decisions.
