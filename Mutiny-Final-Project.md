@@ -58,11 +58,11 @@ Since our goal is to develop games and community, our environment should be buil
 
 
 ## 5. Define the scope of each team, and help team members understand that scope:
-*User team*: use the developed game with others, provide feedback about the game and have the ability to be involve in activities such as documentation, translation, and others that are not related to programming.
+*User team*: use the developed game with others, provide feedback about the game after trying beta versions and have the ability to be involved in activities such as documentation, translation, and others that are not related to programming.
 *Developer team*: incorporate user feedback to further improve the game software. Developers will engage in activities such as bug fixing, and any other task that are related to code development.
-*Graphic designers team*: collaborate in activities related to game interfaces; design and improve user interfaces of the game software based on feedback from users. Their main goal should be to make it easy for first-time users to find information, sign up, and get engaged in by keeping it simple and clean.
-*Administrative/Marketing team*:this team include the co-founders and a nominated members in the main three teams. The team manages the community projects and ensure that activities are moving in the correct direction. It also ensure compliance with the code of conduct, and penalize any illegal act. The team would also coordinate with external founders and manage and use that fund to facilitate and improve the community. 
-*Language/Accessibility team*: will provide and be able document in and translate into several different languages. will give accessibility for person not leaving out people with handicap.
+*Graphic designers team*: collaborate in activities related to game interfaces; design and improve user interfaces of the game software based on feedback from users. Their main goal should be to make it easy for first-time users to find information on the website, sign up, and get engaged in by keeping it simple and clean.
+*Administrative/Marketing team*: this team includes the co-founders and a nominated members in the main three teams. The team manages the community projects and ensure that activities are moving in the correct direction. It also ensures compliance with the code of conduct, and penalize any illegal, inappropriate or unacceptable act. The team would also coordinate with external founders and manage and use that fund to facilitate and improve the community. They will work on contracts with sponsors and promoting marketing strategies to attract as many users or contributors as possible.
+*Language/Accessibility team*: will provide and be able to document in and translate into several different languages. This team will enable accessibility for people with disabilities to not leave any out.
 
 
 
