@@ -118,13 +118,15 @@ https://www.openstack.org/legal/community-code-of-conduct
 
 ## Required Tools: COMBINE ## How the tools can be effectively utilized to achieve the community goal:
 
-I think for this section we should make a list of all the tools we will be using and a brief summary for their functions. A more in-depth explanation should be added into the sections where the tools will be used. If they don't apply to a specify section then we can have an in-depth write under here. We can combine required tools with how the tools will be effectively used so that we don't have to repeat information. -Rob
 
- 1-  Version Control: this tool will be used to track and manage the changes in the source code, wiki pages, and documentation.
- 2- Issue tracker: this tool to be used for submitting issues such as bugs, new features, user's feedback, and change request.
- 3- Wiki: as explained in the strategic plan 2
- 4- IRC: as explained in the strategic plan 2
-      
+#Mailing List 
+MailMan software will be used to manage and archive the mails. it is a free that support both management and archiving features. it also support multi language,content filtering, and other features such as Auto-response control, privacy control, and urgent header support. 
+           
+#Version Control
+ Superversion software will be utilized to manage changes in Mutiny community. this software support distributed multi-user support, and has easy to use GUI.
+
+#Issue Tracker
+ BugZilla software will be used to track bugs and other issues. This software is very popular and been adopted in several open source projects. This tool offer an amazing search capability, advanced reporting systems; can be auto-scheduled.it also provide other features such as patch viewer, time tracking, create or modify bug by email. 
 
 ## Roles and Responsibilities: 
 
