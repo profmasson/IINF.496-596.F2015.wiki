@@ -58,11 +58,11 @@ Since our goal is to develop games and community, our environment should be buil
 
 
 ## 5. Define the scope of each team, and help team members understand that scope:
-*User team*: use the developed game with others, provide feedback about the game after trying beta versions and have the ability to be involved in activities such as documentation, translation, and others that are not related to programming.
-*Developer team*: incorporate user feedback to further improve the game software. Developers will engage in activities such as bug fixing, and any other task that are related to code development.
-*Graphic designers team*: collaborate in activities related to game interfaces; design and improve user interfaces of the game software based on feedback from users. Their main goal should be to make it easy for first-time users to find information on the website, sign up, and get engaged in by keeping it simple and clean.
-*Administrative/Marketing team*: this team includes the co-founders and a nominated members in the main three teams. The team manages the community projects and ensure that activities are moving in the correct direction. It also ensures compliance with the code of conduct, and penalize any illegal, inappropriate or unacceptable act. The team would also coordinate with external founders and manage and use that fund to facilitate and improve the community. They will work on contracts with sponsors and promoting marketing strategies to attract as many users or contributors as possible.
-*Language/Accessibility team*: will provide and be able to document in and translate into several different languages. This team will enable accessibility for people with disabilities to not leave any out.
+*User team*: The purpose of the user team would be to test the developed game (beta versions) with others and provide feedback about its progress and problems. This team will be involved in activities such as documentation, translation, and others that are not related to programming.
+*Developer team*: incorporate user feedback to further improve the game software. Developers will engage in activities such as bug fixing and any other tasks that are related to code development.
+*Graphic designers team*: collaborate in activities related to game interfaces; design and improve user interfaces of the game software based on feedback from users. Their main goal should be to make it easy for first-time users to find information on the website, sign up, and get engaged in by keeping it simple and clear.
+*Administrative/Marketing team*: this team includes the co-founders and a nominated members in the main three teams. The team manages the community projects and ensures that activities are moving in an advancing direction. It also ensures compliance with the code of conduct and penalizes any illegal, inappropriate or unacceptable act. The team would also coordinate with external founders and use that collaboration to facilitate and improve the community. They will work on contracts with sponsors to promote marketing strategies to attract as many users or contributors as possible.
+*Language/Accessibility team*: will provide, be able to document and translate appropriate information into several different languages. This team will also enable accessibility for people with disabilities so that users do not feel alienated.
 
 
 
@@ -71,15 +71,15 @@ Since our goal is to develop games and community, our environment should be buil
 
 ## 6. Understand the extent and range of collaboration between our teams:
  
-User team collaborate with developer or graphic team via providing feedback, highlighting issues regarding the game software. The communication between the developer and graphic teams would be in the base of software integration. QA team communications with developer and graphic teams will be key for reviewing and handling of issues and bugs. Finally, the administrative team communications will encompass all other teams, ensuring compliance with the code of conduct, appreciate and acknowledge achievement, and rewarding winners. The communication between teams would be conducted through the mailing list and/or whatever the team feels best fits their needs. Communication and further collaboration will be fostered during monthly peer to peer events held for the community by the community. 
+The User team will collaborate with the developer or graphic teams by providing feedback and highlighting issues regarding the game software. The communication between the developer and graphic teams would be in the base of software integration. The QA team's communication with the developer and graphic teams will be key for reviewing and handling issues and bugs. Finally, the administrative team communications will encompass all other teams to ensure compliance with the code of conduct, to appreciate and acknowledge achievement and to reward winners. The communication between teams would be conducted through the mailing list and/or whatever the team feels best fits their needs based on the contact information listed for each individual. Communication and further collaboration will be fostered during monthly peer-to-peer events held for the community by the community. 
 
 ***
 
 ## 7. Encourage diversity and opportunity in the community:
 
-Encourage members to do whatever they are interested in into the project(of course if available). For example, with someone who is interested in any kind of programming language available in the projects, they are free and encouraged to contribute in what they have real interest. The main scope in mutiny is that; if you are involved in a project you must contribute with your best effort and its just can be accomplished doing something that really interests you.
+Encourage members to do whatever they are interested in, in regards to the project (of course, if available). For example, someone who is interested in an applicable programming language in the project can contribute to that area. The main scope in Mutiny is that if you are involved in a project, you must contribute with your best effort and that can be accomplished by doing something that truly interests you.
 
-The community is open for all to join; no discrimination against age group, gender, religion or field of endeavor. Participants are free to select which team to work with, and could even join multiple teams based on their interest.
+The community is open for all to join; for example, there is no discrimination against age group, gender, religion or field of endeavor. Participants are free to select which team to work with and could even join multiple teams based on their interest.
 
 ***
 
@@ -94,11 +94,11 @@ Be respectful:
 Disagreement is no excuse for poor manners. We work together to resolve conflict, assume good intentions and do our best to act in an emphatic fashion. We don't allow frustration to turn into a personal attack. A community where people feel uncomfortable or threatened is not a productive one.
 
 Take responsibility for our words and our actions:
-We can all make mistakes; when we do, we take responsibility for them. If someone has been harmed or offended, we listen carefully and respectfully and work to right the wrong.
+We can all make mistakes; when we do, we take responsibility for them. If someone has been harmed or offended, we listen carefully, respectfully and work to right the wrong.
 
 Be collaborative:
-What we produce is a complex whole made of many parts, it is the sum of many dreams. Collaboration between teams that each have their own goal and vision is essential; for the whole to be more than the sum of its parts, each part must make an effort to understand the whole.
-Collaboration reduces redundancy and improves the quality of our work. Internally and externally, we celebrate good collaboration. Wherever possible, we work closely with upstream projects and others in the free software community to coordinate our efforts. We prefer to work transparently and involve interested parties as early as possible.
+What we produce is a complex whole made of many parts; it is the sum of many dreams. Collaboration between teams that each have their own goal and vision is essential; for the whole to be more than the sum of its parts, each part must make an effort to understand the whole.
+Collaboration reduces redundancy and improves the quality of our work. Internally and externally, we celebrate good collaboration. Wherever possible, we work closely with upstream projects and others in the free software community to coordinate our efforts. We prefer to work transparently and to involve interested parties as early as possible.
 
 Value decisiveness, clarity and consensus:
 Disagreements, social and technical, are normal, but we do not allow them to persist and fester leaving others uncertain of the agreed direction.
@@ -106,11 +106,12 @@ We expect participants in the project to resolve disagreements constructively. W
 
 Ask for help when unsure:
 Nobody is expected to be perfect in this community. Asking questions early avoids many problems later, so questions are encouraged, though they may be directed to the appropriate forum. Those who are asked should be responsive and helpful.
-Step down considerately
+
+Step down considerately:
 When somebody leaves or disengages from the project, we ask they do so in a way that minimizes disruption to the project. They should tell people they are leaving and take the proper steps to ensure that others can pick up where they left off.
 
 When we disagree, we consult others: 
-Disagreements, both social and technical, happen all the time. It is important that we resolve disagreements and differing views constructively and with the help of the community and community processes. We have the QA team, the Administrative team, as a governance body which help to decide the right course for our Mutiny community. QA team would be consulted for technical disagreement, and the Administrative team for social issues. In the disagreement scenarios, we encourage the creation of alternative implementations, so that the community can test new ideas and contribute to the discussion.
+Disagreements, both social and technical, happen all the time. It is important that we resolve disagreements and differing views constructively and with the help of the community and community processes. We have the QA team and the Administrative team as a governance body which help to decide the right course for our Mutiny community. QA team would be consulted for technical disagreement, and the Administrative team for social issues. In the disagreement scenarios, we encourage the creation of alternative implementations so that the community can test new ideas and contribute to the discussion.
 
  
 http://www.ubuntu.com/about/about-ubuntu/conduct
@@ -120,13 +121,13 @@ https://www.openstack.org/legal/community-code-of-conduct
 
 
 #Mailing List 
-MailMan software will be used to manage and archive the mails. it is a free that support both management and archiving features. it also support multi language,content filtering, and other features such as Auto-response control, privacy control, and urgent header support. 
+MailMan software will be used to manage and archive the mails. it is a free that support both management and archiving features. it also support multi-language, content filtering and other features such as Auto-response control, privacy control, and urgent header support. 
            
 #Version Control
- Superversion software will be utilized to manage changes in Mutiny community. this software supports distributed multi-user support, and has easy to use GUI. <--Hagyoung: this sentence is incomplete.
+Superversion software will be utilized to manage changes in Mutiny community. This software supports distributed multi-user support and has a simple design interface that can be easily learned by new users. (Kevin: I modified the sentence here. Let me know if I am missing any additional information). <--Hagyoung: this sentence is incomplete.
 
 #Issue Tracker
- BugZilla software will be used to track bugs and other issues. This software is commonly used and has been adopted in several open source projects. This tool offers an amazing search capability and advanced reporting systems; can be auto-scheduled. It also provides other features such as patch viewer and time tracking, and is capable of creating or modifying bug by email. 
+BugZilla software will be used to track bugs and other issues. This software is commonly used and has been adopted into several open source projects. This tool offers an amazing search capability and advanced reporting systems that can be scheduled automatically. It also provides other features such as patch viewer, time tracking and is capable of creating or modifying bugs by e-mail. 
 
 ## Roles and Responsibilities: 
 
