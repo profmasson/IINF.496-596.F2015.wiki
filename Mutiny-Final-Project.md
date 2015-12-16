@@ -29,9 +29,11 @@ This tool will be used as a primary source of communication in the community. It
 
 #Skype
 This will be one of the communication tools our teams will be using.
+
 Individuals: Skype will allow everyone in the Mutiny community to add each other as a friend. They will then be able to see the status of everyone in the community, such as available, away, busy or offline. Individuals can use this feature to message each other privately to contact anyone in Mutiny. This will be a great tool allowing everyone to keep in touch when needed.
 
 Group: Skype will allow for every single team to create their own group chats. They can communicate within their teams in this chat, asking questions, providing updates, working together to complete tasks.
+
 Mobile: Skype is a cross platform application. It can be used on all mobile devices and operating systems. This is very important for making sure that everyone in the community can use this tool on any device they might own. Having Skype on our mobile devices will allow for the community to keep in contact on the go. If something important comes and an individual user is away from his/her computer, it will be able to communicate using a mobile device.
 
 #Wiki Forum
