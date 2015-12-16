@@ -77,7 +77,7 @@ Since our goal is to develop games and community, our environment should be buil
 
 ***Administrative/Marketing Team*:** This team includes the co-founders and nominated members from the main three teams. They will manage the community projects and ensures that activities are moving in an progressive direction. It also ensures compliance with the code of conduct and penalizes any illegal, inappropriate or unacceptable act. The team would also coordinate with external founders and use that collaboration to facilitate and improve the community. They will work on contracts with sponsors to promote marketing strategies to attract as many users or contributors as possible.
 
-***Language/Accessibility Team*:** The goal of this group will be to provide, document and translate appropriate information into several different languages. This team will also enable accessibility for people with disabilities so that users do not feel alienated. Types of accessibility that would be included are the alteration of colors for color-blind individuals, text-to-speech for blind people, subtitles on video meetings for hearing-impaired individuals, etc.
+***Language/Accessibility Team*:** The goal of this group will be to provide, document and translate appropriate information into several different languages. This team will also enable accessibility for people with disabilities so that users do not feel alienated. 
 
 ***QA Team*:** This team will have expert members nominated by the Administrative Team to test and review various types of issues before they are ultimately committed. 
 
@@ -167,13 +167,15 @@ Code Development/Improvement: The role of the developer team will be to create t
 
 *Members who are interested in becoming part of the Developer Team should have a strong knowledge of programming languages or the desire to learn more about coding processes. Some programming languages that are applicable to the project include C++, JAVA, Python, etc. However, anyone interested in any type of coding is encouraged to join and contribute in any way they can.*
 
-**Graphics Team**
+**Graphic Designers Team**
 
 Graphic Design: The responsibility of the graphic team would be to design and improve the GUI for the software. The GUI should be simple to understand for any user so that they can navigate accordingly to accomplish whatever they are attempting to achieve. Furthermore, the team should try to create a fresh and innovative design that promotes brand awareness and makes the project unique from others. They should also consider some feedback from the user team when considering the design layout of the GUI and its ease of use. 
 
-*People who are interested in the Graphics Design team should enjoy creating artwork, value innovation and have interests in designing a unique project. They should also have experience with or the desire to learn about designer programs such as Adobe Photoshop, GIMP, etc. Furthermore, those interested in programming languages might also find the Graphics Team as an appropriate group to join.* 
+*People who are interested in the Graphics Design team should enjoy creating artwork, value innovation and have interests in designing a unique project. They should also have experience with or the desire to learn about designer programs such as Adobe Photoshop, GIMP, etc. Furthermore, those interested in programming languages (HTML, CSS, etc.) might also find the Graphics Team as an appropriate group to join.* 
 
-5- Translation:  translate the document to different languages.
+**Language/Accessibility Team**
+
+Translation/Accommodation: The Language/Accessibility Team will be responsible for translating documentation and other forms of information into several different languages. Their role will be to make people of distinct backgrounds feel comfortable with the project by providing its information in different languages so that everyone can understand its goals. The Language Team might also have to expand accordingly as more people with diverse backgrounds become interested in the project as time goes on. The Accessibility Team will work to make sure that people with disabilities are also able to comprehend and access the information about the game's software. Types of accommodation that would be included are the alteration of colors for color-blind individuals, text-to-speech for blind people, subtitles on video meetings for hearing-impaired individuals, etc.
 
 6- QA specialist: review and commit the change in the master repository.  
 
