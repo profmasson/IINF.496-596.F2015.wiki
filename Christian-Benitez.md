@@ -5,3 +5,5 @@ My name is Christian Benitez, I am an Informatics major with a concentration in 
 http://tinypic.com/m/j9bkgk/4
 
 <a href="http://tinypic.com?ref=nebb5k" target="_blank"><img src="http://i65.tinypic.com/nebb5k.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
+
+<a href="http://tinypic.com?ref=2q9yycl" target="_blank"><img src="http://i65.tinypic.com/2q9yycl.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
