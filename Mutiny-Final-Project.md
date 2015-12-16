@@ -162,10 +162,10 @@ BugZilla software will be used to track bugs and other issues. This software is 
 
 6- QA specialist: review and commit the change in the master repository.  
 
-## Key Performance Indicators (KPIs): 
-
+## Key Performance Indicators (KPIs):
+ 
 ** 1-** The number of users/members, will measure the popularity/success of the community and company.
- **2- ** The number of revision per year: this will measure the speed of the program development activities.
+**2- ** The number of revision per year: this will measure the speed of the program development activities.
 ** 3-** Time spent to reply to users: this will measure the communication efficiency.
 ** 4-** The success of our marketing campaign will indicate public knowledge of our community.
 - Public knowledge of the community will measure the effectiveness of the marketing strategies.
