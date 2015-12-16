@@ -149,8 +149,11 @@ Superversion software will be utilized to manage changes in Mutiny community. Th
 BugZilla software will be used to track bugs and other issues. This software is commonly used and has been adopted into several open source projects. This tool offers an amazing search capability and advanced reporting systems that can be scheduled automatically. It also provides other features such as patch viewer, time tracking and is capable of creating or modifying bugs by e-mail. 
 
 ## Roles and Responsibilities: 
+**Administrative Team**
 
-1- Project management: manage the community in terms of the compliance with the code of conduct,  facilitate the communication within the communities, and coordinate with external funders.
+Project Management: The individuals who make up this group would consist of key members of the user, developer and graphic team along with a co-founder of the community. Their responsibilities would be to manage the community in terms of the compliance with the code of conduct, facilitate communication within the community, and coordinate with external funders. They also have the important role of making sure that all the teams can successfully accomplish their goals in an appropriate work schedule.
+
+*Individuals who are interested in becoming part of the Administrative Team should demonstrate excellent skills of communication and management in the original team they joined. They should also have a high level of patience and the ability to adapt to a changing work schedule.* 
 
 2- Documentation:  document the software for users to use.
 
