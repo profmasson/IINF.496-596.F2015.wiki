@@ -137,15 +137,15 @@ Disagreements, both social and technical, happen all the time. It is important t
 http://www.ubuntu.com/about/about-ubuntu/conduct
 https://www.openstack.org/legal/community-code-of-conduct
 
-## Required Tools: COMBINE ## How the tools can be effectively utilized to achieve the community goal:
+## Required Tools:How the tools can be effectively utilized to achieve the community goal:
 
 
-#Mailing List 
+##Mailing List 
 MailMan software will be used to manage and archive the mails. it is a free that support both management and archiving features. it also support multi-language, content filtering and other features such as Auto-response control, privacy control, and urgent header support. 
            
-#Version Control
+##Version Control
 Superversion software will be utilized to manage changes in Mutiny community. This software supports distributed multi-user support and has a simple design interface that can be easily learned by new users.
-#Issue Tracker
+##Issue Tracker
 BugZilla software will be used to track bugs and other issues. This software is commonly used and has been adopted into several open source projects. This tool offers an amazing search capability and advanced reporting systems that can be scheduled automatically. It also provides other features such as patch viewer, time tracking and is capable of creating or modifying bugs by e-mail. 
 
 ## Roles and Responsibilities: 
