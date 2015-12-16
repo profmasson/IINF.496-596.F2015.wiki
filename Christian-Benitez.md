@@ -1,4 +1,4 @@
-Hello Everyone, 
+![](http://rack.0.mshcdn.com/media/ZgkyMDE1LzA0LzA5LzUwL0hhbHRhbmRDYXRjLmE2NWMyLmpwZwpwCXRodW1iCTEyMDB4OTYwMD4/a5ee8934/9eb/HaltandCatchFire-full.jpg)Hello Everyone, 
 
 My name is Christian Benitez, I am an Informatics major with a concentration in cyber security. I am from Manhattan and transferred here 3 years ago. I like video games and mostly anything to do with technology. I look forward to having a great, fun, and informative semester with you all!! 
 
