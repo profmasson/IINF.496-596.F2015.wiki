@@ -167,7 +167,11 @@ Code Development/Improvement: The role of the developer team will be to create t
 
 *Members who are interested in becoming part of the Developer Team should have a strong knowledge of programming languages or the desire to learn more about coding processes. Some programming languages that are applicable to the project include C++, JAVA, Python, etc. However, anyone interested in any type of coding is encouraged to join and contribute in any way they can.*
 
-4- graphic design: design and improve GUI for the software.
+**Graphics Team**
+
+Graphic Design: The responsibility of the graphic team would be to design and improve the GUI for the software. The GUI should be simple to understand for any user so that they can navigate accordingly to accomplish whatever they are attempting to achieve. Furthermore, the team should try to create a fresh and innovative design that promotes brand awareness and makes the project unique from others. They should also consider some feedback from the user team when considering the design layout of the GUI and its ease of use. 
+
+*People who are interested in the Graphics Design team should enjoy creating artwork, value innovation and have interests in designing a unique project. They should also have experience with or the desire to learn about designer programs such as Adobe Photoshop, GIMP, etc. Furthermore, those interested in programming languages might also find the Graphics Team as an appropriate group to join.* 
 
 5- Translation:  translate the document to different languages.
 
