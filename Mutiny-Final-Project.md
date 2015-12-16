@@ -3,12 +3,12 @@
 # Mutiny  Project
 Mutiny Community Business Plan 
 
-## Mission Statement:
+# Mission Statement:
 To develop an online gaming system architecture that allows the user to connect, interact, and communicate while engaging in multiplayer activities.
 
 
 ***
-## Strategic Plan
+# Strategic Plan
 ## 1. Identify a way to divide the community into teams:
 The community will have four main teams: users, developers, graphic designers, and language/accessibility . User teams would participate in activities such as documentation and providing feedback about the game programs. Developer teams would work together to establish the game programs and to fix bugs. Graphic designer teams would collaborate to develop the interface design of the game programs as well as aesthetic aspects of the project. Language and accessibility team that will participate in the translation activities along with provide access to disability people. 
 
@@ -71,7 +71,7 @@ Since our goal is to develop games and community, our environment should be buil
 ## 5. Define the scope of each team, and help team members understand that scope:
 *User team*: The purpose of the user team would be to test the developed game (beta versions) with others and provide feedback about its progress and problems. This team will be involved in activities such as documentation, translation, and others that are not related to programming.
 
-*Developer team*: incorporate user feedback to further improve the game software. Developers will engage in activities such as bug fixing and any other tasks that are related to code development.
+###Developer team: incorporate user feedback to further improve the game software. Developers will engage in activities such as bug fixing and any other tasks that are related to code development.
 
 *Graphic designers team*: collaborate in activities related to game interfaces; design and improve user interfaces of the game software based on feedback from users. Their main goal should be to make it easy for first-time users to find information on the website, sign up, and get engaged in by keeping it simple and clear.
 
