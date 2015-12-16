@@ -177,6 +177,8 @@ Graphic Design: The responsibility of the graphic team would be to design and im
 
 Translation/Accommodation: The Language/Accessibility Team will be responsible for translating documentation and other forms of information into several different languages. Their role will be to make people of distinct backgrounds feel comfortable with the project by providing its information in different languages so that everyone can understand its goals. The Language Team might also have to expand accordingly as more people with diverse backgrounds become interested in the project as time goes on. The Accessibility Team will work to make sure that people with disabilities are also able to comprehend and access the information about the game's software. Types of accommodation that would be included are the alteration of colors for color-blind individuals, text-to-speech for blind people, subtitles on video meetings for hearing-impaired individuals, etc.
 
+*Individuals who are interested in joining the Language/Accessibility Team should have knowledge of different languages so that they can support diversity in regards to making the information from the project available to everyone. They should also enjoy technical challenges so that they can provide reasonable accommodations for people with the tools that they have at their disposal. Communication skills are also crucial for this team.*
+
 6- QA specialist: review and commit the change in the master repository.  
 
 ## Key Performance Indicators (KPIs):
