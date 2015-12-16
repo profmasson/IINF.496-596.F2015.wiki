@@ -1,6 +1,6 @@
                                    ###Mutiny Community Business Plan 
 
-## Mutiny  Project
+# Mutiny  Project
 Mutiny Community Business Plan 
 
 ## Mission Statement:
