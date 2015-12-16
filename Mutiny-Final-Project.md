@@ -161,7 +161,11 @@ Feedback/Documentation: The user team will be in charge of testing beta versions
 
 *Users who are interested in becoming part of the User Team should have critical analytical skills to provide valuable feedback to the development team. Furthermore, they should also enjoy the art of writing as that will supplement their responsibility of creating clear documentation for the tracking of the game software.*
 
-3- code development: develop the code and fix bugs.
+**Developer Team**
+
+Code Development/Improvement: The role of the developer team will be to create the coding to allow the game software to work and function. Moreover, they will incorporate the feedback of the User Team in order to make improvements in the code so that the user team's recommendations can be expressed in the next beta version of the project. 
+
+*Members who are interested in becoming part of the Developer Team should have a strong knowledge of programming languages or the desire to learn more about coding processes. Some programming languages that are applicable to the project include C++, JAVA, Python, etc. However, anyone interested in any type of coding is encouraged to join and contribute in any way they can.*
 
 4- graphic design: design and improve GUI for the software.
 
