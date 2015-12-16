@@ -155,7 +155,11 @@ Project Management: The individuals who make up this group would consist of key 
 
 *Individuals who are interested in becoming part of the Administrative Team should demonstrate excellent skills of communication and management in the original team they joined. They should also have a high level of patience and the ability to adapt to a changing work schedule.* 
 
-2- Documentation:  document the software for users to use.
+**User Team**
+
+Feedback/Documentation: The user team will be in charge of testing beta versions of the game at different intervals to provide feedback that may make the game more enjoyable. Moreover, the user team will look for implementations of previous feedback that have been offered to determine if the development team understood their evaluations. This team will also be in charge creating documentation for the software so that its development can be tracked throughout time to analyze its progress. 
+
+*Users who are interested in becoming part of the User Team should have critical analytical skills to provide valuable feedback to the development team. Furthermore, they should also enjoy the art of writing as that will supplement their responsibility of creating clear documentation for the tracking of the game software.*
 
 3- code development: develop the code and fix bugs.
 
