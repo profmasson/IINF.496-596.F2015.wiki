@@ -71,7 +71,7 @@ Since our goal is to develop games and community, our environment should be buil
 ## 5. Define the scope of each team, and help team members understand that scope:
 *User team*: The purpose of the user team would be to test the developed game (beta versions) with others and provide feedback about its progress and problems. This team will be involved in activities such as documentation, translation, and others that are not related to programming.
 
-###Developer team: incorporate user feedback to further improve the game software. Developers will engage in activities such as bug fixing and any other tasks that are related to code development.
+*Developer team*: incorporate user feedback to further improve the game software. Developers will engage in activities such as bug fixing and any other tasks that are related to code development.
 
 *Graphic designers team*: collaborate in activities related to game interfaces; design and improve user interfaces of the game software based on feedback from users. Their main goal should be to make it easy for first-time users to find information on the website, sign up, and get engaged in by keeping it simple and clear.
 
