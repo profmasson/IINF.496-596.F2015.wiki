@@ -85,6 +85,8 @@ Encourage members to do whatever they are interested in, in regards to the proje
 
 The community is open for all to join; for example, there is no discrimination against age group, gender, religion or field of endeavor. Participants are free to select which team to work with and could even join multiple teams based on their interest.
 
+<a href="http://tinypic.com?ref=2q9yycl" target="_blank"><img src="http://i65.tinypic.com/2q9yycl.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
+
 ***
 
 ## 8. Produce a Code of Conduct:
