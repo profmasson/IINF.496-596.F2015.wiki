@@ -30,16 +30,16 @@ This tool will be used as a primary source of communication in the community. It
 ##Skype
 This will be one of the communication tools our teams will be using.
 
-Individuals: Skype will allow everyone in the Mutiny community to add each other as a friend. They will then be able to see the status of everyone in the community, such as available, away, busy or offline. Individuals can use this feature to message each other privately to contact anyone in Mutiny. This will be a great tool allowing everyone to keep in touch when needed.
+**Individuals:** Skype will allow everyone in the Mutiny community to add each other as a friend. They will then be able to see the status of everyone in the community, such as available, away, busy or offline. Individuals can use this feature to message each other privately to contact anyone in Mutiny. This will be a great tool allowing everyone to keep in touch when needed.
 
-Group: Skype will allow for every single team to create their own group chats. They can communicate within their teams in this chat, asking questions, providing updates, working together to complete tasks.
+**Group:** Skype will allow for every single team to create their own group chats. They can communicate within their teams in this chat, asking questions, providing updates, working together to complete tasks.
 
-Mobile: Skype is a cross platform application. It can be used on all mobile devices and operating systems. This is very important for making sure that everyone in the community can use this tool on any device they might own. Having Skype on our mobile devices will allow for the community to keep in contact on the go. If something important comes and an individual user is away from his/her computer, it will be able to communicate using a mobile device.
+**Mobile:** Skype is a cross platform application. It can be used on all mobile devices and operating systems. This is very important for making sure that everyone in the community can use this tool on any device they might own. Having Skype on our mobile devices will allow for the community to keep in contact on the go. If something important comes and an individual user is away from his/her computer, it will be able to communicate using a mobile device.
 
 ##Wiki Forum
-Website: Wiki Forum will be offered on our website for the community's use. It will allow anyone to create a new thread and interact with each other. This will be very important at the start of our community to allow teams to form on their own. Individuals can start up a topic and communicate with other members who find the topic interesting. As different Wiki threads begin to develop, people will start to divide into teams based on the topics they are interested in and want to work on. We want to make sure that we can scratch everyone's individual itch and allow for anyone to give input on a topic they like.
+**Website:** Wiki Forum will be offered on our website for the community's use. It will allow anyone to create a new thread and interact with each other. This will be very important at the start of our community to allow teams to form on their own. Individuals can start up a topic and communicate with other members who find the topic interesting. As different Wiki threads begin to develop, people will start to divide into teams based on the topics they are interested in and want to work on. We want to make sure that we can scratch everyone's individual itch and allow for anyone to give input on a topic they like.
 
-Teams: Once our community develops teams, we will create another section where they can have their own Wiki forum setup. This will allow them to have their own organized Wiki page without being mixed into the general websites' Wiki forum. As Mutiny evolves, with permission and approval from the administrative teams, users will be able to form their own teams for needs/tasks that may develop in the future.
+**Teams:** Once our community develops teams, we will create another section where they can have their own Wiki forum setup. This will allow them to have their own organized Wiki page without being mixed into the general websites' Wiki forum. As Mutiny evolves, with permission and approval from the administrative teams, users will be able to form their own teams for needs/tasks that may develop in the future.
 
 ##IRC
 Our website will also have IRC channel to allow teams to communicate in real-time about the project. In the beginning, we will have one IRC channel. Then as the community members continue to grow, we shall include different channels for each team category.
@@ -71,15 +71,15 @@ Since our goal is to develop games and community, our environment should be buil
 ## 5. Define the scope of each team, and help team members understand that scope:
 *User team*: The purpose of the user team would be to test the developed game (beta versions) with others and provide feedback about its progress and problems. This team will be involved in activities such as documentation, translation, and others that are not related to programming.
 
-*Developer team*: incorporate user feedback to further improve the game software. Developers will engage in activities such as bug fixing and any other tasks that are related to code development.
+***Developer team*:** incorporate user feedback to further improve the game software. Developers will engage in activities such as bug fixing and any other tasks that are related to code development.
 
-*Graphic designers team*: collaborate in activities related to game interfaces; design and improve user interfaces of the game software based on feedback from users. Their main goal should be to make it easy for first-time users to find information on the website, sign up, and get engaged in by keeping it simple and clear.
+***Graphic designers team*:** collaborate in activities related to game interfaces; design and improve user interfaces of the game software based on feedback from users. Their main goal should be to make it easy for first-time users to find information on the website, sign up, and get engaged in by keeping it simple and clear.
 
-*Administrative/Marketing team*: this team includes the co-founders and a nominated members in the main three teams. The team manages the community projects and ensures that activities are moving in an advancing direction. It also ensures compliance with the code of conduct and penalizes any illegal, inappropriate or unacceptable act. The team would also coordinate with external founders and use that collaboration to facilitate and improve the community. They will work on contracts with sponsors to promote marketing strategies to attract as many users or contributors as possible.
+***Administrative/Marketing team*:** this team includes the co-founders and a nominated members in the main three teams. The team manages the community projects and ensures that activities are moving in an advancing direction. It also ensures compliance with the code of conduct and penalizes any illegal, inappropriate or unacceptable act. The team would also coordinate with external founders and use that collaboration to facilitate and improve the community. They will work on contracts with sponsors to promote marketing strategies to attract as many users or contributors as possible.
 
-*Language/Accessibility team*: will provide, be able to document and translate appropriate information into several different languages. This team will also enable accessibility for people with disabilities so that users do not feel alienated.
+***Language/Accessibility team*:** will provide, be able to document and translate appropriate information into several different languages. This team will also enable accessibility for people with disabilities so that users do not feel alienated.
 
-*QA team*: This team will have expert members nominated by the administrative team to test and final review various types of issues before committed. 
+***QA team*:** This team will have expert members nominated by the administrative team to test and final review various types of issues before committed. 
 
 
 
@@ -107,24 +107,24 @@ The community is open for all to join; for example, there is no discrimination a
 
 Our Code of Conduct provides rules and regulations for the Mutiny community. All involved are on the same path of communication with each other, including staff.
 
-Be Considerate:
+**Be Considerate:**
 Our work will be used by other people and we, in turn, will depend on the work of others. Any decision we make will affect users and colleagues, and we should consider them when making decisions.
 
-Be respectful:
+**Be respectful:**
 Disagreement is no excuse for poor manners. We work together to resolve conflict, assume good intentions and do our best to act in an emphatic fashion. We don't allow frustration to turn into a personal attack. A community where people feel uncomfortable or threatened is not a productive one.
 
-Take responsibility for our words and our actions:
+**Take responsibility for our words and our actions:**
 We can all make mistakes; when we do, we take responsibility for them. If someone has been harmed or offended, we listen carefully, respectfully and work to right the wrong.
 
-Be collaborative:
+**Be collaborative:**
 What we produce is a complex whole made of many parts; it is the sum of many dreams. Collaboration between teams that each have their own goal and vision is essential; for the whole to be more than the sum of its parts, each part must make an effort to understand the whole.
 Collaboration reduces redundancy and improves the quality of our work. Internally and externally, we celebrate good collaboration. Wherever possible, we work closely with upstream projects and others in the free software community to coordinate our efforts. We prefer to work transparently and to involve interested parties as early as possible.
 
-Value decisiveness, clarity and consensus:
+**Value decisiveness, clarity and consensus:**
 Disagreements, social and technical, are normal, but we do not allow them to persist and fester leaving others uncertain of the agreed direction.
 We expect participants in the project to resolve disagreements constructively. When they cannot, we escalate the matter to structures with designated leaders to arbitrate and provide clarity and direction.
 
-Ask for help when unsure:
+**Ask for help when unsure:**
 Nobody is expected to be perfect in this community. Asking questions early avoids many problems later, so questions are encouraged, though they may be directed to the appropriate forum. Those who are asked should be responsive and helpful.
 
 Step down considerately:
