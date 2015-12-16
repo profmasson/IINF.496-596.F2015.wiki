@@ -133,7 +133,18 @@ Superversion software will be utilized to manage changes in Mutiny community. Th
 BugZilla software will be used to track bugs and other issues. This software is commonly used and has been adopted into several open source projects. This tool offers an amazing search capability and advanced reporting systems that can be scheduled automatically. It also provides other features such as patch viewer, time tracking and is capable of creating or modifying bugs by e-mail. 
 
 ## Roles and Responsibilities: 
-**User Team**: The roles and responsibilities of the User Team will correlate heavily with the overall progress of the project. For instance, the user team will be in charge of testing beta versions of the game at different intervals to provide feedback that may make the game more enjoyable. Moreover, the user team will look for implementations of previous feedback that have been offered to determine if the development team understood their evaluations. This team will also be in charge creating documentation for the project so that its development can be tracked throughout time to analyze its progress.   
+
+1- Project management: manage the community in terms of the compliance with the code of conduct,  facilitate the communication within the communities, and coordinate with external funders.
+
+2- Documentation:  document the software for users to use.
+
+3- code development: develop the code and fix bugs.
+
+4- graphic design: design and improve GUI for the software.
+
+5- Translation:  translate the document to different languages.
+
+6- QA specialist: review and commit the change in the master repository.  
 
 ## Key Performance Indicators (KPIs): 
 
