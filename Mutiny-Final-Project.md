@@ -4,7 +4,7 @@
 ##Mutiny Community Business Plan 
 
 # Mission Statement:
-To develop an online gaming system architecture that allows the user to connect, interact, and communicate while engaging in multiplayer activities.
+**To develop an online gaming system architecture that allows the user to connect, interact, and communicate while engaging in multiplayer activities.**
 
 
 ***
