@@ -75,7 +75,7 @@ Since our goal is to develop games and community, our environment should be buil
 
 ***Developer Team*:** The objective of the developer team will be to incorporate user feedback to further improve the game's software. Developers will engage in activities such as bug fixing and any other tasks that are related to code development.
 
-***Graphic Designers Team*:** This group will collaborate in activities related to game interfaces; in addition, they will design and improve user interfaces of the game software based on feedback from users. Their main goal should be to make it easy for first-time users to find information on the website, sign up, and get engaged in by keeping it simple and clear.
+***Graphic Designers Team*:** This group will collaborate in activities related to game interfaces; in addition, they will design and improve user interfaces of the game software based on feedback from users. Their main goal should be to make it easy for first-time users to find information on the website, sign up, and get engaged in by keeping the look simple and clean.
 
 ***Language/Accessibility Team*:** The goal of this group will be to provide, document and translate appropriate information into several different languages. This team will also enable accessibility for people with disabilities so that users do not feel alienated. 
 
