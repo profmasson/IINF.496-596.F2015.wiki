@@ -144,6 +144,7 @@ MailMan software will be used to manage and archive the mails. It is a free soft
            
 **Version Control**
 Superversion software will be utilized to manage changes in Mutiny community. This software supports distributed multi-user support and has a simple design interface that can be easily learned by new users.
+
 **Issue Tracker**
 BugZilla software will be used to track bugs and other issues. This software is commonly used and has been adopted into several open source projects. This tool offers an amazing search capability and advanced reporting systems that can be scheduled automatically. It also provides other features such as patch viewer, time tracking and is capable of creating or modifying bugs by e-mail. 
 
