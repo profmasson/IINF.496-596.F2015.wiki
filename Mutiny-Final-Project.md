@@ -154,13 +154,13 @@ BugZilla software will be used to track bugs and other issues. This software is 
 ## Roles and Responsibilities: 
 **Administrative/Marketing Team**
 
-Project Management: The individuals who make up this group would consist of key members of the user, developer and graphic team who invest vast amount of time in the project and other co-founders of the community. Their responsibility would be to manage the community in terms of the compliance with the code of conduct, facilitate communication within the community, and coordinate with external funders to promote the project to the general public. They take the important role of ensuring that all the teams can successfully accomplish their goals in an appropriate work schedule.
+Project Management: The individuals who make up this group would consist of key members of the user, developer, and graphic team who invest vast amount of time in the project and other co-founders of the community. Their responsibility would be to manage the community in terms of the compliance with the code of conduct, facilitate communication within the community, and coordinate with external funders to promote the project to the general public. They take the important role of ensuring that all the teams can successfully accomplish their goals in an appropriate work schedule.
 
 *Individuals who are interested in becoming part of the Administrative Team should demonstrate excellent skills of communication and management in the original team they joined. They should also have a high level of patience and the ability to adapt to a changing work schedule.* 
 
 **User Team**
 
-Feedback/Documentation: The user team will be in charge of testing beta versions of the game at different intervals to provide feedback that may make the game more enjoyable. Moreover, the user team will look for implementations of previous feedback that have been offered to determine if the development team understood their evaluations. This team will also be in charge creating documentation for the software so that its development can be tracked throughout time to analyze its progress. 
+Feedback/Documentation: The user team will be in charge of testing beta versions of the game at different intervals to provide feedback that may make the game more enjoyable. Moreover, the user team will look for implementations of previous feedback that have been offered to determine if the development team understood their evaluations. This team will also be in charge of creating documentation for the software so that its development can be tracked throughout time to analyze its progress. 
 
 *Users who are interested in becoming part of the User Team should have critical analytical skills to provide valuable feedback to the development team. Furthermore, they should also enjoy the art of writing as that will supplement their responsibility of creating clear documentation for the tracking of the game software.*
 
