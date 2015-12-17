@@ -77,7 +77,7 @@ Since our goal is to develop games and community, our environment should be buil
 
 ***Graphic Designers Team*:** This group will collaborate in activities related to game interfaces; in addition, they will design and improve user interfaces of the game software based on feedback from users. Their main goal should be to make it easy for first-time users to find information on the website, sign up, and get engaged in by keeping the look simple and clean.
 
-***Language/Accessibility Team*:** The goal of this group will be to provide, document and translate appropriate information into several different languages. This team will also enable accessibility for people with disabilities so that users do not feel alienated. 
+***Language/Accessibility Team*:** The goal of this group will be to provide, document, and translate appropriate information into several different languages. This team will enable accessibility for people with disabilities so that users do not feel alienated. 
 
 ***Quality Assurance Team*:** This team will have expert members nominated by the Administrative Team to test and review various types of issues before they are ultimately committed. 
 
