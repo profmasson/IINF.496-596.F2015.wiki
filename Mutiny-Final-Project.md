@@ -30,7 +30,7 @@ This tool will be used as a primary source of communication in the community. It
 ##Skype
 This will be one of the communication tools our teams will be using.
 
-**Individuals:** Skype will allow everyone in the Mutiny community to add each other as a friend. They will then be able to see the status of everyone in the community, such as available, away, busy or offline. Individuals can use this feature to message each other privately to contact anyone in Mutiny. This will be a great tool allowing everyone to keep in touch when needed.
+**Individuals:** Skype will allow everyone in the Mutiny community to add each other as a friend. They will then be able to see the status of everyone in the community, such as available, away, busy or offline. Individuals can use this feature to message each other privately to contact anyone in Mutiny. This will be a great tool for allowing everyone to keep in touch when needed.
 
 **Group:** Skype will allow for every single team to create their own group chats. They can communicate within their teams in this chat, asking questions, providing updates, working together to complete tasks.
 
