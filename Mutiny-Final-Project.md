@@ -79,7 +79,7 @@ Since our goal is to develop games and community, our environment should be buil
 
 ***Language/Accessibility Team*:** The goal of this group will be to provide, document and translate appropriate information into several different languages. This team will also enable accessibility for people with disabilities so that users do not feel alienated. 
 
-***QA Team*:** This team will have expert members nominated by the Administrative Team to test and review various types of issues before they are ultimately committed. 
+***Quality Assurance Team*:** This team will have expert members nominated by the Administrative Team to test and review various types of issues before they are ultimately committed. 
 
 
 
@@ -148,7 +148,7 @@ Superversion software will be utilized to manage changes in Mutiny community. Th
 BugZilla software will be used to track bugs and other issues. This software is commonly used and has been adopted into several open source projects. This tool offers an amazing search capability and advanced reporting systems that can be scheduled automatically. It also provides other features such as patch viewer, time tracking and is capable of creating or modifying bugs by e-mail. 
 
 ## Roles and Responsibilities: 
-**Administrative Team**
+**Administrative/Marketing Team**
 
 Project Management: The individuals who make up this group would consist of key members of the user, developer and graphic team along with a co-founder of the community. Their responsibilities would be to manage the community in terms of the compliance with the code of conduct, facilitate communication within the community, and coordinate with external funders to promote the project to the general public. They also have the important role of making sure that all the teams can successfully accomplish their goals in an appropriate work schedule.
 
