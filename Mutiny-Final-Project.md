@@ -69,7 +69,7 @@ Since our goal is to develop games and community, our environment should be buil
 
 
 ## 5. Define the scope of each team, and help team members understand that scope:
-***Administrative/Marketing Team*:** This team includes the co-founders and nominated members from the main three teams. They will manage the community projects and ensures that activities are moving in an progressive direction. It also ensures compliance with the code of conduct and penalizes any illegal, inappropriate or unacceptable act. The team would also coordinate with external founders and use that collaboration to facilitate and improve the community. They will work on contracts with sponsors to promote marketing strategies to attract as many users or contributors as possible.
+***Administrative/Marketing Team*:** This team includes the co-founders and nominated members from the main three teams. They will manage the community projects and ensure that activities are moving in a progressive direction. This team will also ensure compliance with the code of conduct and penalizes any illegal, inappropriate or unacceptable act. The team would also coordinate with external founders and use that collaboration to facilitate and improve the community. They will work on contracts with sponsors to promote marketing strategies to attract as many users or contributors as possible.
 
 ***User Team*:** The purpose of the user team would be to test the developed game (beta versions) with others and provide feedback about its progress and problems. This team will be involved in activities such as documentation, translation, and others that are not related to programming.
 
