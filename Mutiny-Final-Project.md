@@ -69,13 +69,13 @@ Since our goal is to develop games and community, our environment should be buil
 
 
 ## 5. Define the scope of each team, and help team members understand that scope:
+***Administrative/Marketing Team*:** This team includes the co-founders and nominated members from the main three teams. They will manage the community projects and ensures that activities are moving in an progressive direction. It also ensures compliance with the code of conduct and penalizes any illegal, inappropriate or unacceptable act. The team would also coordinate with external founders and use that collaboration to facilitate and improve the community. They will work on contracts with sponsors to promote marketing strategies to attract as many users or contributors as possible.
+
 ***User Team*:** The purpose of the user team would be to test the developed game (beta versions) with others and provide feedback about its progress and problems. This team will be involved in activities such as documentation, translation, and others that are not related to programming.
 
 ***Developer Team*:** The objective of the developer team will be to incorporate user feedback to further improve the game's software. Developers will engage in activities such as bug fixing and any other tasks that are related to code development.
 
 ***Graphic Designers Team*:** This group will collaborate in activities related to game interfaces; in addition, they will design and improve user interfaces of the game software based on feedback from users. Their main goal should be to make it easy for first-time users to find information on the website, sign up, and get engaged in by keeping it simple and clear.
-
-***Administrative/Marketing Team*:** This team includes the co-founders and nominated members from the main three teams. They will manage the community projects and ensures that activities are moving in an progressive direction. It also ensures compliance with the code of conduct and penalizes any illegal, inappropriate or unacceptable act. The team would also coordinate with external founders and use that collaboration to facilitate and improve the community. They will work on contracts with sponsors to promote marketing strategies to attract as many users or contributors as possible.
 
 ***Language/Accessibility Team*:** The goal of this group will be to provide, document and translate appropriate information into several different languages. This team will also enable accessibility for people with disabilities so that users do not feel alienated. 
 
@@ -84,7 +84,6 @@ Since our goal is to develop games and community, our environment should be buil
 
 
 
- 
 ***
 
 ## 6. Understand the extent and range of collaboration between our teams:
