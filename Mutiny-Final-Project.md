@@ -190,7 +190,7 @@ Translation/Accommodation: The Language/Accessibility Team will be responsible f
 3- Time spent to reply to users: this will measure the communication efficiency.
 
 4- The success of our marketing campaign will indicate public knowledge of our community.
-- The Effectiveness of our marketing strategies will be measured by public knowledge of the community. Monitoring social networks for example will allow measurement of the public interest and knowledge of our company/community.
+- The effectiveness of our marketing strategies will be measured by public knowledge of the community. Monitoring social networks for example will allow measurement of the public interest and knowledge of our company/community.
 
 5- Average time between release dates of new versions will measure punctuality of the teams.
 
