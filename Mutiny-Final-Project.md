@@ -127,7 +127,7 @@ We expect participants in the project to resolve disagreements constructively. W
 Nobody is expected to be perfect in this community. Asking questions early avoids many problems later, so questions are encouraged, though they may be directed to the appropriate forum. Those who are asked should be responsive and helpful.
 
 **Step down considerately:**
-When somebody leaves or disengages from the project, we ask they do so in a way that minimizes disruption to the project. They should tell people they are leaving and take the proper steps to ensure that others can pick up where they left off.
+When somebody leaves or disengages from the project, we ask them to do so in a way that minimizes disruption to the project. They should tell people they are leaving and take the proper steps to ensure that others can pick up where they left off.
 
 **When we disagree, we consult others:** 
 Disagreements, both social and technical, happen all the time. It is important that we resolve disagreements and differing views constructively and with the help of the community and community processes. We have the QA team and the Administrative team as a governance body which help to decide the right course for our Mutiny community. QA team would be consulted for technical disagreement, and the Administrative team for social issues. In the disagreement scenarios, we encourage the creation of alternative implementations so that the community can test new ideas and contribute to the discussion.
