@@ -151,7 +151,7 @@ BugZilla software will be used to track bugs and other issues. This software is 
 ## Roles and Responsibilities: 
 **Administrative Team**
 
-Project Management: The individuals who make up this group would consist of key members of the user, developer and graphic team along with a co-founder of the community. Their responsibilities would be to manage the community in terms of the compliance with the code of conduct, facilitate communication within the community, and coordinate with external funders. They also have the important role of making sure that all the teams can successfully accomplish their goals in an appropriate work schedule.
+Project Management: The individuals who make up this group would consist of key members of the user, developer and graphic team along with a co-founder of the community. Their responsibilities would be to manage the community in terms of the compliance with the code of conduct, facilitate communication within the community, and coordinate with external funders to promote the project to the general public. They also have the important role of making sure that all the teams can successfully accomplish their goals in an appropriate work schedule.
 
 *Individuals who are interested in becoming part of the Administrative Team should demonstrate excellent skills of communication and management in the original team they joined. They should also have a high level of patience and the ability to adapt to a changing work schedule.* 
 
