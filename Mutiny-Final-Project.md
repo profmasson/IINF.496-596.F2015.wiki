@@ -179,7 +179,12 @@ Translation/Accommodation: The Language/Accessibility Team will be responsible f
 
 *Individuals who are interested in joining the Language/Accessibility Team should have knowledge of different languages so that they can support diversity in regards to making the information from the project available to everyone. They should also enjoy technical challenges so that they can provide reasonable accommodations for people with the tools that they have at their disposal. Communication skills are also crucial for this team.*
 
-6- QA specialist: review and commit the change in the master repository.  
+
+**Quality Assurance Team**
+
+Issue Review/Testing: The specialists of this team will review any issues and suggested features before the change is committed to the master repository. Members of this team would have to be experts from the Developer and Graphic Designers Team. They would also have to have extensive knowledge about troubleshooting in order to improve the software's functionality and aesthetic quality. 
+
+*Users who are interested in joining this team should demonstrate superior skills and demonstrate quality work in their respective groups of the Developer and Graphic Designers Team. Furthermore, they have to be nominated by the Administrative Team which means that they have to express open source principals throughout their work and portray that they are responsible enough to produce an exemplary final product.*
 
 ## Key Performance Indicators (KPIs):
  
