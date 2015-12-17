@@ -88,7 +88,7 @@ Since our goal is to develop games and community, our environment should be buil
 
 ## 6. Understand the extent and range of collaboration between our teams:
  
-The User team will collaborate with the developer or graphic teams by providing feedback and highlighting issues regarding the game software. The communication between the developer and graphic teams would be in the base of software integration. The QA team's communication with the developer and graphic teams will be the key to reviewing and handling issues and bugs. Language and accessibility team would communicate more with user team regarding the documentation. Finally, the administrative team communications will encompass all other teams to ensure compliance with the code of conduct, to appreciate and acknowledge achievement and to reward winners. The communication between teams would be conducted through the mailing list and/or whatever the team feels best fits their needs based on the contact information listed for each individual. Communication and further collaboration will be fostered during monthly peer-to-peer events held for the community by the community. 
+The User team will collaborate with the developer or graphic teams by providing feedback and highlighting issues regarding the game software. The communication between the developer and graphic teams would be in the base of software integration. The QA team's communication with the developer and graphic teams will be the key to reviewing and handling issues and bugs. Language and accessibility team would communicate more with user team regarding the documentation. Finally, the administrative team communications will encompass all other teams to ensure compliance with the code of conduct, to appreciate and acknowledge achievement and to reward winners. The communication between teams would be conducted through the mailing list and/or whatever the team feels best fits their needs based on the contact information listed for each individual. Communication and further collaboration will be fostered during monthly peer-to-peer events held by the community. 
 
 ***
 
@@ -140,7 +140,7 @@ https://www.openstack.org/legal/community-code-of-conduct
 
 
 ##Mailing List 
-MailMan software will be used to manage and archive the mails. it is a free that support both management and archiving features. it also support multi-language, content filtering and other features such as Auto-response control, privacy control, and urgent header support. 
+MailMan software will be used to manage and archive the mails. It is a free software that supports both management and archiving features. It also supports multi-language, content filtering, and other features such as Auto-response control, privacy control, and urgent header support. 
            
 ##Version Control
 Superversion software will be utilized to manage changes in Mutiny community. This software supports distributed multi-user support and has a simple design interface that can be easily learned by new users.
@@ -194,7 +194,7 @@ Issue Review/Testing: The specialists of this team will review any issues and su
 3- Time spent to reply to users: this will measure the communication efficiency.
 
 4- The success of our marketing campaign will indicate public knowledge of our community.
-- The effectiveness of our marketing strategies will be measured by public knowledge of the community. Monitoring social networks for example will allow measurement of the public interest and knowledge of our company/community.
+- The effectiveness of our marketing strategies will be measured by public awareness of the community. Monitoring social networks for example will allow measurement of the public interest and knowledge of our company/community.
 
 5- Average time between release dates of new versions will measure punctuality of the teams.
 
