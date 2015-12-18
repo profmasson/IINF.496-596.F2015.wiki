@@ -191,9 +191,9 @@ Issue Review/Testing: The specialists of this team will review any issues and su
 
 ## Key Performance Indicators (KPIs):
  
-**The number of users/members**
+**The Number of Users/Members**
 
-This will measure the popularity/success of the community and company.
+This value can be easily calculated by using tools available on the website to count the amount of registered members and, if applicable, members who are pending. Moreover, we would like to create a separate forum for gamers who use our software so that they can meet others like themselves and discuss strategies about the game. Moreover, we can set up a discussion board where they can suggest features and improvements so that we have communication with our gaming community as well. The amount of members we have in these groups will measure the popularity/success of the community and company.
 
 **The number of revisions per year**
 
