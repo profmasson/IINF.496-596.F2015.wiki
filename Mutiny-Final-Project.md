@@ -199,9 +199,9 @@ This will measure the popularity/success of the community and company.
 
 This will measure the speed of the program development activities.
 
-**Time spent to reply to users** T
+**Time spent to reply to users** 
 
-his will measure the communication efficiency of the community.
+This will measure the communication efficiency of the community.
 
 **Website Traffic and Success of our Marketing Campaigns will Indicate Public Knowledge of our Community**
 
