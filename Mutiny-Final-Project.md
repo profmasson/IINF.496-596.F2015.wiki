@@ -199,9 +199,9 @@ This value can be easily calculated by using tools available on the website to c
 
 The number of revisions per year would be a good performance indicator because it shows how involved the company is in incorporating feedback into the future releases of the software. Furthermore, it shows that the gaming community also has a voice in the software's capability as they can also provide feedback and affect the revisions that will be in the game releases. The number of revisions can also be utilized to measure the speed of the program development activities which can demonstrate the productivity of the company. In fact, since this productivity can be measured, there can be areas of improvement that can be identified which can help the company in the long run.
 
-**Time spent to reply to users** 
+**Time Spent to Reply to Users** 
 
-This will measure the communication efficiency of the community.
+The time gap where users ask questions and address issues will measure the communication efficiency of the community. The website and tools we would use would have time stamps available so we can determine how long it is before someone addresses an issue. A faster response rate would indicate a better communication efficiency and a lack thereof would denote that we have to foster better communication skills. 
 
 **Website Traffic and Success of our Marketing Campaigns will Indicate Public Knowledge of our Community**
 
@@ -211,10 +211,9 @@ In order to analyze these metrics, we will use the Google Analytics application 
 
 Sales Growth can easily be measured by using the Microsoft Excel program to track how many packages of software we have sold. For instance, we can mark down how many units have been sold in a given period of time and save that information for future comparisons. Furthermore, we can create graphs and charts to easily visualize the sales performance of the software and correlate that to specific campaigns and marketing strategies that we ran in that same time. For this reason, we can also determine the success of marketing campaigns by using the sales growth of the company. 
 
-**Average time between release dates**
+**Average Time Between Release Dates**
 
-This will measure the punctuality of the teams.
-
+The average time between release dates will demonstrate the company's competency to stick to a schedule. Any time conflicts that might occur when trying to improve the software can demonstrate areas of improvement for the company for any future releases.
 
 Our Mutiny Community Business Plan is also available in a Google Doc that we created at the below link:
 https://docs.google.com/document/d/1nCsdC9TjEU_thvdfYDTxLGdVO4K-Br288ZCng07mIZE/edit#heading=h.hcokm8bd5fd2 
