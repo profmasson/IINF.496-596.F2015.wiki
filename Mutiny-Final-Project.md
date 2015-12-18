@@ -211,7 +211,9 @@ In order to analyze these metrics, we will use the Google Analytics application 
 
 Sales Growth can easily be measured by using the Microsoft Excel program to track how many packages of software we have sold. For instance, we can mark down how many units have been sold in a given period of time and save that information for future comparisons. Furthermore, we can create graphs and charts to easily visualize the sales performance of the software and correlate that to specific campaigns and marketing strategies that we ran in that same time. For this reason, we can also determine the success of marketing campaigns by using the sales growth of the company. 
 
-Average time between release dates of new versions will measure punctuality of the teams.
+**Average time between release dates**
+
+This will measure the punctuality of the teams.
 
 
 Our Mutiny Community Business Plan is also available in a Google Doc that we created at the below link:
