@@ -172,35 +172,36 @@ Code Development/Improvement: The role of the developer team will be to create t
 
 **Graphic Designers Team**
 
-Graphic Design: The responsibility of the graphic team would be to design and improve the GUI for the software. The GUI should be simple to understand for any user so that they can navigate accordingly to accomplish whatever they are attempting to achieve. Furthermore, the team should try to create a fresh and innovative design that promotes brand awareness and makes the project unique from others. They should also consider some feedback from the user team when considering the design layout of the GUI and its ease of use. 
+Graphic Design: The responsibility of the graphics team would be to design and improve the Graphic User Interface for the software. The GUI should be simple to understand for any user so that they can navigate accordingly to accomplish whatever they are attempting to achieve. Furthermore, the team should regularly try to create a fresh and innovative design that promotes brand awareness and makes the project unique from others. They should also consider constructive feedback from the user team when considering the design layout of the GUI and its ease of use. 
 
-*People who are interested in the Graphics Design team should enjoy creating artwork, value innovation and have interests in designing a unique project. They should also have experience with or the desire to learn about designer programs such as Adobe Photoshop, GIMP, etc. Furthermore, those interested in programming languages (HTML, CSS, etc.) might also find the Graphics Team as an appropriate group to join.* 
+*People who are interested in the Graphic Design team should enjoy creating artwork, value innovation and have interests in designing a unique project. They should also have experience with, or the desire to, learn about designer programs such as Adobe Photoshop, GIMP, etc. It is very possible that those interested in programming languages (HTML, CSS, Python, Javascript, etc.) might also find the Graphics Team an appropriate group to join.* 
 
 **Language/Accessibility Team**
 
 Translation/Accommodation: The Language/Accessibility Team will be responsible for translating documentation and other forms of information into several different languages. Their role will be to make people of distinct backgrounds feel comfortable with the project by providing its information in different languages so that everyone can understand its goals. The Language Team might also have to expand accordingly as more people with diverse backgrounds become interested in the project as time goes on. The Accessibility Team will work to make sure that people with disabilities are also able to comprehend and access the information about the game's software. Types of accommodation that would be included are the alteration of colors for color-blind individuals, text-to-speech for blind people, subtitles on video meetings for hearing-impaired individuals, etc.
 
-*Individuals who are interested in joining the Language/Accessibility Team should have knowledge of different languages so that they can support diversity in regards to making the information from the project available to everyone. They should also enjoy technical challenges so that they can provide reasonable accommodations for people with the tools that they have at their disposal. Communication skills are also crucial for this team.*
+*Individuals who are interested in joining the Language/Accessibility Team should have knowledge of one or more different languages so that they can support diversity in regards to making the information from the project available to everyone. They should also enjoy technical challenges so that they can provide reasonable accommodations for people with the tools that they have at their disposal. Communication skills are also very crucial for this team.*
 
 
 **Quality Assurance Team**
 
 Issue Review/Testing: The specialists of this team will review any issues and suggested features before the change is committed to the master repository. Members of this team would have to be experts from the Developer and Graphic Designers Team. They would also have to have extensive knowledge about troubleshooting in order to improve the software's functionality and aesthetic quality. 
 
-*Users who are interested in joining this team should demonstrate superior skills and demonstrate quality work in their respective groups of the Developer and Graphic Designers Team. Furthermore, they have to be nominated by the Administrative Team which means that they have to express open source principals throughout their work and portray that they are responsible enough to produce an exemplary final product.*
+*Users who are interested in joining this team should demonstrate superior skills and demonstrate quality work in their respective groups of the Developer and Graphic Designers Teams, respectively. Furthermore, they have to be nominated by the Administrative Team which means that they have to express open source principals throughout their work and portray that they are responsible enough to produce an exemplary final product.*
 
 ## Key Performance Indicators (KPIs):
  
 1- The number of users/members: this will measure the popularity/success of the community and company.
 
-2- The number of revision per year: this will measure the speed of the program development activities.
+2- The number of revisions per year: this will measure the speed of the program development activities.
 
 3- Time spent to reply to users: this will measure the communication efficiency.
 
-4- The success of our marketing campaign will indicate public knowledge of our community.
-- The effectiveness of our marketing strategies will be measured by public awareness of the community. Monitoring social networks for example will allow measurement of the public interest and knowledge of our company/community.
+4- The success of our marketing campaign will indicate public knowledge within our community.
+- The effectiveness of our marketing strategies will be measured by public awareness of the community. Monitoring social networking platforms, for example, will allow measurement of the public interest and knowledge of our company/community.
 
 5- Average time between release dates of new versions will measure punctuality of the teams.
 
-Mutiny Community Business Plan is also available in the google doc (below link)
-https://docs.google.com/document/d/1nCsdC9TjEU_thvdfYDTxLGdVO4K-Br288ZCng07mIZE/edit#heading=h.hcokm8bd5fd2
+
+Our Mutiny Community Business Plan is also available in a Google Doc that we created at the below link:
+https://docs.google.com/document/d/1nCsdC9TjEU_thvdfYDTxLGdVO4K-Br288ZCng07mIZE/edit#heading=h.hcokm8bd5fd2 
