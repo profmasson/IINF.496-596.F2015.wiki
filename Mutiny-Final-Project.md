@@ -215,5 +215,7 @@ Sales Growth can easily be measured by using the Microsoft Excel program to trac
 
 The average time between release dates will demonstrate the company's competency to stick to a schedule. Any time conflicts that might occur when trying to improve the software can demonstrate areas of improvement for the company for any future releases.
 
+
+
 Our Mutiny Community Business Plan is also available in a Google Doc that we created at the below link:
 https://docs.google.com/document/d/1nCsdC9TjEU_thvdfYDTxLGdVO4K-Br288ZCng07mIZE/edit#heading=h.hcokm8bd5fd2 
