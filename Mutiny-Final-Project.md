@@ -195,10 +195,11 @@ Issue Review/Testing: The specialists of this team will review any issues and su
 
 2- The number of revisions per year: this will measure the speed of the program development activities.
 
-3- Time spent to reply to users: this will measure the communication efficiency.
+3- Time spent to reply to users: this will measure the communication efficiency of the community.
 
-4- The success of our marketing campaign will indicate public knowledge within our community.
-- The effectiveness of our marketing strategies will be measured by public awareness of the community. Monitoring social networking platforms, for example, will allow measurement of the public interest and knowledge of our company/community.
+4- The traffic of our website and success of our marketing campaign will indicate public knowledge of our community.
+
+*In order to analyze these metrics, we will use the Google Analytics application and insert its short-code into our the source code of our website. From this implementation, we can learn how many individuals visit our site, how long their duration of stay is and what referrals led them to our website. For example, Google Analytics has the feature of showing who visited our website after an organic search (Google.com), after typing our web address directly into the browser and what webpages had links that led them to our site. The Analytics also has similar features for several different social media platforms such as Facebook and Twitter which can also display the public knowledge of our community. This information is valuable because it can demonstrate the success of our marketing campaigns and the activities that lead to the most visits from new users.*
 
 5- Average time between release dates of new versions will measure punctuality of the teams.
 
