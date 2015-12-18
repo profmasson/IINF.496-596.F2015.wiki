@@ -191,17 +191,24 @@ Issue Review/Testing: The specialists of this team will review any issues and su
 
 ## Key Performance Indicators (KPIs):
  
-The number of users/members: this will measure the popularity/success of the community and company.
+**The number of users/members**
 
-The number of revisions per year: this will measure the speed of the program development activities.
+This will measure the popularity/success of the community and company.
 
-Time spent to reply to users: this will measure the communication efficiency of the community.
+**The number of revisions per year**
 
-The traffic of our website and success of our marketing campaign will indicate public knowledge of our community.
+This will measure the speed of the program development activities.
+
+**Time spent to reply to users** T
+
+his will measure the communication efficiency of the community.
+
+**Website Traffic and Success of our Marketing Campaigns will Indicate Public Knowledge of our Community**
 
 *In order to analyze these metrics, we will use the Google Analytics application and insert its short-code into our the source code of our website. From this implementation, we can learn how many individuals visit our site, how long their duration of stay is and what referrals led them to our website. For example, Google Analytics has the feature of showing who visited our website after an organic search (Google.com), after typing our web address directly into the browser and what webpages had links that led them to our site. The Analytics also has similar features for several different social media platforms such as Facebook and Twitter which can also display the public knowledge of our community. This information is valuable because it can demonstrate the success of our marketing campaigns and the activities that lead to the most visits from new users.*
 
-Sales Growth of the company
+**Sales Growth of the Company**
+
 Sales Growth can easily be measured by using the Microsoft Excel program to track how many packages of software we have sold. For instance, we can mark down how many units have been sold in a given period of time and save that information for future comparisons. Furthermore, we can create graphs and charts to easily visualize the sales performance of the software and correlate that to specific campaigns and marketing strategies that we ran in that same time. For this reason, we can also determine the success of marketing campaigns by using the sales growth of the company. 
 
 Average time between release dates of new versions will measure punctuality of the teams.
