@@ -61,7 +61,7 @@ We will offer low subscription cost for the first month for anyone who joins the
 
 
 ## 4. Build an environment conducive to our wider goals:
-Since our goal is to develop games and community, our environment should be built on the base of fun, entertainment, and trust. The community environment will be a place to entertain and connect with other people. It will advocate equity and diversity of members, all participate will be welcome, and any idea will be respected. Our scope is to generate a community hub where games, people and everything in between is meshed in a cohesive efficient app. On the hub, users will be able to communicate using both text chat and audio chat. The user’s game status will be displayed on a profile that all can be accessed in the mutiny game. The community will reward users (with incentives such as Mutiny branded t-shirts, gift cards, nick-knacks, etc...) for attending in-person events and create a line of promotional videos in order to increase knowledge of the system and foster collaboration. Since our game will also be multiplayer and available online, we would promote special events for limited amounts of time where gamers can level up faster, unlock rare hidden items and Easter eggs and compete in special levels that are not normally available.
+Since our goal is to develop games and a strong sense of community, our environment should be built on the base of fun, entertainment, and trust. The community environment will be a place to entertain and connect with other people. It will advocate equity and diversity of members, all participate will be welcome, and any idea will be respected. Our scope is to generate a community hub where games, people and everything in between is meshed in a cohesive and efficient app. On the hub, users will be able to communicate using both text chat and audio chat. The user’s game status will be displayed on a profile that all can be accessed in the mutiny game. The community will reward users (with incentives such as Mutiny branded t-shirts, gift cards, knick-knacks, etc...) for attending in-person events and possibly create a line of promotional videos in order to increase knowledge of the system and foster collaboration. Since our game will also be multiplayer and available online, we would promote special events for limited amounts of time where gamers can level up faster, unlock rare hidden items and Easter eggs and compete in special levels that are not normally available.
 
 
 
@@ -77,7 +77,7 @@ Since our goal is to develop games and community, our environment should be buil
 
 ***Graphic Designers Team*:** This group will collaborate in activities related to game interfaces; in addition, they will design and improve user interfaces of the game software based on feedback from users. Their main goal should be to make it easy for first-time users to find information on the website, sign up, and get engaged in by keeping the look simple and clean.
 
-***Language/Accessibility Team*:** The goal of this group will be to provide, document, and translate appropriate information into several different languages. This team will enable accessibility for people with disabilities so that users do not feel alienated. 
+***Language/Accessibility Team*:** The goal of this group will be to provide, document, and translate appropriate information into several different languages. This team will enable accessibility for people with disabilities so that users do not feel alienated in any way. 
 
 ***Quality Assurance Team*:** This team will have expert members nominated by the Administrative Team to test and review various types of issues before they are ultimately committed. 
 
@@ -96,7 +96,7 @@ The User team will collaborate with the developer or graphic teams by providing 
 
 Encourage members to do whatever they are interested in, in regards to the project (of course, if available). For example, someone who is interested in an applicable programming language in the project can contribute to that area. The main scope in Mutiny is that if you are involved in a project, you must contribute with your best effort and that can be accomplished by doing something that truly interests you.
 
-The community is open for all to join; for example, there is no discrimination against age group, gender, religion or field of endeavor. Participants are free to select which team to work with and could even join multiple teams based on their interest.
+The community is open for all to join. For example, there is no discrimination against age group, gender, religion or field of endeavor. Participants are free to select which team to work with and could even join multiple teams based on their interest.
 
 <a href="http://tinypic.com?ref=2q9yycl" target="_blank"><img src="http://i65.tinypic.com/2q9yycl.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
 
@@ -107,30 +107,30 @@ The community is open for all to join; for example, there is no discrimination a
 Our Code of Conduct provides rules and regulations for the Mutiny community. All involved are on the same path of communication with each other, including staff.
 
 **Be Considerate:**
-Our work will be used by other people and we, in turn, will depend on the work of others. Any decision we make will affect users and colleagues, and we should consider them when making decisions.
+Our work will be used by other people and we, in turn, will depend on the work of others. Any decision we make will affect users and colleagues, and we should consider them when making any decisions pertaining to a project.
 
 **Be respectful:**
-Disagreement is no excuse for poor manners. We work together to resolve conflict, assume good intentions and do our best to act in an emphatic fashion. We don't allow frustration to turn into a personal attack. A community where people feel uncomfortable or threatened is not a productive one.
+Disagreement is no excuse for poor manners. We work together to resolve conflict, assume good intentions and do our best to act in an emphatic fashion. We especially do not allow frustration to turn into a personal attack. A community where people feel uncomfortable or threatened is not a productive one whatsoever.
 
 **Take responsibility for our words and our actions:**
-We can all make mistakes; when we do, we take responsibility for them. If someone has been harmed or offended, we listen carefully, respectfully and work to right the wrong.
+We all make mistakes; but when we do, we must take responsibility for them. If someone has been harmed or offended, we must listen carefully, respectfully and work to amend the wrong.
 
 **Be collaborative:**
-What we produce is a complex whole made of many parts; it is the sum of many dreams. Collaboration between teams that each have their own goal and vision is essential; for the whole to be more than the sum of its parts, each part must make an effort to understand the whole.
-Collaboration reduces redundancy and improves the quality of our work. Internally and externally, we celebrate good collaboration. Wherever possible, we work closely with upstream projects and others in the free software community to coordinate our efforts. We prefer to work transparently and to involve interested parties as early as possible.
+What we produce is a complex whole made of many parts; it is the sum of many dreams. Collaboration between teams that each have their own goals and vision is an essential component for the whole to be more than just a sum of its parts. Each part must make an active effort to understand the whole.
+Collaboration reduces redundancy and improves the quality of our work. Internally and externally, we always celebrate good collaboration. Wherever possible, we work closely with upstream projects and others in the free software community to coordinate our efforts. We prefer to work transparently and to involve interested parties as early as possible.
 
 **Value decisiveness, clarity and consensus:**
 Disagreements, social and technical, are normal, but we do not allow them to persist and fester leaving others uncertain of the agreed direction.
 We expect participants in the project to resolve disagreements constructively. When they cannot, we escalate the matter to structures with designated leaders to arbitrate and provide clarity and direction.
 
 **Ask for help when unsure:**
-Nobody is expected to be perfect in this community. Asking questions early avoids many problems later, so questions are encouraged, though they may be directed to the appropriate forum. Those who are asked should be responsive and helpful.
+Nobody is expected to be perfect or to know everything in this community, therefore asking questions early avoids many problems later. Questions are encouraged and they may be directed to the appropriate forum. Those who are asked should be responsive, helpful and most importantly, not demeaning.
 
 **Step down considerately:**
-When somebody leaves or disengages from the project, we ask them to do so in a way that minimizes disruption to the project. They should tell people they are leaving and take the proper steps to ensure that others can pick up where they left off.
+When somebody leaves or disengages from the project, we ask them to do so in a way that minimizes disruption to the project. They should tell people they are leaving and take the proper steps to ensure that others can pick up where they left off. This invites smooth transitions within the community.
 
 **When we disagree, we consult others:** 
-Disagreements, both social and technical, happen all the time. It is important that we resolve disagreements and differing views constructively and with the help of the community and community processes. We have the QA team and the Administrative team as a governance body which help to decide the right course for our Mutiny community. QA team would be consulted for technical disagreement, and the Administrative team for social issues. In the disagreement scenarios, we encourage the creation of alternative implementations so that the community can test new ideas and contribute to the discussion.
+Disagreements, both social and technical, happen all the time. It is important that we resolve disagreements and differing views constructively and with the help of the community and community processes. We have the QA team and the Administrative team as a governance body which will help to decide the right course for our Mutiny community. The QA team would be consulted for technical disagreements and the Administrative team for social issues. Within scenarios of disagreement, we encourage the creation of alternative implementations so that the community can test new ideas and contribute to a productive discussion.
 
  
 http://www.ubuntu.com/about/about-ubuntu/conduct
@@ -141,15 +141,15 @@ https://www.openstack.org/legal/community-code-of-conduct
 
 **Mailing List**
 
-MailMan software will be used to manage and archive the mails. It is a free software that supports both management and archiving features. It also supports multi-language, content filtering, and other features such as Auto-response control, privacy control, and urgent header support. 
+The "MailMan" software will be used to manage and archive the mails. It is a free software that supports both management and archiving features. It also supports multi-language, content filtering, and other features such as Auto-response control, privacy control, and urgent header support. 
            
 **Version Control**
 
-Superversion software will be utilized to manage changes in Mutiny community. This software supports distributed multi-user support and has a simple design interface that can be easily learned by new users.
+The "Superversion" software will be utilized to manage changes in Mutiny community. This software supports distributed multi-user support and has a simple design interface that can be easily learned by new users.
 
 **Issue Tracker**
 
-BugZilla software will be used to track bugs and other issues. This software is commonly used and has been adopted into several open source projects. This tool offers an amazing search capability and advanced reporting systems that can be scheduled automatically. It also provides other features such as patch viewer, time tracking and is capable of creating or modifying bugs by e-mail. 
+The "BugZilla" software will be used to track bugs and other issues. This software is commonly used and has been adopted into several open source projects. This tool offers an amazing search capability and advanced reporting systems that can be scheduled automatically. It also provides other features such as patch viewer, time tracking and is capable of creating or modifying bugs by e-mail. We deemed this as the best software to fit our needs.
 
 ## Roles and Responsibilities: 
 **Administrative/Marketing Team**
@@ -166,7 +166,7 @@ Feedback/Documentation: The user team will be in charge of testing beta versions
 
 **Developer Team**
 
-Code Development/Improvement: The role of the developer team will be to create the coding to allow the game software to work and function. Moreover, they will incorporate the feedback of the User Team in order to make improvements in the code so that the user team's recommendations can be expressed in the future beta versions of the project. 
+Code Development/Improvement: The role of the developer team will be to create the extensive code to allow the game software to work and function. Moreover, they will incorporate the feedback of the User Team in order to make improvements in the code so that the user team's recommendations can be expressed in the future beta versions of the project. 
 
 *Members who are interested in becoming part of the Developer Team should have a strong knowledge of programming languages or the desire to learn more about coding processes. Some programming languages that are applicable to the project include C++, JAVA, Python, etc. However, anyone interested in any type of coding is encouraged to join and contribute in any way they can. Anyone with bug tracking software experience, such as BugZilla, is also encouraged to join and contribute.*
 
