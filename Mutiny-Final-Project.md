@@ -136,7 +136,7 @@ Disagreements, both social and technical, happen all the time. It is important t
 http://www.ubuntu.com/about/about-ubuntu/conduct
 https://www.openstack.org/legal/community-code-of-conduct
 
-## Required Tools: How the tools can be effectively utilized to achieve the community goal:
+## 9. Required Tools: How the tools can be effectively utilized to achieve the community goal:
 
 
 **Mailing List**
@@ -151,7 +151,7 @@ The "Superversion" software will be utilized to manage changes in Mutiny communi
 
 The "BugZilla" software will be used to track bugs and other issues. This software is commonly used and has been adopted into several open source projects. This tool offers an amazing search capability and advanced reporting systems that can be scheduled automatically. It also provides other features such as patch viewer, time tracking and is capable of creating or modifying bugs by e-mail. We deemed this as the best software to fit our needs.
 
-## Roles and Responsibilities: 
+## 10. Roles and Responsibilities: 
 **Administrative/Marketing Team**
 
 Project Management: The individuals who make up this group would consist of key members of the user, developer, and graphic team who invest vast amount of time in the project and other co-founders of the community. Their responsibility would be to manage the community in terms of the compliance with the code of conduct, facilitate communication within the community, and coordinate with external funders to promote the project to the general public. They take the important role of ensuring that all the teams can successfully accomplish their goals in an appropriate work schedule.
@@ -189,7 +189,7 @@ Issue Review/Testing: The specialists of this team will review any issues and su
 
 *Users who are interested in joining this team should demonstrate superior skills and demonstrate quality work in their respective groups of the Developer and Graphic Designers Teams, respectively. Furthermore, they have to be nominated by the Administrative Team which means that they have to express open source principals throughout their work and portray that they are responsible enough to produce an exemplary final product.*
 
-## Key Performance Indicators (KPIs):
+## 11. Key Performance Indicators (KPIs):
  
 **The Number of Users/Members**
 
