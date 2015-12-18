@@ -136,7 +136,7 @@ Disagreements, both social and technical, happen all the time. It is important t
 http://www.ubuntu.com/about/about-ubuntu/conduct
 https://www.openstack.org/legal/community-code-of-conduct
 
-## Required Tools:How the tools can be effectively utilized to achieve the community goal:
+## Required Tools: How the tools can be effectively utilized to achieve the community goal:
 
 
 **Mailing List**
