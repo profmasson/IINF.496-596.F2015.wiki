@@ -195,9 +195,9 @@ Issue Review/Testing: The specialists of this team will review any issues and su
 
 This value can be easily calculated by using tools available on the website to count the amount of registered members and, if applicable, members who are pending. Moreover, we would like to create a separate forum for gamers who use our software so that they can meet others like themselves and discuss strategies about the game. Moreover, we can set up a discussion board where they can suggest features and improvements so that we have communication with our gaming community as well. The amount of members we have in these groups will measure the popularity/success of the community and company.
 
-**The number of revisions per year**
+**The Number of Revisions Per Year**
 
-This will measure the speed of the program development activities.
+The number of revisions per year would be a good performance indicator because it shows how involved the company is in incorporating feedback into the future releases of the software. Furthermore, it shows that the gaming community also has a voice in the software's capability as they can also provide feedback and affect the revisions that will be in the game releases. The number of revisions can also be utilized to measure the speed of the program development activities which can demonstrate the productivity of the company. In fact, since this productivity can be measured, there can be areas of improvement that can be identified which can help the company in the long run.
 
 **Time spent to reply to users** 
 
